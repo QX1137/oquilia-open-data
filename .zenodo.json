@@ -1,0 +1,29 @@
+{
+  "title": "Oquilia open data (snapshot 2026-11-30)",
+  "upload_type": "dataset",
+  "description": "Dated snapshot of every open dataset Oquilia publishes, each built from official records (courts, regulators, ministries, Parliament answers and international bodies), as CSV and JSON with sources, notes and column definitions. Live versions and ready-made citations: https://www.oquilia.com/research",
+  "creators": [
+    {
+      "name": "Oquilia"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "2026-11-30",
+  "keywords": [
+    "India",
+    "open data",
+    "public records",
+    "accountability",
+    "elections",
+    "enforcement",
+    "finance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.oquilia.com/research",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,2374 @@
+{
+  "name": "oquilia-open-data",
+  "title": "Oquilia open data",
+  "version": "2026-11-30",
+  "homepage": "https://www.oquilia.com/research",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Oquilia",
+      "path": "https://www.oquilia.com",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "bribe-tracker",
+      "path": "data/bribe-tracker.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Bribe Tracker: corruption cases by State, department and month",
+      "hash": "sha256:1878b0e0ccf417e8d433ec909ab5da70131b10bbbbc9cfb4f3d6a52e701c2b3c",
+      "sources": [
+        {
+          "title": "Rajasthan Anti-Corruption Bureau press releases",
+          "path": "https://home.rajasthan.gov.in/content/homeportal/en/acbdepartment/pressrelease.html"
+        },
+        {
+          "title": "Telangana Anti-Corruption Bureau",
+          "path": "https://acb.telangana.gov.in/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "description": "Month of the bureau's note (YYYY-MM)."
+          },
+          {
+            "name": "state",
+            "description": "State whose anti-corruption bureau announced the cases."
+          },
+          {
+            "name": "department",
+            "description": "Government department as the bureau names it; \"Not stated\" where the note gives none."
+          },
+          {
+            "name": "cases",
+            "description": "Cases announced in the month."
+          },
+          {
+            "name": "trap_cases",
+            "description": "Of those, cases where the bureau says an official was caught taking a bribe."
+          },
+          {
+            "name": "cases_with_amount",
+            "description": "Cases whose note states an amount."
+          },
+          {
+            "name": "total_amount_rs",
+            "description": "Sum of the amounts those notes state, in rupees; empty when no note states one, or when the cell has fewer than 3 cases (so no total points to a single case)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "data-audit-index",
+      "path": "data/data-audit-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Data Audit: every audit of government data",
+      "hash": "sha256:520f1188d6de4cb400f342a8b0350bd9941cb1a137e6c39dece060b746e2ad8a",
+      "sources": [
+        {
+          "title": "Lok Sabha questions and answers",
+          "path": "https://sansad.in/ls/questions/questions-and-answers"
+        },
+        {
+          "title": "Rajya Sabha questions and answers",
+          "path": "https://sansad.in/rs/questions/questions-and-answers"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "published",
+            "description": "Day the audit was published."
+          },
+          {
+            "name": "updated",
+            "description": "Day it last changed."
+          },
+          {
+            "name": "title",
+            "description": "The audit's headline: its finding."
+          },
+          {
+            "name": "label",
+            "description": "Data error, Needs explanation or Confirmed by a second source (see /data-audit/method)."
+          },
+          {
+            "name": "series",
+            "description": "The audit series."
+          },
+          {
+            "name": "ministry",
+            "description": "Ministry whose data was audited."
+          },
+          {
+            "name": "government_data_audited",
+            "description": "The answers or tables audited."
+          },
+          {
+            "name": "url",
+            "description": "The audit."
+          },
+          {
+            "name": "csv_url",
+            "description": "The audit's own CSV of the figures, where it publishes one."
+          }
+        ]
+      }
+    },
+    {
+      "name": "digital-lending-enforcement",
+      "path": "data/digital-lending-enforcement.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Digital lending enforcement actions, 2026",
+      "hash": "sha256:cec957d6f33d2c9b6c3b874f13f910a40d7615aa3d1764536b4623fa4670a592",
+      "sources": [
+        {
+          "title": "Reserve Bank of India press releases",
+          "path": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+        },
+        {
+          "title": "Every row links its own source document",
+          "path": "https://www.oquilia.com/digital-lending-enforcement-tracker"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Stable row identifier."
+          },
+          {
+            "name": "date",
+            "description": "Date of the order, action or release."
+          },
+          {
+            "name": "authority",
+            "description": "The body that acted, as the source names it."
+          },
+          {
+            "name": "group",
+            "description": "RBI, Central agencies, Police, Courts or Government."
+          },
+          {
+            "name": "action",
+            "description": "Kind of action."
+          },
+          {
+            "name": "entity",
+            "description": "Company or app, exactly as the source names it. Never a person."
+          },
+          {
+            "name": "amount_inr",
+            "description": "Penalty, attachment or award in rupees; empty when the action has none."
+          },
+          {
+            "name": "legal_footing",
+            "description": "Whether the row is a finding, an allegation or another kind of action."
+          },
+          {
+            "name": "summary",
+            "description": "One attributed sentence."
+          },
+          {
+            "name": "jurisdiction",
+            "description": "State, city or India."
+          },
+          {
+            "name": "source_url",
+            "description": "The source document."
+          },
+          {
+            "name": "source_title",
+            "description": "Its title."
+          },
+          {
+            "name": "source_kind",
+            "description": "Regulator, agency or government release, court order or report, Parliament answer or press report."
+          },
+          {
+            "name": "added_on",
+            "description": "Day the row was added to the tracker."
+          }
+        ]
+      }
+    },
+    {
+      "name": "fugitives-and-extradition-tracker-official-figures",
+      "path": "data/fugitives-and-extradition-tracker-official-figures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Fugitives and Extradition Tracker: official figures on fugitive economic offenders, extradition and INTERPOL notices",
+      "hash": "sha256:e8bbf65b6c42c18ebbe566b6cca64aec731eb8849ec02b092857146149b1a43a",
+      "sources": [
+        {
+          "title": "ED Annual Report 2025-26",
+          "path": "https://enforcementdirectorate.gov.in/media/annual-report/acc55bfe-2f96-4947-9dc5-0784ad140d0c_annual%20report%202025%2026.pdf"
+        },
+        {
+          "title": "ED Annual Report 2024-25",
+          "path": "https://enforcementdirectorate.gov.in/media/annual-report/67226212-8e23-4d7b-a6c6-ff1aaa6148b7_annual_report%2024%2025.pdf"
+        },
+        {
+          "title": "PIB background note on fugitives brought back to India, August 2026",
+          "path": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684943601.pdf"
+        },
+        {
+          "title": "Lok Sabha Unstarred Question 2440, 10 December 2024 (Ministry of Home Affairs)",
+          "path": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2440_G98CmZ.pdf?source=lsapps"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question 1819, 4 August 2026 (Ministry of Finance)",
+          "path": "https://sansad.in/getFile/annex/271/AU1819_OBcdb9.pdf?source=pqars"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "figure_id",
+            "description": "Oquilia's key for the figure."
+          },
+          {
+            "name": "measure",
+            "description": "What the figure counts, in our words from the record."
+          },
+          {
+            "name": "value",
+            "description": "The number as printed (crore for rupee amounts)."
+          },
+          {
+            "name": "unit",
+            "description": "Rs crore or count."
+          },
+          {
+            "name": "qualifier",
+            "description": "The record's own qualifier (over, more than, at least, approx.), if any."
+          },
+          {
+            "name": "period",
+            "description": "The period or as-of date, in the record's terms."
+          },
+          {
+            "name": "as_of",
+            "description": "The day the figure is as of, for ordering."
+          },
+          {
+            "name": "agency",
+            "description": "ED, CBI, MEA, MHA, Ministry of Finance or PIB."
+          },
+          {
+            "name": "record",
+            "description": "The record the figure is from."
+          },
+          {
+            "name": "record_date",
+            "description": "Date of the record."
+          },
+          {
+            "name": "locator",
+            "description": "Page, table, paragraph or answer."
+          },
+          {
+            "name": "quote",
+            "description": "The record's own words containing the figure (40 words at most)."
+          },
+          {
+            "name": "source_url",
+            "description": "The record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "fugitives-and-extradition-tracker-returns-by-year",
+      "path": "data/fugitives-and-extradition-tracker-returns-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Fugitives and Extradition Tracker: fugitives brought back to India by offence and year, 2019 to July 2026",
+      "hash": "sha256:0c66393cbcffa91dc9c56326f4910519df7f0eecfb8a16141b925a724ea710a9",
+      "sources": [
+        {
+          "title": "PIB background note on fugitives brought back to India, August 2026",
+          "path": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684943601.pdf"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "description": "PIB's offence category."
+          },
+          {
+            "name": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "brought_back",
+            "description": "Fugitives brought back, as printed; empty where PIB prints a dash."
+          },
+          {
+            "name": "year_note",
+            "description": "2026 covers January to July."
+          },
+          {
+            "name": "source_url",
+            "description": "PIB's note."
+          }
+        ]
+      }
+    },
+    {
+      "name": "fugitives-and-extradition-tracker-treaties",
+      "path": "data/fugitives-and-extradition-tracker-treaties.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Fugitives and Extradition Tracker: India's extradition treaties and arrangements",
+      "hash": "sha256:125c68e9b09726e442eca2af24c84757f10de122eedba65c2d726e48c2896466",
+      "sources": [
+        {
+          "title": "MEA, India's extradition treaties and arrangements",
+          "path": "https://www.mea.gov.in/leta.htm"
+        },
+        {
+          "title": "CBI, Extradition treaties page",
+          "path": "https://cbi.gov.in/extradition-treatie"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "description": "Country, as MEA lists it."
+          },
+          {
+            "name": "kind",
+            "description": "Treaty or Arrangement."
+          },
+          {
+            "name": "year",
+            "description": "Year of the treaty or arrangement, as MEA prints it."
+          },
+          {
+            "name": "cbi_year",
+            "description": "The year on the CBI's treaty page, where it differs from MEA's."
+          },
+          {
+            "name": "scope",
+            "description": "All extraditable offences, or narcotics offences only (Italy and Croatia)."
+          },
+          {
+            "name": "source_url",
+            "description": "MEA's list."
+          }
+        ]
+      }
+    },
+    {
+      "name": "global-scam-watch-cases",
+      "path": "data/global-scam-watch-cases.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Global Scam Watch: CBI and US Justice Department cases of cross-border fraud with an India link",
+      "hash": "sha256:845347bd820fafae06f8c684da0a227633ac3a83f51735b17bb7b3a69befe43c",
+      "sources": [
+        {
+          "title": "CBI press releases",
+          "path": "https://cbi.gov.in/press-releases"
+        },
+        {
+          "title": "US Department of Justice press releases",
+          "path": "https://www.justice.gov/news"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Date of the release."
+          },
+          {
+            "name": "agency",
+            "description": "CBI or US DOJ."
+          },
+          {
+            "name": "office",
+            "description": "The office that issued it."
+          },
+          {
+            "name": "category",
+            "description": "Fraud on people abroad, Trafficking to scam compounds, or Fraud on Indians run from abroad."
+          },
+          {
+            "name": "case_key",
+            "description": "Oquilia's key grouping releases about the same case."
+          },
+          {
+            "name": "operation",
+            "description": "The named operation, where the release gives one."
+          },
+          {
+            "name": "scheme",
+            "description": "How the fraud worked, as the release describes it."
+          },
+          {
+            "name": "victims_in",
+            "description": "Where the victims were."
+          },
+          {
+            "name": "india_link",
+            "description": "How the release ties the case to India: Investigated in India (CBI), Run from India, Money sent to India, or Defendant is a citizen of India."
+          },
+          {
+            "name": "india_detail",
+            "description": "The release's own words on that link."
+          },
+          {
+            "name": "amount_stated",
+            "description": "Amounts as the release states them, with its qualifiers. Never add across rows."
+          },
+          {
+            "name": "victims_stated",
+            "description": "Victims as the release states them."
+          },
+          {
+            "name": "stage",
+            "description": "Searches, arrest, chargesheet, indicted, charged, pleaded guilty, convicted at trial or sentenced."
+          },
+          {
+            "name": "detail",
+            "description": "Outcome and other facts from the release."
+          },
+          {
+            "name": "source_url",
+            "description": "The release on cbi.gov.in or justice.gov."
+          }
+        ]
+      }
+    },
+    {
+      "name": "global-scam-watch-rescue-timeline",
+      "path": "data/global-scam-watch-rescue-timeline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Global Scam Watch: rescue and repatriation figures over time",
+      "hash": "sha256:dc258dbe9d428f77ae25a18dabe28f1547351e3c206cbbdf21bfc2f5c1e7101d",
+      "sources": [
+        {
+          "title": "Rajya Sabha Question Diary No. 397, Status of repatriation of Indians from Southeast Asia (MEA)",
+          "path": "https://www.mea.gov.in/rajya-sabha?dtl/38608/QUESTION_DIARY_NO_397_STATUS_OF_REPATRIATION_OF_INDIANS_FROM_SOUTHEAST_ASIA"
+        },
+        {
+          "title": "Rajya Sabha Starred Question 117, Indian workers trapped in Cambodia (MEA)",
+          "path": "https://www.mea.gov.in/rajya-sabha?dtl/38692/QUESTION_NO_117_INDIAN_WORKERS_TRAPPED_IN_CAMBODIA"
+        },
+        {
+          "title": "UNODC, Inflection Point: Global Implications of Scam Centres, Underground Banking and Illicit Online Marketplaces (Technical Policy Brief, April 2025)",
+          "path": "https://www.unodc.org/roseap/uploads/documents/Publications/2025/Inflection_Point_2025.pdf"
+        },
+        {
+          "title": "MEA press release, Release and repatriation of 283 Indian nationals from Myanmar",
+          "path": "https://www.mea.gov.in/press-releases?dtl/39145/"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question 2317, Indians stranded on the Thailand-Myanmar border (MEA)",
+          "path": "https://www.mea.gov.in/rajya-sabha?dtl/39208/QUESTION_NO__2317_INDIANS_STRANDED_ON_THE_THAILANDMYANMAR_BORDER"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question 1346, Repatriation of citizens fallen victim to cyber slavery (MEA)",
+          "path": "https://www.mea.gov.in/rajya-sabha?dtl/40442/QUESTION_NO1346_REPATRIATION_OF_CITIZENS_FALLEN_VICTIM_TO_CYBER_SLAVERY"
+        },
+        {
+          "title": "Lok Sabha Starred Question 219, Indian Workers Stranded in South East Asian Countries (MEA)",
+          "path": "https://www.mea.gov.in/lok-sabha?dtl/40751/QUESTION_NO_219_INDIAN_WORKERS_STRANDED_IN_SOUTH_EAST_ASIAN_COUNTRIES"
+        },
+        {
+          "title": "MEA special briefing on the visit of the President of Myanmar",
+          "path": "https://www.mea.gov.in/media-briefings?dtl/41251/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Date of the record, or the as-of date it gives."
+          },
+          {
+            "name": "country",
+            "description": "Country of the scam compounds."
+          },
+          {
+            "name": "agency",
+            "description": "MEA or UNODC."
+          },
+          {
+            "name": "figure",
+            "description": "The number the record gives; empty when it gives none."
+          },
+          {
+            "name": "measure",
+            "description": "What the number counts, in the record's words. Measures differ between rows; do not add them."
+          },
+          {
+            "name": "record",
+            "description": "What the record says."
+          },
+          {
+            "name": "source_url",
+            "description": "The record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "global-scam-watch-rescues",
+      "path": "data/global-scam-watch-rescues.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Global Scam Watch: Indians rescued from scam centres in Cambodia, Lao PDR and Myanmar, 2022 to 2025",
+      "hash": "sha256:1f5dfe1e5ae25039225c37d7039bbb92dc7847250f1705169e2077b2c1f57628",
+      "sources": [
+        {
+          "title": "Lok Sabha Starred Question 219, Indian Workers Stranded in South East Asian Countries (MEA)",
+          "path": "https://www.mea.gov.in/lok-sabha?dtl/40751/QUESTION_NO_219_INDIAN_WORKERS_STRANDED_IN_SOUTH_EAST_ASIAN_COUNTRIES"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question 716, Indians trafficked to South East Asia (MEA)",
+          "path": "https://www.mea.gov.in/rajya-sabha?dtl/40659/QUESTION_NO-_716_INDIANS_TRAFFICKED_TO_SOUTH_EAST_ASIA"
+        },
+        {
+          "title": "Lok Sabha Unstarred Question 1259, Trafficking of Indians for cyber fraud in the overseas (MEA)",
+          "path": "https://www.mea.gov.in/lok-sabha?dtl/40695/QUESTION_NO1259_TRAFFICKING_OF_INDIANS_FOR_CYBER_FRAUD_IN_THE_OVERSEAS"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "description": "Country where the Indian Mission rescued them."
+          },
+          {
+            "name": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "rescued",
+            "description": "\"No. of Indian Nationals rescued\", as MEA prints it."
+          },
+          {
+            "name": "reported_on",
+            "description": "Day of the Parliament answer."
+          },
+          {
+            "name": "source_url",
+            "description": "The answer on mea.gov.in."
+          },
+          {
+            "name": "note",
+            "description": "Where MEA's answers differ."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-at-global-bodies-figures",
+      "path": "data/india-at-global-bodies-figures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India at the Global Bodies: IMF, World Bank and UNODC figures on India, as printed",
+      "hash": "sha256:fe1b8b530d97084e6a90ed839ffc983c4d4c008c3f0c8ee0b8d49114101722b5",
+      "sources": [
+        {
+          "title": "IMF Press Release No. 25/392, IMF Executive Board Concludes 2025 Article IV Consultation with India",
+          "path": "https://www.imf.org/en/news/articles/2025/11/24/pr-25392-india-imf-executive-board-concludes-2025-article-iv-consultation"
+        },
+        {
+          "title": "IMF, World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices (Chapter 1)",
+          "path": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/ch1.pdf"
+        },
+        {
+          "title": "World Bank, India Development Update: India and Artificial Intelligence - Seizing the Development Opportunity (October 2026)",
+          "path": "https://documents.worldbank.org/curated/en/099455510022634209/pdf/IDU-26df18db-fc2b-4e0b-91ed-be8ced3d9bce.pdf"
+        },
+        {
+          "title": "World Bank, India country overview (last updated 10 November 2025)",
+          "path": "https://www.worldbank.org/en/country/india/overview"
+        },
+        {
+          "title": "UNODC, World Drug Report 2026: Highlights (booklet, June 2026)",
+          "path": "https://www.unodc.org/documents/data-and-analysis/WDR_2026/WDR26_Highlights.pdf"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "figure_id",
+            "description": "Oquilia's key for the figure."
+          },
+          {
+            "name": "body",
+            "description": "IMF, World Bank or UNODC."
+          },
+          {
+            "name": "measure",
+            "description": "What the figure measures, in our words from the record."
+          },
+          {
+            "name": "value",
+            "description": "The number as printed."
+          },
+          {
+            "name": "unit",
+            "description": "percent or hectares."
+          },
+          {
+            "name": "period",
+            "description": "The year or fiscal year, in the record's terms."
+          },
+          {
+            "name": "record",
+            "description": "The record the figure is from."
+          },
+          {
+            "name": "record_date",
+            "description": "Date of the record."
+          },
+          {
+            "name": "locator",
+            "description": "Page, paragraph, table or box."
+          },
+          {
+            "name": "quote",
+            "description": "The record's own words containing the figure (40 words at most)."
+          },
+          {
+            "name": "source_url",
+            "description": "The record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-derivatives-monitor-sebi-studies",
+      "path": "data/india-derivatives-monitor-sebi-studies.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India Derivatives Monitor: SEBI's studies of individual traders in equity F&O, FY22 to FY26",
+      "hash": "sha256:7a303f2ccbd9d37e95cc929e7099aaa4b107091b68ccfc4f944d3dbfde896017",
+      "sources": [
+        {
+          "title": "SEBI study: Analysis of Profit and Loss of Individual Traders dealing in equity Futures and Options (F&O) Segment (FY22)",
+          "path": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2023/1674645296493.pdf"
+        },
+        {
+          "title": "SEBI study: Analysis of Profits and Losses in the Equity Derivatives Segment (FY22-FY24)",
+          "path": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1727085659479.pdf"
+        },
+        {
+          "title": "SEBI press release No. 22/2024: updated study on individual traders' losses in equity F&O, FY22 to FY24",
+          "path": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1727086965496.pdf"
+        },
+        {
+          "title": "SEBI study: Comparative study of growth in trading in Equity Derivatives Segment (EDS) vis-à-vis Cash Market after recent measures (FY25)",
+          "path": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1751900271726.pdf"
+        },
+        {
+          "title": "SEBI press release No. 39/2025: comparative study of growth in trading in the equity derivatives segment after recent measures",
+          "path": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1751900802566.pdf"
+        },
+        {
+          "title": "SEBI study: Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)",
+          "path": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf"
+        },
+        {
+          "title": "SEBI press release No. 50/2026: studies on retail participation, trading behaviour and profitability in equity derivatives",
+          "path": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787236407005.pdf"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "figure_id",
+            "description": "Oquilia's key for the figure."
+          },
+          {
+            "name": "study",
+            "description": "The SEBI study the figure belongs to."
+          },
+          {
+            "name": "study_published",
+            "description": "The day SEBI published the study."
+          },
+          {
+            "name": "financial_year",
+            "description": "The financial year or years the figure is for, as the study names them (FY26 is April 2025 to March 2026)."
+          },
+          {
+            "name": "measure",
+            "description": "What the figure counts, in our words from the record."
+          },
+          {
+            "name": "value",
+            "description": "The number as printed. Losses are printed as positive numbers with a loss label."
+          },
+          {
+            "name": "unit",
+            "description": "%, Rs, Rs lakh, Rs crore, Rs lakh crore, lakh, crore or times, as printed."
+          },
+          {
+            "name": "qualifier",
+            "description": "The record's own qualifier (about, around, nearly, close to, more than), if any."
+          },
+          {
+            "name": "table_heading",
+            "description": "For a figure from a table row: the column heading it sits under, as printed."
+          },
+          {
+            "name": "quote",
+            "description": "The record's own words containing the figure (40 words at most)."
+          },
+          {
+            "name": "record",
+            "description": "The study or press release."
+          },
+          {
+            "name": "record_date",
+            "description": "Date of the record."
+          },
+          {
+            "name": "locator",
+            "description": "Section, table and page."
+          },
+          {
+            "name": "source_url",
+            "description": "The record on sebi.gov.in."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-derivatives-monitor-volumes",
+      "path": "data/india-derivatives-monitor-volumes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India Derivatives Monitor: NSE equity F&O contracts, notional and premium turnover by year, month and day",
+      "hash": "sha256:14d772308412d89afbc19c1b214f0f5b4cbb4fc14862d310f4ab8ba33c295b31",
+      "sources": [
+        {
+          "title": "NSE: Business Growth in F&O Segment (statistics page)",
+          "path": "https://www.nseindia.in/market-data/business-growth-fo-segment"
+        },
+        {
+          "title": "NSE: F&O business growth, by financial year (data behind NSE's statistics page)",
+          "path": "https://www.nseindia.in/api/historicalOR/fo/tbg/yearly"
+        },
+        {
+          "title": "NSE: F&O business growth, by month, April 2025 to March 2026",
+          "path": "https://www.nseindia.in/api/historicalOR/fo/tbg/monthly?from=2025&to=2026"
+        },
+        {
+          "title": "NSE: F&O business growth, by month, April 2026 to date",
+          "path": "https://www.nseindia.in/api/historicalOR/fo/tbg/monthly?from=2026&to=2027"
+        },
+        {
+          "title": "NSE: F&O business growth, by day, November 2026",
+          "path": "https://www.nseindia.in/api/historicalOR/fo/tbg/daily?month=Nov&year=2026"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "table",
+            "description": "year, month or day: which of NSE's tables the row is from."
+          },
+          {
+            "name": "period",
+            "description": "The period as NSE prints it (2025-2026, Nov-2026, 27-Nov-2026)."
+          },
+          {
+            "name": "from",
+            "description": "First day of the period."
+          },
+          {
+            "name": "to",
+            "description": "Last day covered: the period's end, or the last trading day read for a period not yet over."
+          },
+          {
+            "name": "complete",
+            "description": "yes if the period was over when read; no for the current year and month."
+          },
+          {
+            "name": "index_futures_contracts",
+            "description": "Index futures, number of contracts."
+          },
+          {
+            "name": "index_futures_turnover_cr",
+            "description": "Index futures turnover, Rs crore."
+          },
+          {
+            "name": "stock_futures_contracts",
+            "description": "Stock futures, number of contracts."
+          },
+          {
+            "name": "stock_futures_turnover_cr",
+            "description": "Stock futures turnover, Rs crore."
+          },
+          {
+            "name": "index_options_contracts",
+            "description": "Index options, number of contracts."
+          },
+          {
+            "name": "index_options_notional_cr",
+            "description": "Index options notional turnover, Rs crore."
+          },
+          {
+            "name": "index_options_premium_cr",
+            "description": "Index options premium turnover, Rs crore."
+          },
+          {
+            "name": "stock_options_contracts",
+            "description": "Stock options, number of contracts."
+          },
+          {
+            "name": "stock_options_notional_cr",
+            "description": "Stock options notional turnover, Rs crore."
+          },
+          {
+            "name": "stock_options_premium_cr",
+            "description": "Stock options premium turnover, Rs crore."
+          },
+          {
+            "name": "total_contracts",
+            "description": "NSE's total contracts."
+          },
+          {
+            "name": "total_turnover_notional_cr",
+            "description": "NSE's total turnover with options at notional value, Rs crore."
+          },
+          {
+            "name": "total_turnover_premium_view_cr",
+            "description": "NSE's total turnover with futures at full value and options at premium, Rs crore."
+          },
+          {
+            "name": "options_premium_cr",
+            "description": "Our sum of index options and stock options premium turnover from the same row, Rs crore."
+          },
+          {
+            "name": "source_url",
+            "description": "The NSE table the row was read from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-global-rankings",
+      "path": "data/india-global-rankings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India in global rankings: rank and score in world indices, edition by edition",
+      "hash": "sha256:a01dd3d22e83f2a8c519c2a4bd1215585f0789c5132ef4d0959e992ba3c544fc",
+      "sources": [
+        {
+          "title": "Corruption Perceptions Index (Transparency International)",
+          "path": "https://www.transparency.org/en/cpi"
+        },
+        {
+          "title": "WJP Rule of Law Index (World Justice Project)",
+          "path": "https://worldjusticeproject.org/rule-of-law-index/"
+        },
+        {
+          "title": "Freedom in the World (Freedom House)",
+          "path": "https://freedomhouse.org/report/freedom-world"
+        },
+        {
+          "title": "World Press Freedom Index (Reporters Without Borders (RSF))",
+          "path": "https://rsf.org/en/index"
+        },
+        {
+          "title": "Basel AML Index (Basel Institute on Governance)",
+          "path": "https://index.baselgovernance.org/"
+        },
+        {
+          "title": "FATF mutual evaluation status (Financial Action Task Force (FATF))",
+          "path": "https://www.fatf-gafi.org/en/countries/detail/India.html"
+        },
+        {
+          "title": "Human Development Index (United Nations Development Programme (UNDP))",
+          "path": "https://hdr.undp.org/data-center/human-development-index"
+        },
+        {
+          "title": "SDG Index (Sustainable Development Report) (Sustainable Development Solutions Network (SDSN))",
+          "path": "https://dashboards.sdgindex.org/"
+        },
+        {
+          "title": "Global Hunger Index (Welthungerhilfe and partners)",
+          "path": "https://www.globalhungerindex.org/"
+        },
+        {
+          "title": "Global Food Security Index (Economist Impact (formerly The Economist Intelligence Unit))",
+          "path": "https://insights.economistenterprise.com/sustainability/project/food-security-index/"
+        },
+        {
+          "title": "Global Gender Gap Index (World Economic Forum)",
+          "path": "https://www.weforum.org/publications/series/global-gender-gap-report/"
+        },
+        {
+          "title": "World Happiness Report (World Happiness Report (Wellbeing Research Centre, University of Oxford, with Gallup and the UN SDSN))",
+          "path": "https://worldhappiness.report/"
+        },
+        {
+          "title": "Global Innovation Index (World Intellectual Property Organization (WIPO))",
+          "path": "https://www.wipo.int/en/web/global-innovation-index"
+        },
+        {
+          "title": "IMD World Competitiveness Ranking (IMD World Competitiveness Center)",
+          "path": "https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-competitiveness-ranking/"
+        },
+        {
+          "title": "Index of Economic Freedom (The Heritage Foundation)",
+          "path": "https://www.heritage.org/index/"
+        },
+        {
+          "title": "Global Talent Competitiveness Index (INSEAD)",
+          "path": "https://www.globaltalentcompetitivenessindex.org/"
+        },
+        {
+          "title": "Network Readiness Index (Portulans Institute)",
+          "path": "https://networkreadinessindex.org/"
+        },
+        {
+          "title": "Government AI Readiness Index (Oxford Insights)",
+          "path": "https://oxfordinsights.com/ai-readiness/government-ai-readiness-index-2025/"
+        },
+        {
+          "title": "Logistics Performance Index (World Bank)",
+          "path": "https://lpi.worldbank.org/"
+        },
+        {
+          "title": "Travel & Tourism Development Index (World Economic Forum)",
+          "path": "https://www.weforum.org/publications/series/travel-and-tourism-development-index/"
+        },
+        {
+          "title": "Henley Passport Index (Henley & Partners (data from IATA))",
+          "path": "https://www.henleyglobal.com/passport-index"
+        },
+        {
+          "title": "Global Peace Index (Institute for Economics & Peace (IEP))",
+          "path": "https://www.economicsandpeace.org/"
+        },
+        {
+          "title": "Global Terrorism Index (Institute for Economics & Peace (IEP))",
+          "path": "https://www.economicsandpeace.org/"
+        },
+        {
+          "title": "Global Cybersecurity Index (International Telecommunication Union (ITU))",
+          "path": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx"
+        },
+        {
+          "title": "Environmental Performance Index (Yale Center for Environmental Law & Policy and Columbia University (CIESIN))",
+          "path": "https://epi.yale.edu/"
+        },
+        {
+          "title": "Climate Change Performance Index (Germanwatch and NewClimate Institute)",
+          "path": "https://ccpi.org/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "index_id",
+            "description": "Short identifier of the index."
+          },
+          {
+            "name": "index_title",
+            "description": "The index."
+          },
+          {
+            "name": "publisher",
+            "description": "Who publishes it."
+          },
+          {
+            "name": "theme",
+            "description": "Oquilia's grouping: governance, people, economy, security or environment."
+          },
+          {
+            "name": "edition",
+            "description": "The edition, labelled exactly as the publisher labels it."
+          },
+          {
+            "name": "published",
+            "description": "Publication date as precisely as the publisher gives it: YYYY, YYYY-MM or YYYY-MM-DD."
+          },
+          {
+            "name": "data_year",
+            "description": "The year(s) the data describe, where the publisher states them separately (HDI, World Happiness Report, Global Terrorism Index)."
+          },
+          {
+            "name": "rank",
+            "description": "India's rank as published; empty where the index gives no rank or the publisher's document could not be read."
+          },
+          {
+            "name": "out_of",
+            "description": "Countries or economies ranked in that edition."
+          },
+          {
+            "name": "last_rank",
+            "description": "Where ties share a rank without gaps, or positions are left empty, the last rank printed; otherwise empty."
+          },
+          {
+            "name": "score",
+            "description": "India's score as a number; empty where none was published or read."
+          },
+          {
+            "name": "score_printed",
+            "description": "The score exactly as printed, keeping trailing zeros."
+          },
+          {
+            "name": "score_scale",
+            "description": "The scale of the score."
+          },
+          {
+            "name": "status",
+            "description": "A status or tier, for editions that give one (Freedom House, Heritage, FATF, ITU 2024)."
+          },
+          {
+            "name": "rank_comparable",
+            "description": "What the publisher says about comparing ranks across editions: comparable, not-comparable, limited or not-stated."
+          },
+          {
+            "name": "score_comparable",
+            "description": "The same for scores."
+          },
+          {
+            "name": "note",
+            "description": "Ties, ranges and other notes on the edition."
+          },
+          {
+            "name": "source_title",
+            "description": "The publisher's document the figures were read from."
+          },
+          {
+            "name": "source_url",
+            "description": "Its address."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-gold-monitor-all-rows",
+      "path": "data/india-gold-monitor-all-rows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India Gold Monitor: every figure on the page",
+      "hash": "sha256:8576a034c0ee43fbcbabde0c7f357f2f603a55d9ed0324078ed46d42b2b8a719",
+      "sources": [
+        {
+          "title": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026",
+          "path": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24125"
+        },
+        {
+          "title": "Lok Sabha unstarred question 2479, answered 15 December 2025: Increase in Gold and Silver Prices (Ministry of Finance (Department of Economic Affairs))",
+          "path": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2479_CMXSBj.pdf?source=lsapps"
+        },
+        {
+          "title": "Lok Sabha unstarred question 399, answered 21 July 2026: Increase in Import Duty on Gold and Silver (Ministry of Commerce and Industry (Department of Commerce))",
+          "path": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU399_YLi1uD.pdf?source=lsapps"
+        },
+        {
+          "title": "Lok Sabha unstarred question 2373, answered 3 August 2026: Increasing Gold loans (Ministry of Finance (Department of Financial Services))",
+          "path": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2373_6izKef.pdf?source=lsapps"
+        },
+        {
+          "title": "RBI/2025-26/47: Reserve Bank of India (Lending Against Gold and Silver Collateral) Directions, 2025",
+          "path": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12859"
+        },
+        {
+          "title": "RBI, Sovereign Gold Bond Scheme page (list of press releases)",
+          "path": "https://www.rbi.org.in/scripts/bs_swarnabharat.aspx"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "section",
+            "description": "Which table of the page the row belongs to (reserves-half-yearly, imports-monthly, sgb-redemption-price ...)."
+          },
+          {
+            "name": "period",
+            "description": "The period or date, in the record's terms."
+          },
+          {
+            "name": "as_of",
+            "description": "The day (YYYY-MM-DD) or month (YYYY-MM) the figure is for, for ordering; empty where the record gives a year only."
+          },
+          {
+            "name": "item",
+            "description": "What is measured: gold, a bank group, a country, an SGB series, a loan band."
+          },
+          {
+            "name": "measure",
+            "description": "Which figure of the item, in our words from the record."
+          },
+          {
+            "name": "value",
+            "description": "The number as printed."
+          },
+          {
+            "name": "unit",
+            "description": "The unit as printed (metric tonnes, US$ million, Rs crore, ₹ per gram, per cent ...)."
+          },
+          {
+            "name": "qualifier",
+            "description": "The record's own qualifier (about, provisional), if any."
+          },
+          {
+            "name": "record",
+            "description": "The record the figure is from."
+          },
+          {
+            "name": "record_date",
+            "description": "Date of the record (for an undated page, the day it was read)."
+          },
+          {
+            "name": "locator",
+            "description": "Table, row, paragraph or answer."
+          },
+          {
+            "name": "quote",
+            "description": "The record's own words containing the figure (40 words at most)."
+          },
+          {
+            "name": "source_url",
+            "description": "The record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-gold-monitor-imports",
+      "path": "data/india-gold-monitor-imports.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India Gold Monitor: India's gold imports by month, year and country",
+      "hash": "sha256:6aeb3fda696ee13a7699b2780947237f42d6b85fe08274f34efb84d4d0815ca4",
+      "sources": [
+        {
+          "title": "PIB, Ministry of Commerce & Industry: foreign trade release for October 2026",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335914"
+        },
+        {
+          "title": "Annex to that release: quick estimates for selected major commodities, October 2026",
+          "path": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10476_20261113_22550501.pdf"
+        },
+        {
+          "title": "Lok Sabha unstarred question 2479, answered 15 December 2025: Increase in Gold and Silver Prices (Ministry of Finance (Department of Economic Affairs))",
+          "path": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2479_CMXSBj.pdf?source=lsapps"
+        },
+        {
+          "title": "Lok Sabha unstarred question 3978, answered 18 August 2025: Revenue through Import of Gold (Ministry of Finance (Department of Revenue))",
+          "path": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3978_V3Hmtp.pdf?source=lsapps"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "section",
+            "description": "Which table of the page the row belongs to (reserves-half-yearly, imports-monthly, sgb-redemption-price ...)."
+          },
+          {
+            "name": "period",
+            "description": "The period or date, in the record's terms."
+          },
+          {
+            "name": "as_of",
+            "description": "The day (YYYY-MM-DD) or month (YYYY-MM) the figure is for, for ordering; empty where the record gives a year only."
+          },
+          {
+            "name": "item",
+            "description": "What is measured: gold, a bank group, a country, an SGB series, a loan band."
+          },
+          {
+            "name": "measure",
+            "description": "Which figure of the item, in our words from the record."
+          },
+          {
+            "name": "value",
+            "description": "The number as printed."
+          },
+          {
+            "name": "unit",
+            "description": "The unit as printed (metric tonnes, US$ million, Rs crore, ₹ per gram, per cent ...)."
+          },
+          {
+            "name": "qualifier",
+            "description": "The record's own qualifier (about, provisional), if any."
+          },
+          {
+            "name": "record",
+            "description": "The record the figure is from."
+          },
+          {
+            "name": "record_date",
+            "description": "Date of the record (for an undated page, the day it was read)."
+          },
+          {
+            "name": "locator",
+            "description": "Table, row, paragraph or answer."
+          },
+          {
+            "name": "quote",
+            "description": "The record's own words containing the figure (40 words at most)."
+          },
+          {
+            "name": "source_url",
+            "description": "The record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-gold-monitor-reserves",
+      "path": "data/india-gold-monitor-reserves.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India Gold Monitor: RBI's gold reserves in tonnes and in value",
+      "hash": "sha256:a1da283dc42c59f1ecde0925de98da0c0a5496dd42c773013c7544f47ccc78fa",
+      "sources": [
+        {
+          "title": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026",
+          "path": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24125"
+        },
+        {
+          "title": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: October 2025 - March 2026",
+          "path": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811"
+        },
+        {
+          "title": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2025",
+          "path": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23437"
+        },
+        {
+          "title": "RBI Weekly Statistical Supplement, 27 November 2026: Foreign Exchange Reserves",
+          "path": "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28864"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "section",
+            "description": "Which table of the page the row belongs to (reserves-half-yearly, imports-monthly, sgb-redemption-price ...)."
+          },
+          {
+            "name": "period",
+            "description": "The period or date, in the record's terms."
+          },
+          {
+            "name": "as_of",
+            "description": "The day (YYYY-MM-DD) or month (YYYY-MM) the figure is for, for ordering; empty where the record gives a year only."
+          },
+          {
+            "name": "item",
+            "description": "What is measured: gold, a bank group, a country, an SGB series, a loan band."
+          },
+          {
+            "name": "measure",
+            "description": "Which figure of the item, in our words from the record."
+          },
+          {
+            "name": "value",
+            "description": "The number as printed."
+          },
+          {
+            "name": "unit",
+            "description": "The unit as printed (metric tonnes, US$ million, Rs crore, ₹ per gram, per cent ...)."
+          },
+          {
+            "name": "qualifier",
+            "description": "The record's own qualifier (about, provisional), if any."
+          },
+          {
+            "name": "record",
+            "description": "The record the figure is from."
+          },
+          {
+            "name": "record_date",
+            "description": "Date of the record (for an undated page, the day it was read)."
+          },
+          {
+            "name": "locator",
+            "description": "Table, row, paragraph or answer."
+          },
+          {
+            "name": "quote",
+            "description": "The record's own words containing the figure (40 words at most)."
+          },
+          {
+            "name": "source_url",
+            "description": "The record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-gold-monitor-sgb-prices",
+      "path": "data/india-gold-monitor-sgb-prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India Gold Monitor: Sovereign Gold Bond issue and redemption prices announced by RBI",
+      "hash": "sha256:53235e76482cccf42aae17d48bcab0264adf33d2cef123b5ae0a9cf71a557dad",
+      "sources": [
+        {
+          "title": "RBI, Sovereign Gold Bond Scheme page (list of press releases)",
+          "path": "https://www.rbi.org.in/scripts/bs_swarnabharat.aspx"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "section",
+            "description": "Which table of the page the row belongs to (reserves-half-yearly, imports-monthly, sgb-redemption-price ...)."
+          },
+          {
+            "name": "period",
+            "description": "The period or date, in the record's terms."
+          },
+          {
+            "name": "as_of",
+            "description": "The day (YYYY-MM-DD) or month (YYYY-MM) the figure is for, for ordering; empty where the record gives a year only."
+          },
+          {
+            "name": "item",
+            "description": "What is measured: gold, a bank group, a country, an SGB series, a loan band."
+          },
+          {
+            "name": "measure",
+            "description": "Which figure of the item, in our words from the record."
+          },
+          {
+            "name": "value",
+            "description": "The number as printed."
+          },
+          {
+            "name": "unit",
+            "description": "The unit as printed (metric tonnes, US$ million, Rs crore, ₹ per gram, per cent ...)."
+          },
+          {
+            "name": "qualifier",
+            "description": "The record's own qualifier (about, provisional), if any."
+          },
+          {
+            "name": "record",
+            "description": "The record the figure is from."
+          },
+          {
+            "name": "record_date",
+            "description": "Date of the record (for an undated page, the day it was read)."
+          },
+          {
+            "name": "locator",
+            "description": "Table, row, paragraph or answer."
+          },
+          {
+            "name": "quote",
+            "description": "The record's own words containing the figure (40 words at most)."
+          },
+          {
+            "name": "source_url",
+            "description": "The record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-seizure-official-totals",
+      "path": "data/india-seizure-official-totals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India seizure totals as printed by DRI, NCB, NCRB and UNODC",
+      "hash": "sha256:f0e5a7acd50fe7b0fbe65a8d4e227d9984a7ef16d3bc644503ffb91c213a453e",
+      "sources": [
+        {
+          "title": "Smuggling in India Report 2024-25",
+          "path": "https://dri.nic.in/writereaddata/smuggling_in_india_report_2024-25.pdf"
+        },
+        {
+          "title": "Ministry of Home Affairs, written reply in Parliament: Action against drug trafficking (PIB release 2291039)",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291039"
+        },
+        {
+          "title": "Ministry of Home Affairs, written reply in Parliament: Prevention of smuggling of narcotic substances (PIB release 2294796)",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294796"
+        },
+        {
+          "title": "Ministry of Home Affairs, written reply in Parliament: Cross-border narcotics trafficking and border security (PIB release 2291048)",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291048"
+        },
+        {
+          "title": "UNODC World Drug Report 2026, statistical annex",
+          "path": "https://www.unodc.org/documents/data-and-analysis/WDR_2026/Annex/7.1_Drug_seizures_2015-2024.xlsx"
+        },
+        {
+          "title": "UNODC World Drug Report 2026, Highlights",
+          "path": "https://www.unodc.org/documents/data-and-analysis/WDR_2026/WDR26_Highlights.pdf"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "table",
+            "description": "Key of the official table the figure belongs to."
+          },
+          {
+            "name": "table_title",
+            "description": "That table's title."
+          },
+          {
+            "name": "period",
+            "description": "Year or financial year as the source labels it (FY 2024-25 is April 2024 to March 2025)."
+          },
+          {
+            "name": "item",
+            "description": "What is counted, in the source's own words."
+          },
+          {
+            "name": "measure",
+            "description": "Seizures, quantity, value, cases or arrests."
+          },
+          {
+            "name": "value",
+            "description": "The figure as printed."
+          },
+          {
+            "name": "unit",
+            "description": "Its unit, as printed."
+          },
+          {
+            "name": "compiled_by",
+            "description": "Who compiled the figure."
+          },
+          {
+            "name": "source_title",
+            "description": "The document it was read from."
+          },
+          {
+            "name": "source_url",
+            "description": "That document."
+          },
+          {
+            "name": "locator",
+            "description": "Page, figure, table or annexure in that document."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-smuggling-seizures",
+      "path": "data/india-smuggling-seizures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India smuggling and drug seizures from official releases, 2026",
+      "hash": "sha256:301de43735b636419aba00a20d075b4e2ceb9984b751ae88a5582e22de25d3b4",
+      "sources": [
+        {
+          "title": "Press Information Bureau releases (Ministry of Finance, Ministry of Home Affairs, Ministry of Defence)",
+          "path": "https://www.pib.gov.in/allRel.aspx"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Stable row identifier: the PIB release id and the seizure's order in it."
+          },
+          {
+            "name": "date",
+            "description": "Seizure date as the release states it; where it states none, the release date (the note says so)."
+          },
+          {
+            "name": "release_date",
+            "description": "Date the PIB release was posted."
+          },
+          {
+            "name": "agency",
+            "description": "DRI, Customs, NCB, CBN or Indian Coast Guard."
+          },
+          {
+            "name": "with_agencies",
+            "description": "Other agencies the release names as taking part."
+          },
+          {
+            "name": "commodity_group",
+            "description": "gold, narcotics, wildlife, currency, cigarettes or other."
+          },
+          {
+            "name": "drug",
+            "description": "For narcotics: the drug family used for the per-drug totals."
+          },
+          {
+            "name": "commodity",
+            "description": "What was seized, in the release's own terms."
+          },
+          {
+            "name": "quantity",
+            "description": "Quantity as a number in the unit column; empty when the release gives none."
+          },
+          {
+            "name": "unit",
+            "description": "kg, grams, MT, sticks, tablets, litres and so on, as printed."
+          },
+          {
+            "name": "quantity_as_printed",
+            "description": "The quantity exactly as the release prints it."
+          },
+          {
+            "name": "value_rs_crore",
+            "description": "The agency's own estimate in Rs crore; empty when the release gives none."
+          },
+          {
+            "name": "value_as_printed",
+            "description": "The value exactly as the release prints it."
+          },
+          {
+            "name": "place",
+            "description": "Port, airport, road or town as the release names it."
+          },
+          {
+            "name": "state",
+            "description": "State or Union Territory; several are separated by semicolons."
+          },
+          {
+            "name": "note",
+            "description": "How the row was read, where that needs saying."
+          },
+          {
+            "name": "source_url",
+            "description": "The PIB release."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-space-economy-budget",
+      "path": "data/india-space-economy-budget.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India's space economy: the Department of Space's budget, 2015-16 to 2026-27",
+      "hash": "sha256:9c369185e302ce0f7f22c78998d7689a00e1674732fb2e712b8207b780e96190",
+      "sources": [
+        {
+          "title": "Union Budget 2017-18, Notes on Demands for Grants, Demand No. 91 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2017-2018/ub2017-18/eb/sbe91.pdf"
+        },
+        {
+          "title": "Union Budget 2018-19, Notes on Demands for Grants, Demand No. 91 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2018-2019/ub2018-19/eb/sbe91.pdf"
+        },
+        {
+          "title": "Union Budget 2019-20, Notes on Demands for Grants, Demand No. 93 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2019-20/doc/eb/sbe93.pdf"
+        },
+        {
+          "title": "Union Budget 2020-21, Notes on Demands for Grants, Demand No. 94 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2020-21/doc/eb/sbe94.pdf"
+        },
+        {
+          "title": "Union Budget 2021-22, Notes on Demands for Grants, Demand No. 94 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2021-22/doc/eb/sbe94.pdf"
+        },
+        {
+          "title": "Union Budget 2022-23, Notes on Demands for Grants, Demand No. 95 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2022-23/doc/eb/sbe95.pdf"
+        },
+        {
+          "title": "Union Budget 2023-24, Notes on Demands for Grants, Demand No. 95 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2023-24/doc/eb/sbe95.pdf"
+        },
+        {
+          "title": "Union Budget 2024-25, Notes on Demands for Grants, Demand No. 95 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2024-25/doc/eb/sbe95.pdf"
+        },
+        {
+          "title": "Union Budget 2025-26, Notes on Demands for Grants, Demand No. 95 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/budget2025-26/doc/eb/sbe95.pdf"
+        },
+        {
+          "title": "Union Budget 2026-27, Notes on Demands for Grants, Demand No. 95 (Department of Space)",
+          "path": "https://www.indiabudget.gov.in/doc/eb/sbe95.pdf"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "budget_document",
+            "description": "The Union Budget whose document prints the figure."
+          },
+          {
+            "name": "demand_no",
+            "description": "The Department of Space's demand number in that budget."
+          },
+          {
+            "name": "financial_year",
+            "description": "The financial year the figure is for."
+          },
+          {
+            "name": "stage",
+            "description": "Budget estimate, Revised estimate or Actual."
+          },
+          {
+            "name": "rs_crore",
+            "description": "Net of recoveries, Rs crore, as printed."
+          },
+          {
+            "name": "record",
+            "description": "The budget document."
+          },
+          {
+            "name": "record_date",
+            "description": "The day the budget was presented."
+          },
+          {
+            "name": "page",
+            "description": "Printed page of the Department's statement."
+          },
+          {
+            "name": "source_url",
+            "description": "The document on indiabudget.gov.in."
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-space-economy-commercial-revenue",
+      "path": "data/india-space-economy-commercial-revenue.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "India's space economy: NSIL's revenue and the foreign exchange earned from foreign satellite launches",
+      "hash": "sha256:e03d20b99a8236b8f697bf7a9b11d1a665cdc73489b0e6411cd177c7f128548e",
+      "sources": [
+        {
+          "title": "NewSpace India Limited, Annual Report 2019-20",
+          "path": "https://www.nsilindia.co.in/sites/default/files/English%20NSIL%20Annual%20Report%202019-20%20.pdf"
+        },
+        {
+          "title": "NewSpace India Limited, Annual Report 2020-21",
+          "path": "https://www.nsilindia.co.in/sites/default/files/NSIL%20Annual%20Report%202020-21%20-%20English.pdf"
+        },
+        {
+          "title": "NewSpace India Limited, Annual Report 2022-23",
+          "path": "https://www.nsilindia.co.in/sites/default/files/u1/Annual%20Report-2022-23%20-%20English.pdf"
+        },
+        {
+          "title": "NewSpace India Limited, Annual Report 2023-24",
+          "path": "https://nsilindia.co.in/sites/default/files/u1/Annual%20Report-2023-24%20-%20English.pdf"
+        },
+        {
+          "title": "NewSpace India Limited, 6th Annual Report 2024-25",
+          "path": "https://www.nsilindia.co.in/sites/default/files/NSIL-Annual-Report-2024-25.pdf"
+        },
+        {
+          "title": "PIB, Department of Space: written reply in the Lok Sabha on launches by NSIL (Unstarred Question 4163)",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115229"
+        },
+        {
+          "title": "PIB, Department of Space: written reply in the Rajya Sabha on India's space launch programme",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288300"
+        },
+        {
+          "title": "PIB, Department of Space: written reply in the Lok Sabha on foreign and Indian satellites launched (Unstarred Question 2217)",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110830"
+        },
+        {
+          "title": "PIB, Department of Space: address on satellite communication at India Mobile Congress 2025",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176408"
+        },
+        {
+          "title": "PIB, Department of Space: reply to a starred question in the Rajya Sabha on the space economy and start-ups",
+          "path": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220433"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "series",
+            "description": "Which record the row comes from: NSIL annual report, Lok Sabha reply, Rajya Sabha reply, or the foreign exchange statements."
+          },
+          {
+            "name": "subject",
+            "description": "NSIL, or launches of foreign satellites."
+          },
+          {
+            "name": "measure",
+            "description": "What the figure measures."
+          },
+          {
+            "name": "period",
+            "description": "Financial year, or the period the record states."
+          },
+          {
+            "name": "basis",
+            "description": "As first reported, as the next report prints it, restated, or as given to Parliament."
+          },
+          {
+            "name": "value",
+            "description": "The figure as printed, in the unit column."
+          },
+          {
+            "name": "unit",
+            "description": "Rs lakh, Rs crore, USD million or EUR million, as the record prints it."
+          },
+          {
+            "name": "qualifier",
+            "description": "The record's own qualifier (estimate, nearly, about, over), if any."
+          },
+          {
+            "name": "quote",
+            "description": "For the foreign exchange statements: the record's words containing the figure."
+          },
+          {
+            "name": "record",
+            "description": "The record."
+          },
+          {
+            "name": "record_date",
+            "description": "The record's date."
+          },
+          {
+            "name": "locator",
+            "description": "Where in the record."
+          },
+          {
+            "name": "source_url",
+            "description": "The record's official link."
+          }
+        ]
+      }
+    },
+    {
+      "name": "party-income-2024-25",
+      "path": "data/party-income-2024-25.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Political party income and spending, 2024-25",
+      "hash": "sha256:e617d5d711f1f38b9d6459cb70df21a503f6f5fedb87a8c1bf59bb8e33c1cd93",
+      "sources": [
+        {
+          "title": "Annual audited accounts of political parties, Election Commission of India",
+          "path": "https://www.eci.gov.in/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "party",
+            "description": "Party, as the Commission's list names it."
+          },
+          {
+            "name": "total_income_rs_2024_25",
+            "description": "Total income for the year to 31 March 2025, rupees."
+          },
+          {
+            "name": "total_income_rs_2023_24",
+            "description": "Total income for the year to 31 March 2024, as the same account prints it."
+          },
+          {
+            "name": "total_expenditure_rs_2024_25",
+            "description": "Total expenditure, 2024-25."
+          },
+          {
+            "name": "total_expenditure_rs_2023_24",
+            "description": "Total expenditure, 2023-24."
+          },
+          {
+            "name": "result_rs_2024_25",
+            "description": "Income less expenditure as printed; negative when expenditure exceeded income."
+          },
+          {
+            "name": "donation_line_as_printed",
+            "description": "The income line that holds donations, as printed."
+          },
+          {
+            "name": "donations_rs_2024_25",
+            "description": "That line for 2024-25."
+          },
+          {
+            "name": "election_line_as_printed",
+            "description": "The expenditure line for elections, as printed."
+          },
+          {
+            "name": "election_expenditure_rs_2024_25",
+            "description": "That line for 2024-25."
+          },
+          {
+            "name": "largest_income_head_as_printed",
+            "description": "The account's largest head of income."
+          },
+          {
+            "name": "largest_income_head_rs_2024_25",
+            "description": "Its amount."
+          },
+          {
+            "name": "audit_report_date",
+            "description": "Date of the audit report on the account."
+          },
+          {
+            "name": "oquilia_page",
+            "description": "Oquilia's page on the account, line by line."
+          },
+          {
+            "name": "source_url",
+            "description": "The account as the Election Commission publishes it."
+          }
+        ]
+      }
+    },
+    {
+      "name": "pattern-lab-figures",
+      "path": "data/pattern-lab-figures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Pattern Lab: figures computed across Oquilia's datasets",
+      "hash": "sha256:ff36203162298714fc1f6072f716e776962f02317a548a37cff59334399394fb",
+      "sources": [
+        {
+          "title": "Rajasthan Anti-Corruption Bureau press releases",
+          "path": "https://home.rajasthan.gov.in/content/homeportal/en/acbdepartment/pressrelease.html"
+        },
+        {
+          "title": "Telangana Anti-Corruption Bureau",
+          "path": "https://acb.telangana.gov.in/"
+        },
+        {
+          "title": "CDSCO: drug alerts, not of standard quality and spurious (SUGAM)",
+          "path": "https://cdscoonline.gov.in/CDSCO/viewPublicNSQDrug"
+        },
+        {
+          "title": "Lok Sabha questions and answers",
+          "path": "https://sansad.in/ls/questions/questions-and-answers"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "description": "The edition, as YYYY-MM."
+          },
+          {
+            "name": "finding",
+            "description": "The finding's key."
+          },
+          {
+            "name": "measure",
+            "description": "What the figure counts."
+          },
+          {
+            "name": "breakdown",
+            "description": "The State, year, month, index or record the figure is for."
+          },
+          {
+            "name": "period",
+            "description": "The period or date it covers."
+          },
+          {
+            "name": "value",
+            "description": "The figure: our count from the dataset, or the number as the record prints it."
+          },
+          {
+            "name": "base",
+            "description": "For a share, the count it is a share of; empty otherwise."
+          },
+          {
+            "name": "share_pct",
+            "description": "value as a percentage of base, to one decimal place; empty when there is no base."
+          },
+          {
+            "name": "unit",
+            "description": "cases, items, indices, countries, people, persons, fugitives, kendras or per cent."
+          },
+          {
+            "name": "oquilia_page",
+            "description": "The Oquilia page the figure comes from."
+          },
+          {
+            "name": "oquilia_download",
+            "description": "The Oquilia download it is computed from, where there is one."
+          },
+          {
+            "name": "record_url",
+            "description": "The official record, for figures read from one record."
+          }
+        ]
+      }
+    },
+    {
+      "name": "remittance-costs-to-india",
+      "path": "data/remittance-costs-to-india.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Cost of sending money to India, by provider: the World Bank's Q3 2025 survey",
+      "hash": "sha256:14097b967430d06ee328ee2b11c98af721d94505616ee224d78cb2baddd99175",
+      "sources": [
+        {
+          "title": "World Bank, Remittance Prices Worldwide (Complete Dataset)",
+          "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx"
+        },
+        {
+          "title": "World Bank Data Catalog: Remittance Prices Worldwide (licence: CC BY 4.0)",
+          "path": "https://datacatalog.worldbank.org/search/dataset/0037898/remittance-prices-worldwide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter",
+            "description": "Survey quarter."
+          },
+          {
+            "name": "sending_country",
+            "description": "Country the money is sent from."
+          },
+          {
+            "name": "currency",
+            "description": "Currency the survey amounts were priced in."
+          },
+          {
+            "name": "amount_200_local",
+            "description": "The amount priced in that currency for the survey's USD 200 band."
+          },
+          {
+            "name": "amount_500_local",
+            "description": "The amount priced for the USD 500 band."
+          },
+          {
+            "name": "provider",
+            "description": "Remittance service provider, as the survey names it (RPW: firm)."
+          },
+          {
+            "name": "firm_type",
+            "description": "Type of provider, as the survey labels it (RPW: firm_type)."
+          },
+          {
+            "name": "payment_instrument",
+            "description": "How the sender pays (RPW: payment instrument)."
+          },
+          {
+            "name": "access_point",
+            "description": "Where the sender starts the transfer (RPW: access point)."
+          },
+          {
+            "name": "receiving_method",
+            "description": "How the money reaches the receiver (RPW: pickup method)."
+          },
+          {
+            "name": "speed",
+            "description": "Time until the money is available to the receiver (RPW: speed actual)."
+          },
+          {
+            "name": "transparent",
+            "description": "yes if the provider disclosed the exchange rate it applied; only these are averaged."
+          },
+          {
+            "name": "fee_200_local",
+            "description": "Fee for the USD 200 band, in the sending currency."
+          },
+          {
+            "name": "fx_margin_200_pct",
+            "description": "Exchange-rate margin over the interbank rate, per cent, USD 200 band."
+          },
+          {
+            "name": "total_cost_200_pct",
+            "description": "Total cost as a percentage of the amount sent, USD 200 band."
+          },
+          {
+            "name": "fee_500_local",
+            "description": "Fee for the USD 500 band, in the sending currency."
+          },
+          {
+            "name": "fx_margin_500_pct",
+            "description": "Exchange-rate margin, per cent, USD 500 band."
+          },
+          {
+            "name": "total_cost_500_pct",
+            "description": "Total cost, per cent, USD 500 band; empty where the survey records none."
+          },
+          {
+            "name": "exchange_rate_200",
+            "description": "Rupees per unit of the sending currency the provider applied, USD 200 band."
+          },
+          {
+            "name": "interbank_rate",
+            "description": "The interbank rate the survey compared it with."
+          },
+          {
+            "name": "rpw_note",
+            "description": "The survey's own note on the service, if any."
+          },
+          {
+            "name": "date_collected",
+            "description": "Day the survey recorded the price."
+          },
+          {
+            "name": "rpw_id",
+            "description": "The survey's identifier for the service."
+          }
+        ]
+      }
+    },
+    {
+      "name": "remittance-costs-to-india-by-quarter",
+      "path": "data/remittance-costs-to-india-by-quarter.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Average cost of sending money to India by corridor, every quarter Q1 2011 to Q3 2025 (World Bank survey)",
+      "hash": "sha256:aca2b69c59a1b7ef6bb45352c151caf8c0958cfe7426751dd4d5d11c01076d7b",
+      "sources": [
+        {
+          "title": "World Bank, Remittance Prices Worldwide (Complete Dataset)",
+          "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx"
+        },
+        {
+          "title": "World Bank Data Catalog: Remittance Prices Worldwide (licence: CC BY 4.0)",
+          "path": "https://datacatalog.worldbank.org/search/dataset/0037898/remittance-prices-worldwide"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter",
+            "description": "Survey quarter."
+          },
+          {
+            "name": "quarter_start",
+            "description": "First day of the quarter."
+          },
+          {
+            "name": "sending_country",
+            "description": "Country the money is sent from."
+          },
+          {
+            "name": "services",
+            "description": "Services the survey priced in the corridor that quarter."
+          },
+          {
+            "name": "services_priced_200",
+            "description": "Of those, services averaged at USD 200 (transparent, with a price)."
+          },
+          {
+            "name": "avg_total_cost_200_pct",
+            "description": "Average total cost at USD 200, per cent, rounded to four decimals."
+          },
+          {
+            "name": "services_priced_500",
+            "description": "Services averaged at USD 500."
+          },
+          {
+            "name": "avg_total_cost_500_pct",
+            "description": "Average total cost at USD 500, per cent, rounded to four decimals."
+          }
+        ]
+      }
+    },
+    {
+      "name": "state-elections-2027",
+      "path": "data/state-elections-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "State assembly elections 2027: seats, terms, rolls and spending limits",
+      "hash": "sha256:0a137f3f13b8dd7a017601b913190d3feeadab68a95d274c1e10e6788ec29ef0",
+      "sources": [
+        {
+          "title": "Press Note No. ECI/PN/3/2022 of 8 January 2022: General Election to the Legislative Assemblies of Goa, Manipur, Punjab, Uttarakhand and Uttar Pradesh, Election Commission of India",
+          "path": "https://www.eci.gov.in/eci/public/api/document?id=13931"
+        },
+        {
+          "title": "Terms of the Houses, Election Commission of India",
+          "path": "https://www.eci.gov.in/term-of-the-houses"
+        },
+        {
+          "title": "Compendium of Instructions on Election Expenditure Monitoring, December 2024 (Document 6, Edition 12), Election Commission of India: the Rule 90 table",
+          "path": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzcyjgeFPh4LtAbjL4Y7X74Ufv%2B6u3FAkFyxr%2B6G9S3IfCuFYSNlGLt29qJx%2Fhg9LSgKdCmUSHqA1uyd%2BQgGswdQ%3D%3D"
+        },
+        {
+          "title": "Press releases, Election Commission of India",
+          "path": "https://www.eci.gov.in/issue-details-page/press-releases"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "description": "State."
+          },
+          {
+            "name": "assembly_seats",
+            "description": "Assembly constituencies."
+          },
+          {
+            "name": "sc_reserved_seats",
+            "description": "Seats reserved for Scheduled Castes."
+          },
+          {
+            "name": "st_reserved_seats",
+            "description": "Seats reserved for Scheduled Tribes."
+          },
+          {
+            "name": "assembly_term_from",
+            "description": "Start of the present Assembly's term."
+          },
+          {
+            "name": "assembly_term_to",
+            "description": "End of the present Assembly's term."
+          },
+          {
+            "name": "phases_2022",
+            "description": "Polling phases in 2022."
+          },
+          {
+            "name": "first_poll_2022",
+            "description": "First polling day in 2022, after any rescheduling."
+          },
+          {
+            "name": "last_poll_2022",
+            "description": "Last polling day in 2022."
+          },
+          {
+            "name": "counting_2022",
+            "description": "Counting day in 2022."
+          },
+          {
+            "name": "electors_2022_total",
+            "description": "Electors on the 2022 roll, general and service."
+          },
+          {
+            "name": "latest_roll_revision",
+            "description": "The latest roll revision with an official total, if any."
+          },
+          {
+            "name": "latest_roll_published",
+            "description": "Date its final roll was published."
+          },
+          {
+            "name": "latest_roll_total",
+            "description": "Electors on that final roll."
+          },
+          {
+            "name": "candidate_spending_limit_rs",
+            "description": "Spending limit per assembly candidate, rupees."
+          },
+          {
+            "name": "schedule_2027_announced",
+            "description": "Whether the Election Commission had announced the 2027 schedule on the day checked."
+          },
+          {
+            "name": "checked_on",
+            "description": "Day the facts were last checked."
+          },
+          {
+            "name": "oquilia_page",
+            "description": "Oquilia's page for the State."
+          },
+          {
+            "name": "source_seats_and_2022",
+            "description": "Source for seats and the 2022 schedule and roll."
+          },
+          {
+            "name": "source_term",
+            "description": "Source for the term."
+          },
+          {
+            "name": "source_latest_roll",
+            "description": "Source for the latest roll."
+          }
+        ]
+      }
+    },
+    {
+      "name": "up-assembly-party-votes",
+      "path": "data/up-assembly-party-votes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Uttar Pradesh assembly seats: every party's votes in every seat, 2012 to 2024",
+      "hash": "sha256:6c7e8052b06aca6c288af16c3c11638bb51a8bb64482c5bd0ed7a87773316e2e",
+      "sources": [
+        {
+          "title": "Election Commission of India: Uttar Pradesh assembly election 2022, result files",
+          "path": "https://old.eci.gov.in/files/file/14185-uttar-pradesh-general-legislative-election-2022/"
+        },
+        {
+          "title": "Election Commission of India: Uttar Pradesh assembly election 2017, result files",
+          "path": "https://old.eci.gov.in/files/file/3471-uttar-pradesh-general-legislative-election-2017/"
+        },
+        {
+          "title": "Election Commission of India: Uttar Pradesh assembly election 2012, statistical report",
+          "path": "https://old.eci.gov.in/files/file/3262-uttar-pradesh-2012/"
+        },
+        {
+          "title": "Election Commission of India: General Election 2024, statistical reports",
+          "path": "https://www.eci.gov.in/statistical-reports"
+        },
+        {
+          "title": "Election Commission of India: voter services portal (Hindi names of seats and districts)",
+          "path": "https://voters.eci.gov.in/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "election",
+            "description": "2012 assembly, 2017 assembly, 2022 assembly or 2024 Lok Sabha (segment count)."
+          },
+          {
+            "name": "ac",
+            "description": "Assembly constituency number."
+          },
+          {
+            "name": "constituency",
+            "description": "Constituency, as the Commission spells it in 2022."
+          },
+          {
+            "name": "party",
+            "description": "Party abbreviation as the Commission prints it; IND (all independents together) or NOTA."
+          },
+          {
+            "name": "candidates",
+            "description": "Candidates the party fielded in the seat (empty for NOTA)."
+          },
+          {
+            "name": "votes",
+            "description": "Votes (2024: EVM votes in the segment)."
+          },
+          {
+            "name": "share_pct",
+            "description": "Per cent of the votes counted in the seat for candidates and NOTA."
+          },
+          {
+            "name": "best_position",
+            "description": "Place of the party's best candidate in the seat; 1 won (2024: led the segment). Empty for NOTA."
+          }
+        ]
+      }
+    },
+    {
+      "name": "up-assembly-seats",
+      "path": "data/up-assembly-seats.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Uttar Pradesh assembly seats: winners and margins 2012, 2017, 2022 and the 2024 Lok Sabha lead",
+      "hash": "sha256:7b7d727dd607b029eb788d253924bd4c53f45665cbc8e93bd11d6261a3adeb58",
+      "sources": [
+        {
+          "title": "Election Commission of India: Uttar Pradesh assembly election 2022, result files",
+          "path": "https://old.eci.gov.in/files/file/14185-uttar-pradesh-general-legislative-election-2022/"
+        },
+        {
+          "title": "Election Commission of India: Uttar Pradesh assembly election 2017, result files",
+          "path": "https://old.eci.gov.in/files/file/3471-uttar-pradesh-general-legislative-election-2017/"
+        },
+        {
+          "title": "Election Commission of India: Uttar Pradesh assembly election 2012, statistical report",
+          "path": "https://old.eci.gov.in/files/file/3262-uttar-pradesh-2012/"
+        },
+        {
+          "title": "Election Commission of India: General Election 2024, statistical reports",
+          "path": "https://www.eci.gov.in/statistical-reports"
+        },
+        {
+          "title": "Election Commission of India: voter services portal (Hindi names of seats and districts)",
+          "path": "https://voters.eci.gov.in/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "ac",
+            "description": "Assembly constituency number."
+          },
+          {
+            "name": "constituency",
+            "description": "Constituency, as the Commission spells it in 2022."
+          },
+          {
+            "name": "constituency_hindi",
+            "description": "Constituency in Hindi, as the Commission's voter services portal spells it."
+          },
+          {
+            "name": "zila",
+            "description": "District (zila) the seat is in, as the Commission spells it."
+          },
+          {
+            "name": "zila_hindi",
+            "description": "District in Hindi, from the same portal."
+          },
+          {
+            "name": "reservation",
+            "description": "GEN, SC or ST, as the Commission printed it in 2022."
+          },
+          {
+            "name": "lok_sabha_no",
+            "description": "Number of the Lok Sabha constituency the seat is a segment of."
+          },
+          {
+            "name": "lok_sabha_constituency",
+            "description": "That Lok Sabha constituency."
+          },
+          {
+            "name": "winner_party_2012",
+            "description": "Party of the winner, 2012."
+          },
+          {
+            "name": "margin_2012",
+            "description": "Winner's votes less the runner-up's, 2012."
+          },
+          {
+            "name": "winner_party_2017",
+            "description": "Party of the winner, 2017."
+          },
+          {
+            "name": "margin_2017",
+            "description": "Winning margin in votes, 2017."
+          },
+          {
+            "name": "winner_party_2022",
+            "description": "Party of the winner, 2022."
+          },
+          {
+            "name": "margin_2022",
+            "description": "Winning margin in votes, 2022."
+          },
+          {
+            "name": "electors_2022",
+            "description": "Electors, 2022."
+          },
+          {
+            "name": "turnout_pct_2022",
+            "description": "Voters as per cent of electors, 2022 (constituency summary)."
+          },
+          {
+            "name": "nota_2022",
+            "description": "NOTA votes, 2022."
+          },
+          {
+            "name": "lead_party_2024",
+            "description": "Party that led the 2024 Lok Sabha count in the segment (EVM votes)."
+          },
+          {
+            "name": "lead_margin_2024",
+            "description": "Its lead in EVM votes over the second candidate in the segment."
+          },
+          {
+            "name": "oquilia_page",
+            "description": "The seat's page on Oquilia, with every candidate."
+          }
+        ]
+      }
+    }
+  ]
+}

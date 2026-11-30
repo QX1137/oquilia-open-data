@@ -22,8 +22,7 @@
   "related_identifiers": [
     {
       "identifier": "https://www.oquilia.com/research",
-      "relation": "isDocumentedBy",
-      "scheme": "url"
+      "relation": "isDocumentedBy"
     }
   ]
 }

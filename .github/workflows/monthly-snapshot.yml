@@ -1,0 +1,77 @@
+name: Monthly snapshot
+
+# A new dated snapshot of Oquilia's open data on the 1st of each month at
+# 06:00 IST (00:30 UTC). scripts/build.py downloads every dataset the site
+# clears for a permanent copy (https://www.oquilia.com/data/archive.json),
+# checks it and rewrites the repository; if any data changed, this commits it,
+# creates the release vYYYY.MM.DD, which Zenodo archives with a new DOI, and
+# then records that DOI in snapshots.json, which the site's /research page
+# reads. If the build refuses (a failed download, rows that do not match, a
+# PAN-shaped token), nothing is committed or released.
+#
+# Run by hand from the Actions tab: dry_run (the default) builds and checks
+# only; untick it to make a real snapshot dated today.
+
+on:
+  schedule:
+    - cron: "30 0 1 * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build and check only; commit and release nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and check the snapshot
+        id: build
+        run: python3 scripts/build.py
+
+      - name: What changed
+        id: diff
+        run: |
+          git status --short
+          if [ -n "$(git status --porcelain -- data)" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Commit, push and release
+        if: steps.diff.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.dry_run == false)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DATE: ${{ steps.build.outputs.date }}
+          TITLE: ${{ steps.build.outputs.title }}
+          DATASETS: ${{ steps.build.outputs.datasets }}
+          ROWS: ${{ steps.build.outputs.rows }}
+        run: |
+          case "$DATE" in [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;; *) echo "::error::bad date"; exit 1 ;; esac
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Snapshot ${DATE}: ${DATASETS} open datasets from oquilia.com"
+          git push origin HEAD:main
+          gh release create "v${DATE//-/.}" --target main --title "$TITLE" \
+            --notes "${DATASETS} datasets, ${ROWS} rows, as www.oquilia.com served them on ${DATE}. README.md lists them, says what is left out and why, and gives the SHA-256 of each file."
+
+      - name: Record the DOI once Zenodo has minted it
+        if: steps.diff.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.dry_run == false)
+        env:
+          DATE: ${{ steps.build.outputs.date }}
+        run: |
+          python3 scripts/record_doi.py --wait 900
+          if [ -n "$(git status --porcelain -- snapshots.json)" ]; then
+            git add snapshots.json
+            git commit -q -m "Record the DOI of the ${DATE} snapshot"
+            git push origin HEAD:main
+          fi

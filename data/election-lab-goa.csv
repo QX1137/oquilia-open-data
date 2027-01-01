@@ -1,0 +1,161 @@
+﻿election,election_year,state,ac,constituency,constituency_hi,zila,seat_category,lok_sabha_constituency,electors,voters,turnout_pct,votes_counted,winner_party,winner_votes,runner_up_party,runner_up_votes,margin_votes,margin_pct,winner_share_pct,nota_votes,nota_share_pct,effective_candidates,candidates,women_candidates,deposits_lost
+assembly,2012,Goa,1,Mandrem,मांद्रे,North Goa,GEN,North Goa,29364,25966,88.43,25928,BJP,11955,INC,8520,3435,13.25,46.11,,,2.838,6,0,3
+assembly,2012,Goa,2,Pernem,पेरनेम,North Goa,SC,North Goa,29515,25940,87.89,25890,BJP,16406,INC,8053,8353,32.26,63.37,,,2.002,9,0,7
+assembly,2012,Goa,3,Bicholim,बिचोलिम,North Goa,GEN,North Goa,23894,21037,88.04,20994,IND,8331,INC,6532,1799,8.57,39.68,,,3.107,4,0,1
+assembly,2012,Goa,4,Tivim,तिविम,North Goa,GEN,North Goa,23607,20315,86.05,20314,BJP,10473,NCP,9361,1112,5.47,51.56,,,2.091,5,0,3
+assembly,2012,Goa,5,Mapusa,मापुसा,North Goa,GEN,North Goa,25659,20256,78.94,20209,BJP,14955,NCP,4786,10169,50.32,74,,,1.656,4,1,2
+assembly,2012,Goa,6,Siolim,सिओलिम,North Goa,GEN,North Goa,26344,21665,82.24,21635,BJP,11430,INC,9259,2171,10.03,52.83,,,2.161,6,0,4
+assembly,2012,Goa,7,Saligao,सालिगांव,North Goa,GEN,North Goa,23782,19443,81.76,19409,BJP,10084,IND,4276,5808,29.92,51.96,,,2.987,10,0,8
+assembly,2012,Goa,8,Calangute,कलंगुट,North Goa,GEN,North Goa,22178,18350,82.74,18348,BJP,9891,INC,8022,1869,10.19,53.91,,,2.074,4,0,2
+assembly,2012,Goa,9,Porvorim,पोरवोरिम,North Goa,GEN,North Goa,21209,17234,81.26,16631,IND,7972,BJP,7071,901,5.42,47.93,,,2.403,5,1,3
+assembly,2012,Goa,10,Aldona,अल्दोना,North Goa,GEN,North Goa,25112,20314,80.89,20289,BJP,11315,INC,7839,3476,17.13,55.77,,,2.166,5,0,3
+assembly,2012,Goa,11,Panaji,पणजी,North Goa,GEN,North Goa,21355,16839,78.85,16763,BJP,11086,INC,5018,6068,36.2,66.13,,,1.895,5,0,3
+assembly,2012,Goa,12,Taleigao,तालेगांव,North Goa,GEN,North Goa,25916,21036,81.17,20996,INC,10682,BJP,9531,1151,5.48,50.88,,,2.149,6,3,4
+assembly,2012,Goa,13,St.Cruz,सांताक्रूज,North Goa,GEN,North Goa,25524,21421,83.92,21381,INC,8644,IND,6308,2336,10.93,40.43,,,3.078,8,0,5
+assembly,2012,Goa,14,St. Andre,सेंट आंद्रे,North Goa,GEN,North Goa,21338,17228,80.74,17209,BJP,8818,INC,7599,1219,7.08,51.24,,,2.18,4,0,2
+assembly,2012,Goa,15,Cumbarjua,कुंभारजुआ,North Goa,GEN,North Goa,23757,19846,83.54,19817,INC,9556,IND,7981,1575,7.95,48.22,,,2.469,5,1,3
+assembly,2012,Goa,16,Maem,मायेम,North Goa,GEN,North Goa,25080,22467,89.58,22411,BJP,12054,IND,6335,5719,25.52,53.79,,,2.532,5,0,3
+assembly,2012,Goa,17,Sanquelim,सांखली,North Goa,GEN,North Goa,24068,21623,89.84,21592,BJP,14255,INC,7337,6918,32.04,66.02,,,1.814,2,0,0
+assembly,2012,Goa,18,Poriem,पोरियम,North Goa,GEN,North Goa,27820,25120,90.29,24997,INC,13772,BJP,11225,2547,10.19,55.09,,,1.979,2,0,0
+assembly,2012,Goa,19,Valpoi,वालपोई,North Goa,GEN,North Goa,26094,23223,89,23129,INC,12412,BJP,9473,2939,12.71,53.66,,,2.188,5,0,3
+assembly,2012,Goa,20,Priol,प्रियोल,South Goa,GEN,North Goa,27595,24732,89.62,24668,MAG,12264,IND,10164,2100,8.51,49.72,,,2.372,5,0,3
+assembly,2012,Goa,21,Ponda,पोंडा,South Goa,GEN,South Goa,28594,23234,81.25,23230,MAG,12662,INC,9472,3190,13.73,54.51,,,2.155,7,0,5
+assembly,2012,Goa,22,Siroda,शिरोडा,South Goa,GEN,South Goa,26030,22985,88.3,22984,BJP,12216,INC,9954,2262,9.84,53.15,,,2.125,5,1,3
+assembly,2012,Goa,23,Marcaim,मडकई,South Goa,GEN,South Goa,25149,22750,90.46,22674,MAG,14952,INC,7722,7230,31.89,65.94,,,1.815,2,0,0
+assembly,2012,Goa,24,Mormugao,मोरमुगांव,South Goa,GEN,South Goa,20348,16260,79.91,16236,BJP,7419,INC,6506,913,5.62,45.69,,,2.624,7,0,5
+assembly,2012,Goa,25,Vasco-Da-Gama,वास्को द गामा,South Goa,GEN,South Goa,28411,21765,76.61,21751,BJP,11468,NCP,6978,4490,20.64,52.72,,,2.587,11,0,9
+assembly,2012,Goa,26,Dabolim,दाबोलिम,South Goa,GEN,South Goa,19801,15293,77.23,15274,INC,7468,MAG,6524,944,6.18,48.89,,,2.351,4,0,2
+assembly,2012,Goa,27,Cortalim,कोर्टालिम,South Goa,GEN,South Goa,26652,21007,78.82,20422,BJP,7427,GVP,5158,2269,11.11,36.37,,,3.875,5,1,2
+assembly,2012,Goa,28,Nuvem,नुवेम,South Goa,GEN,South Goa,27557,21612,78.43,21597,GVP,12288,INC,8092,4196,19.43,56.9,,,2.151,6,0,4
+assembly,2012,Goa,29,Curtorim,कुर्टोरिम,South Goa,GEN,South Goa,26271,19656,74.82,19647,INC,11221,IND,7152,4069,20.71,57.11,,,2.172,5,0,3
+assembly,2012,Goa,30,Fatorda,फातोर्दा,South Goa,GEN,South Goa,26925,21475,79.76,21441,IND,10375,BJP,8436,1939,9.04,48.39,,,2.54,8,1,6
+assembly,2012,Goa,31,Margao,मडगांव,South Goa,GEN,South Goa,28103,22172,78.9,22149,INC,12041,BJP,7589,4452,20.1,54.36,,,2.378,5,0,3
+assembly,2012,Goa,32,Benaulim,बेनौलिम,South Goa,GEN,South Goa,28176,21106,74.91,21097,GVP,9695,INC,7694,2001,9.48,45.95,,,2.815,7,1,5
+assembly,2012,Goa,33,Navelim,नावेलिम,South Goa,GEN,South Goa,23903,18784,78.58,18780,IND,10231,INC,8086,2145,11.42,54.48,,,2.073,4,0,2
+assembly,2012,Goa,34,Cuncolim,कुनकोलिम,South Goa,GEN,South Goa,26764,20751,77.53,20740,BJP,7738,INC,6425,1313,6.33,37.31,,,3.433,8,0,5
+assembly,2012,Goa,35,Velim,वेलिम,South Goa,GEN,South Goa,29336,22142,75.48,22128,IND,13164,INC,8238,4926,22.26,59.49,,,2.028,4,0,2
+assembly,2012,Goa,36,Quepem,क्यूपेम,Kushavati,GEN,South Goa,28898,24885,86.11,24861,INC,10994,IND,4621,6373,25.63,44.22,,,3.398,5,0,1
+assembly,2012,Goa,37,Curchorem,कुरचोरेम,Kushavati,GEN,South Goa,23581,19836,84.12,19806,BJP,14299,INC,5507,8792,44.39,72.2,,,1.671,2,0,0
+assembly,2012,Goa,38,Sanvordem,सांवोर्डेम,Kushavati,GEN,South Goa,26305,23361,88.81,23344,BJP,10585,IND,8294,2291,9.81,45.34,,,2.858,5,0,3
+assembly,2012,Goa,39,Sanguem,सांगुएम,Kushavati,GEN,South Goa,24467,21511,87.92,21501,BJP,7454,NCP,6971,483,2.25,34.67,,,3.352,7,0,4
+assembly,2012,Goa,40,Canacona,कानाकोना,Kushavati,GEN,South Goa,31822,26590,83.56,26589,BJP,14328,INC,11624,2704,10.17,53.89,,,2.074,3,0,1
+assembly,2017,Goa,1,Mandrem,मांद्रे,North Goa,GEN,North Goa,31369,28071,89.49,27966,INC,16490,BJP,9371,7119,25.46,58.96,415,1.48,2.105,7,0,5
+assembly,2017,Goa,2,Pernem,पेरनेम,North Goa,SC,North Goa,31360,27821,88.71,27730,MAG,15745,BJP,9715,6030,21.75,56.78,469,1.69,2.164,8,0,6
+assembly,2017,Goa,3,Bicholim,बिचोलिम,North Goa,GEN,North Goa,25958,23352,89.96,23306,BJP,10654,MAG,9988,666,2.86,45.71,221,0.95,2.46,5,0,3
+assembly,2017,Goa,4,Tivim,तिविम,North Goa,GEN,North Goa,26575,22630,85.16,22560,INC,11099,BJP,10304,795,3.52,49.2,179,0.79,2.179,4,0,2
+assembly,2017,Goa,5,Mapusa,मापुसा,North Goa,GEN,North Goa,28808,22777,79.06,22764,BJP,10957,MAG,4129,6828,29.99,48.13,409,1.8,3.244,7,2,5
+assembly,2017,Goa,6,Siolim,सिओलिम,North Goa,GEN,North Goa,28171,23533,83.54,23496,GFP,10189,BJP,8748,1441,6.13,43.36,212,0.9,2.909,8,0,6
+assembly,2017,Goa,7,Saligao,सालिगांव,North Goa,GEN,North Goa,26036,21051,80.85,21028,GFP,9735,BJP,7598,2137,10.16,46.3,171,0.81,2.769,6,0,4
+assembly,2017,Goa,8,Calangute,कलंगुट,North Goa,GEN,North Goa,24541,20117,81.97,20084,BJP,11136,INC,7311,3825,19.05,55.45,172,0.86,2.208,3,0,1
+assembly,2017,Goa,9,Porvorim,पोरवोरिम,North Goa,GEN,North Goa,24346,19699,80.91,19656,IND,11174,BJP,6961,4213,21.43,56.85,176,0.9,2.179,6,0,4
+assembly,2017,Goa,10,Aldona,अल्दोना,North Goa,GEN,North Goa,27439,21649,78.9,21606,BJP,9405,INC,4949,4456,20.62,43.53,196,0.91,3.444,6,1,4
+assembly,2017,Goa,11,Panaji,पणजी,North Goa,GEN,North Goa,22203,17403,78.38,17339,BJP,7924,UGP,6855,1069,6.17,45.7,175,1.01,2.592,7,0,5
+assembly,2017,Goa,12,Taleigao,तालेगांव,North Goa,GEN,North Goa,27864,22595,81.09,22556,INC,11534,BJP,8679,2855,12.66,51.13,252,1.12,2.343,4,2,2
+assembly,2017,Goa,13,St.Cruz,सांताक्रूज,North Goa,GEN,North Goa,27711,22260,80.33,22215,INC,6202,BJP,5560,642,2.89,27.92,303,1.36,4.471,9,1,6
+assembly,2017,Goa,14,St. Andre,सेंट आंद्रे,North Goa,GEN,North Goa,20948,16556,79.03,16554,INC,8087,BJP,3017,5070,30.63,48.85,152,0.92,3.242,10,0,8
+assembly,2017,Goa,15,Cumbarjua,कुंभारजुआ,North Goa,GEN,North Goa,25055,20596,82.2,20556,BJP,12395,INC,3961,8434,41.03,60.3,348,1.69,2.317,5,0,3
+assembly,2017,Goa,16,Maem,मायेम,North Goa,GEN,North Goa,27097,24149,89.12,24108,BJP,12430,INC,7456,4974,20.63,51.56,377,1.56,2.606,8,0,6
+assembly,2017,Goa,17,Sanquelim,सांखली,North Goa,GEN,North Goa,26207,23745,90.61,23700,BJP,10058,INC,7927,2131,8.99,42.44,329,1.39,3.041,7,0,5
+assembly,2017,Goa,18,Poriem,पोरियम,North Goa,GEN,North Goa,30694,27707,90.27,27596,INC,14977,BJP,10911,4066,14.73,54.27,552,2,2.127,5,0,3
+assembly,2017,Goa,19,Valpoi,वालपोई,North Goa,GEN,North Goa,28835,25382,88.02,25326,INC,13493,BJP,7815,5678,22.42,53.28,362,1.43,2.455,4,0,2
+assembly,2017,Goa,20,Priol,प्रियोल,South Goa,GEN,North Goa,29568,26981,91.25,26945,IND,15149,MAG,10463,4686,17.39,56.22,448,1.66,2.069,4,0,2
+assembly,2017,Goa,21,Ponda,पोंडा,South Goa,GEN,South Goa,30568,25134,82.22,25095,INC,9502,BJP,6492,3010,11.99,37.86,254,1.01,3.681,5,0,2
+assembly,2017,Goa,22,Siroda,शिरोडा,South Goa,GEN,South Goa,28265,24708,87.42,24624,INC,11156,BJP,6286,4870,19.78,45.31,194,0.79,3.009,6,1,3
+assembly,2017,Goa,23,Marcaim,मडकई,South Goa,GEN,South Goa,26984,23462,86.95,23356,MAG,17093,BJP,3413,13680,58.57,73.18,376,1.61,1.723,5,1,4
+assembly,2017,Goa,24,Mormugao,मोरमुगांव,South Goa,GEN,South Goa,21446,17379,81.04,17340,BJP,8466,INC,8326,140,0.81,48.82,151,0.87,2.094,6,1,4
+assembly,2017,Goa,25,Vasco-Da-Gama,वास्को द गामा,South Goa,GEN,South Goa,35938,26146,72.75,26099,BJP,8765,IND,7414,1351,5.18,33.58,263,1.01,4.052,8,1,6
+assembly,2017,Goa,26,Dabolim,दाबोलिम,South Goa,GEN,South Goa,22650,17524,77.37,17473,BJP,7234,MAG,4740,2494,14.27,41.4,168,0.96,3.533,9,1,7
+assembly,2017,Goa,27,Cortalim,कोर्टालिम,South Goa,GEN,South Goa,30463,23515,77.19,23486,BJP,5666,IND,5148,518,2.21,24.13,210,0.89,5.532,10,3,7
+assembly,2017,Goa,28,Nuvem,नुवेम,South Goa,GEN,South Goa,28200,21451,76.07,21447,INC,9967,GSRP,4307,5660,26.39,46.47,240,1.12,3.256,5,0,3
+assembly,2017,Goa,29,Curtorim,कुर्टोरिम,South Goa,GEN,South Goa,28187,21333,75.68,21303,INC,12841,BJP,5144,7697,36.13,60.28,249,1.17,2.23,5,0,3
+assembly,2017,Goa,30,Fatorda,फातोर्दा,South Goa,GEN,South Goa,28985,23054,79.54,23038,GFP,10516,BJP,9182,1334,5.79,45.65,220,0.95,2.615,6,0,4
+assembly,2017,Goa,31,Margao,मडगांव,South Goa,GEN,South Goa,28457,22366,78.6,22353,INC,12105,BJP,7929,4176,18.68,54.15,271,1.21,2.291,4,0,2
+assembly,2017,Goa,32,Benaulim,बेनौलिम,South Goa,GEN,South Goa,28603,21316,74.52,21314,NCP,9373,AAAP,4182,5191,24.35,43.98,187,0.88,3.524,7,3,4
+assembly,2017,Goa,33,Navelim,नावेलिम,South Goa,GEN,South Goa,27349,21354,78.08,21351,INC,8183,IND,5705,2478,11.61,38.33,249,1.17,3.895,7,0,5
+assembly,2017,Goa,34,Cuncolim,कुनकोलिम,South Goa,GEN,South Goa,29067,22485,77.36,22440,INC,6415,IND,6382,33,0.15,28.59,247,1.1,4.121,7,0,4
+assembly,2017,Goa,35,Velim,वेलिम,South Goa,GEN,South Goa,31178,23536,75.49,23527,INC,10417,IND,5164,5253,22.33,44.28,260,1.11,3.553,12,0,10
+assembly,2017,Goa,36,Quepem,क्यूपेम,Kushavati,GEN,South Goa,31293,26676,85.25,26662,INC,13525,BJP,10933,2592,9.72,50.73,357,1.34,2.273,5,0,3
+assembly,2017,Goa,37,Curchorem,कुरचोरेम,Kushavati,GEN,South Goa,26030,21720,83.44,21668,BJP,12830,GSM,3742,9088,41.94,59.21,290,1.34,2.4,4,0,2
+assembly,2017,Goa,38,Sanvordem,सांवोर्डेम,Kushavati,GEN,South Goa,28242,25386,89.89,25377,MAG,14575,BJP,9354,5221,20.57,57.43,305,1.2,2.089,4,0,2
+assembly,2017,Goa,39,Sanguem,सांगुएम,Kushavati,GEN,South Goa,25769,22691,88.06,22683,IND,7636,BJP,6699,937,4.13,33.66,208,0.92,3.666,8,2,5
+assembly,2017,Goa,40,Canacona,कानाकोना,Kushavati,GEN,South Goa,33233,28522,85.82,28489,INC,10853,BJP,8745,2108,7.4,38.1,302,1.06,3.122,5,0,2
+assembly,2022,Goa,1,Mandrem,मांद्रे,North Goa,GEN,North Goa,32732,29750,90.89,29643,MAG,10387,BJP,9672,715,2.41,35.04,261,0.88,3.603,9,2,6
+assembly,2022,Goa,2,Pernem,पेरनेम,North Goa,SC,North Goa,33212,29375,88.45,29203,BJP,13063,MAG,9645,3418,11.7,44.73,363,1.24,3.019,9,0,7
+assembly,2022,Goa,3,Bicholim,बिचोलिम,North Goa,GEN,North Goa,28231,25936,91.87,25886,IND,9608,MAG,9290,318,1.23,37.12,341,1.32,3.164,5,0,2
+assembly,2022,Goa,4,Tivim,तिविम,North Goa,GEN,North Goa,29132,24112,82.77,23929,BJP,9414,AITC,7363,2051,8.57,39.34,202,0.84,3.309,7,1,4
+assembly,2022,Goa,5,Mapusa,मापुसा,North Goa,GEN,North Goa,29294,23240,79.33,23138,BJP,10195,INC,8548,1647,7.12,44.06,296,1.28,2.864,8,1,6
+assembly,2022,Goa,6,Siolim,सिओलिम,North Goa,GEN,North Goa,29661,25023,84.36,24940,INC,9699,BJP,7972,1727,6.92,38.89,206,0.83,3.572,13,4,11
+assembly,2022,Goa,7,Saligao,सालिगांव,North Goa,GEN,North Goa,27576,22358,81.08,22335,INC,10045,BJP,8146,1899,8.5,44.97,212,0.95,2.838,6,0,4
+assembly,2022,Goa,8,Calangute,कलंगुट,North Goa,GEN,North Goa,25632,20602,80.38,20590,INC,9285,BJP,4306,4979,24.18,45.09,173,0.84,3.546,7,0,5
+assembly,2022,Goa,9,Porvorim,पोरवोरिम,North Goa,GEN,North Goa,27097,21275,78.51,21237,BJP,11714,AITC,3764,7950,37.43,55.16,473,2.23,2.586,5,0,2
+assembly,2022,Goa,10,Aldona,अल्दोना,North Goa,GEN,North Goa,28994,22542,77.75,22496,INC,9320,BJP,7497,1823,8.1,41.43,260,1.16,3.125,6,1,4
+assembly,2022,Goa,11,Panaji,पणजी,North Goa,GEN,North Goa,22408,17458,77.91,17419,BJP,6787,IND,6071,716,4.11,38.96,173,0.99,3.173,7,0,4
+assembly,2022,Goa,12,Taleigao,तालेगांव,North Goa,GEN,North Goa,30023,23587,78.56,23435,BJP,10167,INC,8126,2041,8.71,43.38,421,1.8,2.959,8,3,6
+assembly,2022,Goa,13,St.Cruz,सांताक्रूज,North Goa,GEN,North Goa,29298,22763,77.69,22685,INC,8841,BJP,6377,2464,10.86,38.97,349,1.54,3.51,5,0,2
+assembly,2022,Goa,14,St. Andre,सेंट आंद्रे,North Goa,GEN,North Goa,21428,16322,76.17,16279,RVLTGONP,5395,BJP,5319,76,0.47,33.14,137,0.84,3.856,7,0,4
+assembly,2022,Goa,15,Cumbarjua,कुंभारजुआ,North Goa,GEN,North Goa,26601,21648,81.38,21550,INC,6776,BJP,3949,2827,13.12,31.44,328,1.52,4.846,7,2,4
+assembly,2022,Goa,16,Maem,मायेम,North Goa,GEN,North Goa,28919,25553,88.36,25488,BJP,7874,GFP,4738,3136,12.3,30.89,332,1.3,5.19,9,1,7
+assembly,2022,Goa,17,Sanquelim,सांखली,North Goa,GEN,North Goa,27919,25680,91.98,25666,BJP,12250,INC,11584,666,2.59,47.73,286,1.11,2.26,12,0,10
+assembly,2022,Goa,18,Poriem,पोरियम,North Goa,GEN,North Goa,32985,29307,88.85,29245,BJP,17816,AAAP,3873,13943,47.68,60.92,542,1.85,2.358,7,1,6
+assembly,2022,Goa,19,Valpoi,वालपोई,North Goa,GEN,North Goa,31958,27059,84.67,26970,BJP,14462,RVLTGONP,6377,8085,29.98,53.62,411,1.52,2.7,8,1,6
+assembly,2022,Goa,20,Priol,प्रियोल,South Goa,GEN,North Goa,31017,28233,91.02,28065,BJP,11019,MAG,10806,213,0.76,39.26,244,0.87,3.072,8,0,6
+assembly,2022,Goa,21,Ponda,पोंडा,South Goa,GEN,South Goa,32160,25842,80.35,25801,BJP,7514,MAG,7437,77,0.3,29.12,292,1.13,3.978,7,0,4
+assembly,2022,Goa,22,Siroda,शिरोडा,South Goa,GEN,South Goa,29678,25050,84.41,25034,BJP,8307,AAAP,6133,2174,8.68,33.18,235,0.94,4.324,8,0,5
+assembly,2022,Goa,23,Marcaim,मडकई,South Goa,GEN,South Goa,28275,23889,84.49,23722,MAG,13963,BJP,4000,9963,42,58.86,373,1.57,2.428,8,0,6
+assembly,2022,Goa,24,Mormugao,मोरमुगांव,South Goa,GEN,South Goa,20418,16985,83.19,16892,INC,9067,BJP,7126,1941,11.49,53.68,107,0.63,2.117,8,0,6
+assembly,2022,Goa,25,Vasco-Da-Gama,वास्को द गामा,South Goa,GEN,South Goa,35613,25603,71.89,25506,BJP,13118,INC,9461,3657,14.34,51.43,244,0.96,2.42,9,0,7
+assembly,2022,Goa,26,Dabolim,दाबोलिम,South Goa,GEN,South Goa,24661,18848,76.43,18745,BJP,7594,INC,6024,1570,8.38,40.51,198,1.06,3.348,7,1,5
+assembly,2022,Goa,27,Cortalim,कोर्टालिम,South Goa,GEN,South Goa,30782,23930,77.74,23924,IND,5522,INC,4344,1178,4.92,23.08,213,0.89,6.132,9,2,6
+assembly,2022,Goa,28,Nuvem,नुवेम,South Goa,GEN,South Goa,28427,21829,76.79,21811,INC,8745,RVLTGONP,4348,4397,20.16,40.09,175,0.8,4.135,7,0,5
+assembly,2022,Goa,29,Curtorim,कुर्टोरिम,South Goa,GEN,South Goa,29850,22409,75.07,22333,IND,8960,INC,3905,5055,22.63,40.12,232,1.04,4.028,8,0,6
+assembly,2022,Goa,30,Fatorda,फातोर्दा,South Goa,GEN,South Goa,30845,24333,78.89,24150,GFP,11063,BJP,9536,1527,6.32,45.81,254,1.05,2.628,6,2,4
+assembly,2022,Goa,31,Margao,मडगांव,South Goa,GEN,South Goa,29508,22729,77.03,22633,INC,13674,BJP,5880,7794,34.44,60.42,261,1.15,2.231,5,0,3
+assembly,2022,Goa,32,Benaulim,बेनौलिम,South Goa,GEN,South Goa,28959,21145,73.02,21114,AAAP,6411,AITC,5140,1271,6.02,30.36,161,0.76,4.175,5,0,1
+assembly,2022,Goa,33,Navelim,नावेलिम,South Goa,GEN,South Goa,28892,21425,74.16,21332,BJP,5168,AITC,4738,430,2.02,24.23,168,0.79,5.575,9,2,6
+assembly,2022,Goa,34,Cuncolim,कुनकोलिम,South Goa,GEN,South Goa,29526,23219,78.64,23103,INC,9866,BJP,6632,3234,14,42.7,186,0.81,3.465,10,0,8
+assembly,2022,Goa,35,Velim,वेलिम,South Goa,GEN,South Goa,31534,23471,74.43,23390,AAAP,5390,INC,5221,169,0.72,23.04,241,1.03,5.347,6,0,3
+assembly,2022,Goa,36,Quepem,क्यूपेम,Kushavati,GEN,South Goa,33080,28675,86.68,28556,INC,14994,BJP,11393,3601,12.61,52.51,246,0.86,2.251,7,0,5
+assembly,2022,Goa,37,Curchorem,कुरचोरेम,Kushavati,GEN,South Goa,27484,22824,83.04,22787,BJP,9973,INC,9301,672,2.95,43.77,216,0.95,2.665,6,0,4
+assembly,2022,Goa,38,Sanvordem,सांवोर्डेम,Kushavati,GEN,South Goa,29808,26595,89.22,26530,BJP,11877,IND,6687,5190,19.56,44.77,280,1.06,3.35,7,0,5
+assembly,2022,Goa,39,Sanguem,सांगुएम,Kushavati,GEN,South Goa,26659,23774,89.18,23751,BJP,8724,IND,7295,1429,6.02,36.73,241,1.01,3.589,8,2,5
+assembly,2022,Goa,40,Canacona,कानाकोना,Kushavati,GEN,South Goa,34246,29277,85.49,29132,BJP,9063,IND,6012,3051,10.47,31.11,296,1.02,4.771,8,0,5
+lok_sabha_segment,2024,Goa,1,Mandrem,मांद्रे,North Goa,GEN,North Goa,,,,26286,BJP,13768,INC,9363,4405,16.76,52.38,360,1.37,,,,
+lok_sabha_segment,2024,Goa,2,Pernem,पेरनेम,North Goa,SC,North Goa,,,,25955,BJP,14216,INC,6269,7947,30.62,54.77,467,1.8,,,,
+lok_sabha_segment,2024,Goa,3,Bicholim,बिचोलिम,North Goa,GEN,North Goa,,,,23999,BJP,15523,INC,5794,9729,40.54,64.68,398,1.66,,,,
+lok_sabha_segment,2024,Goa,4,Tivim,तिविम,North Goa,GEN,North Goa,,,,22444,BJP,11799,INC,6873,4926,21.95,52.57,282,1.26,,,,
+lok_sabha_segment,2024,Goa,5,Mapusa,मापुसा,North Goa,GEN,North Goa,,,,22001,BJP,12330,INC,8170,4160,18.91,56.04,312,1.42,,,,
+lok_sabha_segment,2024,Goa,6,Siolim,सिओलिम,North Goa,GEN,North Goa,,,,22804,BJP,10427,INC,8296,2131,9.34,45.72,293,1.28,,,,
+lok_sabha_segment,2024,Goa,7,Saligao,सालिगांव,North Goa,GEN,North Goa,,,,20978,BJP,11162,INC,7667,3495,16.66,53.21,231,1.1,,,,
+lok_sabha_segment,2024,Goa,8,Calangute,कलंगुट,North Goa,GEN,North Goa,,,,19328,INC,9639,BJP,7482,2157,11.16,49.87,161,0.83,,,,
+lok_sabha_segment,2024,Goa,9,Porvorim,पोरवोरिम,North Goa,GEN,North Goa,,,,20827,BJP,12613,INC,6918,5695,27.34,60.56,294,1.41,,,,
+lok_sabha_segment,2024,Goa,10,Aldona,अल्दोना,North Goa,GEN,North Goa,,,,21119,INC,9632,BJP,9552,80,0.38,45.61,243,1.15,,,,
+lok_sabha_segment,2024,Goa,11,Panaji,पणजी,North Goa,GEN,North Goa,,,,15337,BJP,8108,INC,6057,2051,13.37,52.87,307,2,,,,
+lok_sabha_segment,2024,Goa,12,Taleigao,तालेगांव,North Goa,GEN,North Goa,,,,22127,BJP,10810,INC,9274,1536,6.94,48.85,323,1.46,,,,
+lok_sabha_segment,2024,Goa,13,St.Cruz,सांताक्रूज,North Goa,GEN,North Goa,,,,21639,INC,10688,BJP,8472,2216,10.24,49.39,282,1.3,,,,
+lok_sabha_segment,2024,Goa,14,St. Andre,सेंट आंद्रे,North Goa,GEN,North Goa,,,,15033,INC,5675,BJP,5599,76,0.51,37.75,167,1.11,,,,
+lok_sabha_segment,2024,Goa,15,Cumbarjua,कुंभारजुआ,North Goa,GEN,North Goa,,,,20133,BJP,9307,INC,7984,1323,6.57,46.23,303,1.5,,,,
+lok_sabha_segment,2024,Goa,16,Maem,मायेम,North Goa,GEN,North Goa,,,,24172,BJP,15707,INC,4949,10758,44.51,64.98,433,1.79,,,,
+lok_sabha_segment,2024,Goa,17,Sanquelim,सांखली,North Goa,GEN,North Goa,,,,24559,BJP,19426,INC,3662,15764,64.19,79.1,266,1.08,,,,
+lok_sabha_segment,2024,Goa,18,Poriem,पोरियम,North Goa,GEN,North Goa,,,,30051,BJP,23597,INC,3639,19958,66.41,78.52,408,1.36,,,,
+lok_sabha_segment,2024,Goa,19,Valpoi,वालपोई,North Goa,GEN,North Goa,,,,27323,BJP,18606,INC,5601,13005,47.6,68.1,298,1.09,,,,
+lok_sabha_segment,2024,Goa,20,Priol,प्रियोल,South Goa,GEN,North Goa,,,,24939,BJP,15308,RVLTGONP,4781,10527,42.21,61.38,469,1.88,,,,
+lok_sabha_segment,2024,Goa,21,Ponda,पोंडा,South Goa,GEN,South Goa,,,,24414,BJP,14189,INC,8591,5598,22.93,58.12,310,1.27,,,,
+lok_sabha_segment,2024,Goa,22,Siroda,शिरोडा,South Goa,GEN,South Goa,,,,23496,BJP,12524,INC,7539,4985,21.22,53.3,327,1.39,,,,
+lok_sabha_segment,2024,Goa,23,Marcaim,मडकई,South Goa,GEN,South Goa,,,,22304,BJP,14722,INC,3974,10748,48.19,66.01,405,1.82,,,,
+lok_sabha_segment,2024,Goa,24,Mormugao,मोरमुगांव,South Goa,GEN,South Goa,,,,15124,BJP,8269,INC,6204,2065,13.65,54.67,244,1.61,,,,
+lok_sabha_segment,2024,Goa,25,Vasco-Da-Gama,वास्को द गामा,South Goa,GEN,South Goa,,,,24553,BJP,13154,INC,10523,2631,10.72,53.57,238,0.97,,,,
+lok_sabha_segment,2024,Goa,26,Dabolim,दाबोलिम,South Goa,GEN,South Goa,,,,19295,BJP,10651,INC,7927,2724,14.12,55.2,196,1.02,,,,
+lok_sabha_segment,2024,Goa,27,Cortalim,कोर्टालिम,South Goa,GEN,South Goa,,,,23108,INC,12377,BJP,9454,2923,12.65,53.56,212,0.92,,,,
+lok_sabha_segment,2024,Goa,28,Nuvem,नुवेम,South Goa,GEN,South Goa,,,,20159,INC,16365,BJP,2677,13688,67.9,81.18,138,0.68,,,,
+lok_sabha_segment,2024,Goa,29,Curtorim,कुर्टोरिम,South Goa,GEN,South Goa,,,,21823,INC,14975,BJP,5787,9188,42.1,68.62,138,0.63,,,,
+lok_sabha_segment,2024,Goa,30,Fatorda,फातोर्दा,South Goa,GEN,South Goa,,,,22951,INC,12318,BJP,9881,2437,10.62,53.67,214,0.93,,,,
+lok_sabha_segment,2024,Goa,31,Margao,मडगांव,South Goa,GEN,South Goa,,,,22301,BJP,11474,INC,10151,1323,5.93,51.45,225,1.01,,,,
+lok_sabha_segment,2024,Goa,32,Benaulim,बेनौलिम,South Goa,GEN,South Goa,,,,19954,INC,16687,BJP,2506,14181,71.07,83.63,90,0.45,,,,
+lok_sabha_segment,2024,Goa,33,Navelim,नावेलिम,South Goa,GEN,South Goa,,,,20765,INC,12921,BJP,7151,5770,27.79,62.22,156,0.75,,,,
+lok_sabha_segment,2024,Goa,34,Cuncolim,कुनकोलिम,South Goa,GEN,South Goa,,,,21504,INC,12957,BJP,7409,5548,25.8,60.25,196,0.91,,,,
+lok_sabha_segment,2024,Goa,35,Velim,वेलिम,South Goa,GEN,South Goa,,,,22019,INC,17251,BJP,3901,13350,60.63,78.35,129,0.59,,,,
+lok_sabha_segment,2024,Goa,36,Quepem,क्यूपेम,Kushavati,GEN,South Goa,,,,26433,INC,12721,BJP,11937,784,2.97,48.13,321,1.21,,,,
+lok_sabha_segment,2024,Goa,37,Curchorem,कुरचोरेम,Kushavati,GEN,South Goa,,,,21885,BJP,11300,INC,9603,1697,7.75,51.63,275,1.26,,,,
+lok_sabha_segment,2024,Goa,38,Sanvordem,सांवोर्डेम,Kushavati,GEN,South Goa,,,,24712,BJP,15618,INC,6277,9341,37.8,63.2,359,1.45,,,,
+lok_sabha_segment,2024,Goa,39,Sanguem,सांगुएम,Kushavati,GEN,South Goa,,,,21985,BJP,12884,INC,7527,5357,24.37,58.6,290,1.32,,,,
+lok_sabha_segment,2024,Goa,40,Canacona,कानाकोना,Kushavati,GEN,South Goa,,,,27139,BJP,16318,INC,9134,7184,26.47,60.13,341,1.26,,,,

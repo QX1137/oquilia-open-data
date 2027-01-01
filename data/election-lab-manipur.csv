@@ -1,0 +1,241 @@
+﻿election,election_year,state,ac,constituency,constituency_hi,zila,seat_category,lok_sabha_constituency,electors,voters,turnout_pct,votes_counted,winner_party,winner_votes,runner_up_party,runner_up_votes,margin_votes,margin_pct,winner_share_pct,nota_votes,nota_share_pct,effective_candidates,candidates,women_candidates,deposits_lost
+assembly,2012,Manipur,1,Khundrakpam,खुंद्राकपम,Imphal East,GEN,Inner Manipur,22312,18598,83.35,18598,INC,9182,BJP,3678,5504,29.59,49.37,,,3.233,7,0,5
+assembly,2012,Manipur,2,Heingang,हैंगांग,Imphal East,GEN,Inner Manipur,26694,23057,86.38,23054,INC,11872,NCP,9790,2082,9.03,51.5,,,2.238,5,0,3
+assembly,2012,Manipur,3,Khurai,खुरई,Imphal East,GEN,Inner Manipur,28973,25895,89.38,25865,INC,11618,AITC,6529,5089,19.68,44.92,,,3.099,4,0,1
+assembly,2012,Manipur,4,Khetrigao,खेत्रीगाओ,Imphal East,GEN,Inner Manipur,28675,25494,88.91,25493,INC,7981,NCP,4987,2994,11.74,31.31,,,5.041,8,0,5
+assembly,2012,Manipur,5,Thongju,थोंगजू,Imphal East,GEN,Inner Manipur,27476,24630,89.64,24630,AITC,10299,INC,9696,603,2.45,41.81,,,2.883,5,0,3
+assembly,2012,Manipur,6,Keirao,कैराओ,Imphal East,GEN,Inner Manipur,25179,22899,90.94,22899,MSCP,8865,INC,7415,1450,6.33,38.71,,,3.494,8,0,6
+assembly,2012,Manipur,7,Andro,अंद्रो,Imphal East,GEN,Inner Manipur,28289,25009,88.41,25006,AITC,16989,INC,6557,10432,41.72,67.94,,,1.88,6,0,4
+assembly,2012,Manipur,8,Lamlai,लामलाई,Imphal East,GEN,Inner Manipur,24833,23062,92.87,23035,INC,9923,CPI,8139,1784,7.74,43.08,,,2.801,3,0,0
+assembly,2012,Manipur,9,Thangmeiband,थांगमैबंद,Imphal West,GEN,Inner Manipur,27215,21303,78.28,21301,AITC,7670,INC,6686,984,4.62,36.01,,,3.601,5,0,2
+assembly,2012,Manipur,10,Uripok,उरीपोक,Imphal West,GEN,Inner Manipur,21458,17480,81.46,17470,INC,4864,IND,3779,1085,6.21,27.84,,,5.141,7,1,4
+assembly,2012,Manipur,11,Sagolband,सगोलबंद,Imphal West,GEN,Inner Manipur,22557,18096,80.22,18095,MSCP,9150,INC,8731,419,2.32,50.57,,,2.047,5,1,3
+assembly,2012,Manipur,12,Keisamthong,कैशामथोंग,Imphal West,GEN,Inner Manipur,25440,20953,82.36,20950,NCP,9795,INC,8336,1459,6.96,46.75,,,2.554,6,1,4
+assembly,2012,Manipur,13,Singjamei,सिंगजमै,Imphal West,GEN,Inner Manipur,19259,16076,83.47,16074,INC,7975,AITC,7818,157,0.98,49.61,,,2.07,3,0,1
+assembly,2012,Manipur,14,Yaiskul,याइस्कुल,Imphal East,GEN,Inner Manipur,23579,19770,83.85,19770,INC,6650,IND,6325,325,1.64,33.64,,,3.537,4,0,1
+assembly,2012,Manipur,15,Wangkhei,वांगखै,Imphal East,GEN,Inner Manipur,30860,24555,79.57,24555,INC,10981,MSCP,9405,1576,6.42,44.72,,,2.713,4,0,2
+assembly,2012,Manipur,16,Sekmai,सेकमाई,Imphal West,SC,Inner Manipur,23534,20739,88.12,20733,INC,5897,AITC,5242,655,3.16,28.44,,,3.967,4,0,0
+assembly,2012,Manipur,17,Lamsang,लामसांग,Imphal West,GEN,Inner Manipur,27347,24986,91.37,24896,INC,10053,NCP,6909,3144,12.63,40.38,,,3.231,6,0,3
+assembly,2012,Manipur,18,Konthoujam,कोंथौजम,Imphal West,GEN,Inner Manipur,26249,23560,89.76,23560,AITC,10807,INC,10293,514,2.18,45.87,,,2.455,4,1,2
+assembly,2012,Manipur,19,Patsoi,पटसोई,Imphal West,GEN,Inner Manipur,31235,27088,86.72,27077,INC,14257,AITC,8710,5547,20.49,52.65,,,2.549,5,1,3
+assembly,2012,Manipur,20,Langthabal,लांगथबाल,Imphal West,GEN,Inner Manipur,24381,21174,86.85,21174,LJP,7575,MPP,6540,1035,4.89,35.78,,,3.731,6,1,3
+assembly,2012,Manipur,21,Naoriya Pakhanglakpa,नाओरिया पखांगलकपा,Imphal West,GEN,Inner Manipur,31157,26620,85.44,26617,INC,8750,AITC,6735,2015,7.57,32.87,,,3.874,5,0,1
+assembly,2012,Manipur,22,Wangoi,वांगोई,Imphal West,GEN,Inner Manipur,25719,23657,91.98,23656,AITC,9154,NCP,8972,182,0.77,38.7,,,2.906,4,0,1
+assembly,2012,Manipur,23,Mayang Imphal,मयांग इंफाल,Imphal West,GEN,Inner Manipur,25575,23584,92.22,23584,INC,10353,AITC,9562,791,3.35,43.9,,,2.701,4,0,2
+assembly,2012,Manipur,24,Nambol,नंबोल,Bishnupur,GEN,Inner Manipur,29094,26724,91.85,26716,INC,13708,MPP,12902,806,3.02,51.31,,,2.014,4,0,2
+assembly,2012,Manipur,25,Oinam,ओइनाम,Bishnupur,GEN,Inner Manipur,25174,23073,91.65,22915,AITC,7074,MSCP,6118,956,4.17,30.87,,,3.829,4,0,1
+assembly,2012,Manipur,26,Bishenpur,बिशनपुर,Bishnupur,GEN,Inner Manipur,27826,24085,86.56,24080,INC,13308,MSCP,6655,6653,27.63,55.27,,,2.542,7,1,5
+assembly,2012,Manipur,27,Moirang,मोइरांग,Bishnupur,GEN,Inner Manipur,33603,27900,83.03,27884,INC,14521,NCP,13363,1158,4.15,52.08,,,1.997,2,0,0
+assembly,2012,Manipur,28,Thanga,थांगा,Bishnupur,GEN,Inner Manipur,20271,18254,90.05,18253,INC,4881,AITC,4710,171,0.94,26.74,,,4.698,6,0,2
+assembly,2012,Manipur,29,Kumbi,कुंबी,Bishnupur,GEN,Inner Manipur,24928,21395,85.83,21395,INC,8572,CPI,7557,1015,4.74,40.07,,,3.056,5,0,2
+assembly,2012,Manipur,30,Lilong,लिलोंग,Thoubal,GEN,Inner Manipur,27849,25236,90.62,25233,INC,10668,IND,6711,3957,15.68,42.28,,,3.188,7,0,4
+assembly,2012,Manipur,31,Thoubal,थौबल,Thoubal,GEN,Inner Manipur,27236,23054,84.65,23046,INC,19121,BJP,3668,15453,67.05,82.97,,,1.401,3,1,2
+assembly,2012,Manipur,32,Wangkhem,वांगखेम,Thoubal,GEN,Inner Manipur,26866,23901,88.96,23900,INC,9418,MPP,6462,2956,12.37,39.41,,,3.296,4,0,1
+assembly,2012,Manipur,33,Heirok,हैरोक,Thoubal,GEN,Outer Manipur,26503,25447,96.02,25435,INC,13535,MPP,7764,5771,22.69,53.21,,,2.483,3,1,1
+assembly,2012,Manipur,34,Wangjing Tentha,वांगजिंग तेंथा,Thoubal,GEN,Outer Manipur,29094,26829,92.21,26829,MSCP,12207,INC,8454,3753,13.99,45.5,,,2.812,4,0,1
+assembly,2012,Manipur,35,Khangabo,खंगाबोक,Thoubal,GEN,Outer Manipur,30641,26964,88,26959,INC,18339,MPP,8468,9871,36.61,68.03,,,1.781,3,1,1
+assembly,2012,Manipur,36,Wabgai,वाबगाई,Kakching,GEN,Outer Manipur,24837,22905,92.22,22904,INC,10021,AITC,6673,3348,14.62,43.75,,,2.883,4,0,1
+assembly,2012,Manipur,37,Kakching,काकचिंग,Kakching,GEN,Outer Manipur,23746,20178,84.97,20177,INC,12543,CPI,7634,4909,24.33,62.16,,,1.888,2,0,0
+assembly,2012,Manipur,38,Hiyanglam,हियांगलाम,Kakching,GEN,Outer Manipur,22825,21099,92.44,21099,AITC,6574,INC,6557,17,0.08,31.16,,,3.432,5,0,2
+assembly,2012,Manipur,39,Sugnoo,सुगनू,Kakching,GEN,Outer Manipur,22940,19885,86.68,19883,INC,11534,CPI,3579,7955,40.01,58.01,,,2.492,4,0,2
+assembly,2012,Manipur,40,Jiribam,जिरीबाम,Jiribam,GEN,Outer Manipur,24825,19256,77.57,19255,INC,8424,AITC,7346,1078,5.6,43.75,,,2.857,5,0,3
+assembly,2012,Manipur,41,Chandel,चंदेल,Chandel,ST,Outer Manipur,44762,35650,79.64,35650,NPF,13324,INC,13158,166,0.47,37.37,,,3.29,8,1,6
+assembly,2012,Manipur,42,Tengnoupal,तेंगनौपाल,Tengnoupal,ST,Outer Manipur,49457,30423,61.51,30422,INC,13434,NPF,6807,6627,21.78,44.16,,,3.4,6,0,4
+assembly,2012,Manipur,43,Phungyar,फुंग्यार,Kamjong,ST,Outer Manipur,26797,16384,61.14,16377,INC,8525,NPF,6830,1695,10.35,52.05,,,2.23,4,2,2
+assembly,2012,Manipur,44,Ukhrul,उखरुल,Ukhrul,ST,Outer Manipur,35987,22218,61.74,22214,NPF,4831,INC,4761,70,0.32,21.75,,,5.642,6,0,3
+assembly,2012,Manipur,45,Chingai,चिंगाई,Ukhrul,ST,Outer Manipur,38018,26688,70.2,26687,INC,9865,IND,9050,815,3.05,36.97,,,2.994,4,0,1
+assembly,2012,Manipur,46,Saikul,सैकुल,Kangpokpi,ST,Outer Manipur,35629,20989,58.91,20980,INC,8700,AITC,7211,1489,7.1,41.47,,,2.87,3,0,0
+assembly,2012,Manipur,47,Karong,करोंग,Senapati,ST,Outer Manipur,50786,37647,74.13,37646,NPF,21891,INC,15755,6136,16.3,58.15,,,1.948,2,0,0
+assembly,2012,Manipur,48,Mao,माओ,Senapati,ST,Outer Manipur,52360,44847,85.65,44846,NPF,21634,INC,12704,8930,19.91,48.24,,,2.718,3,0,0
+assembly,2012,Manipur,49,Tadubi,तादुबी,Senapati,ST,Outer Manipur,43075,32486,75.42,32486,INC,18006,NPF,11951,6055,18.64,55.43,,,2.229,3,0,1
+assembly,2012,Manipur,50,Kangpokpi,कांगपोकपी,Kangpokpi,GEN,Outer Manipur,27934,17025,60.95,17024,MSCP,6639,AITC,6196,443,2.6,39,,,3.066,5,1,2
+assembly,2012,Manipur,51,Saitu,सैतू,Kangpokpi,ST,Outer Manipur,38795,28037,72.27,28033,INC,15695,NPP,9509,6186,22.07,55.99,,,2.292,4,0,2
+assembly,2012,Manipur,52,Tamei,तामेई,Tamenglong,ST,Outer Manipur,31149,22973,73.75,22970,INC,10977,MSCP,9579,1398,6.09,47.79,,,2.45,4,0,2
+assembly,2012,Manipur,53,Tamenglong,तामेंगलोंग,Tamenglong,ST,Outer Manipur,25103,18604,74.11,18602,MSCP,7675,INC,7009,666,3.58,41.26,,,2.805,3,0,0
+assembly,2012,Manipur,54,Nungba,नुंगबा,Noney,ST,Outer Manipur,22586,16844,74.58,16842,INC,9040,MSCP,6710,2330,13.83,53.68,,,2.217,3,0,1
+assembly,2012,Manipur,55,Tipaimukh,तिपाईमुख,Pherzawl,ST,Outer Manipur,17409,11192,64.29,11183,INC,4551,AITC,3639,912,8.16,40.7,,,2.954,4,0,1
+assembly,2012,Manipur,56,Thanlon,थानलोन,Churachandpur,ST,Outer Manipur,18452,8050,43.63,8050,INC,3486,NPP,3195,291,3.61,43.3,,,2.775,6,0,4
+assembly,2012,Manipur,57,Henglep,हेंगलेप,Churachandpur,ST,Outer Manipur,27288,17410,63.8,17410,INC,4793,AITC,4428,365,2.1,27.53,,,4.65,6,0,3
+assembly,2012,Manipur,58,Churachandpur,चुराचांदपुर,Churachandpur,ST,Outer Manipur,46933,30098,64.13,30098,INC,18093,AITC,10342,7751,25.75,60.11,,,2.076,5,0,3
+assembly,2012,Manipur,59,Saikot,सैकोट,Churachandpur,ST,Outer Manipur,45739,30010,65.61,30010,INC,13684,AITC,5527,8157,27.18,45.6,,,3.381,6,0,4
+assembly,2012,Manipur,60,Singhat,सिंघाट,Churachandpur,ST,Outer Manipur,23886,15383,64.4,15383,INC,12875,AITC,2185,10690,69.49,83.7,,,1.387,4,1,3
+assembly,2017,Manipur,1,Khundrakpam,खुंद्राकपम,Imphal East,GEN,Inner Manipur,25500,22900,89.8,22896,INC,12849,BJP,9790,3059,13.36,56.12,92,0.4,1.993,4,0,2
+assembly,2017,Manipur,2,Heingang,हैंगांग,Imphal East,GEN,Inner Manipur,30459,27512,90.32,27394,BJP,10439,AITC,9233,1206,4.4,38.11,130,0.47,2.998,6,0,3
+assembly,2017,Manipur,3,Khurai,खुरई,Imphal East,GEN,Inner Manipur,31958,29189,91.34,29188,BJP,15005,INC,13061,1944,6.66,51.41,322,1.1,2.102,3,0,1
+assembly,2017,Manipur,4,Khetrigao,खेत्रीगाओ,Imphal East,GEN,Inner Manipur,33096,30305,91.57,30303,BJP,10411,INC,10031,380,1.25,34.36,174,0.57,3.092,7,0,4
+assembly,2017,Manipur,5,Thongju,थोंगजू,Imphal East,GEN,Inner Manipur,30135,26847,89.09,26846,BJP,16809,INC,9508,7301,27.2,62.61,398,1.48,1.876,3,0,1
+assembly,2017,Manipur,6,Keirao,कैराओ,Imphal East,GEN,Inner Manipur,27732,26139,94.26,26130,BJP,5959,IND,5421,538,2.06,22.81,80,0.31,5.643,8,0,4
+assembly,2017,Manipur,7,Andro,अंद्रो,Imphal East,GEN,Inner Manipur,33075,30052,90.86,30049,INC,18948,BJP,10787,8161,27.16,63.06,152,0.51,1.88,3,0,1
+assembly,2017,Manipur,8,Lamlai,लामलाई,Imphal East,GEN,Inner Manipur,27210,25713,94.5,25696,INC,12339,BJP,11487,852,3.32,48.02,158,0.61,2.271,3,0,1
+assembly,2017,Manipur,9,Thangmeiband,थांगमैबंद,Imphal West,GEN,Inner Manipur,28482,23751,83.39,23745,INC,11596,BJP,11439,157,0.66,48.84,137,0.58,2.098,3,0,1
+assembly,2017,Manipur,10,Uripok,उरीपोक,Imphal West,GEN,Inner Manipur,23762,20202,85.02,20195,NPEP,6469,INC,6124,345,1.71,32.03,284,1.41,3.39,4,0,1
+assembly,2017,Manipur,11,Sagolband,सगोलबंद,Imphal West,GEN,Inner Manipur,23064,,,19567,INC,9211,BJP,9192,19,0.1,47.07,151,0.77,2.214,4,1,2
+assembly,2017,Manipur,12,Keisamthong,कैशामथोंग,Imphal West,GEN,Inner Manipur,26494,23111,87.23,23107,NPEP,10000,INC,6739,3261,14.11,43.28,206,0.89,3.069,8,1,5
+assembly,2017,Manipur,13,Singjamei,सिंगजमै,Imphal West,GEN,Inner Manipur,19929,17570,88.16,17570,BJP,9459,INC,7625,1834,10.44,53.84,206,1.17,2.042,4,0,2
+assembly,2017,Manipur,14,Yaiskul,याइस्कुल,Imphal East,GEN,Inner Manipur,25363,21897,86.33,21897,BJP,8014,INC,7444,570,2.6,36.6,278,1.27,3.087,5,0,2
+assembly,2017,Manipur,15,Wangkhei,वांगखै,Imphal East,GEN,Inner Manipur,34914,29661,84.95,29660,INC,16753,BJP,12417,4336,14.62,56.48,341,1.15,1.977,3,0,1
+assembly,2017,Manipur,16,Sekmai,सेकमाई,Imphal West,SC,Inner Manipur,26982,24024,89.04,24013,BJP,13163,INC,10631,2532,10.54,54.82,219,0.91,1.978,2,0,0
+assembly,2017,Manipur,17,Lamsang,लामसांग,Imphal West,GEN,Inner Manipur,30267,28043,92.65,28028,BJP,12593,INC,11313,1280,4.57,44.93,166,0.59,2.569,3,0,1
+assembly,2017,Manipur,18,Konthoujam,कोंथौजम,Imphal West,GEN,Inner Manipur,27943,26056,93.25,26029,BJP,14313,INC,11541,2772,10.65,54.99,92,0.35,1.99,3,0,1
+assembly,2017,Manipur,19,Patsoi,पटसोई,Imphal West,GEN,Inner Manipur,34916,31485,90.17,31460,INC,13405,NEINDP,13291,114,0.36,42.61,270,0.86,2.644,5,1,3
+assembly,2017,Manipur,20,Langthabal,लांगथबाल,Imphal West,GEN,Inner Manipur,27012,24681,91.37,24681,LJP,9625,BJP,7294,2331,9.44,39,119,0.48,3.721,6,1,4
+assembly,2017,Manipur,21,Naoriya Pakhanglakpa,नाओरिया पखांगलकपा,Imphal West,GEN,Inner Manipur,32603,30335,93.04,30334,BJP,8609,INC,6994,1615,5.32,28.38,153,0.5,4.639,6,0,3
+assembly,2017,Manipur,22,Wangoi,वांगोई,Imphal West,GEN,Inner Manipur,27714,26236,94.67,26225,INC,7443,NPEP,7407,36,0.14,28.38,83,0.32,4.018,5,0,2
+assembly,2017,Manipur,23,Mayang Imphal,मयांग इंफाल,Imphal West,GEN,Inner Manipur,28932,27481,94.98,27473,BJP,15221,INC,12127,3094,11.26,55.4,125,0.45,1.975,2,0,0
+assembly,2017,Manipur,24,Nambol,नंबोल,Bishnupur,GEN,Inner Manipur,31092,29320,94.3,29307,INC,14736,BJP,14456,280,0.96,50.28,115,0.39,2,2,0,0
+assembly,2017,Manipur,25,Oinam,ओइनाम,Bishnupur,GEN,Inner Manipur,26415,24533,92.88,24516,BJP,12029,INC,11186,843,3.44,49.07,81,0.33,2.204,4,0,2
+assembly,2017,Manipur,26,Bishenpur,बिशनपुर,Bishnupur,GEN,Inner Manipur,29560,26642,90.13,26641,INC,14150,BJP,8872,5278,19.81,53.11,181,0.68,2.414,4,1,2
+assembly,2017,Manipur,27,Moirang,मोइरांग,Bishnupur,GEN,Inner Manipur,35364,31617,89.4,31613,BJP,11708,INC,11333,375,1.19,37.04,203,0.64,2.94,3,0,0
+assembly,2017,Manipur,28,Thanga,थांगा,Bishnupur,GEN,Inner Manipur,20921,19567,93.53,19547,AITC,6462,BJP,5457,1005,5.14,33.06,97,0.5,3.662,4,0,1
+assembly,2017,Manipur,29,Kumbi,कुंबी,Bishnupur,GEN,Inner Manipur,26032,23808,91.46,23805,INC,11881,BJP,10570,1311,5.51,49.91,117,0.49,2.209,4,0,2
+assembly,2017,Manipur,30,Lilong,लिलोंग,Thoubal,GEN,Inner Manipur,31182,29338,94.09,29337,INC,10765,IND,9497,1268,4.32,36.69,100,0.34,3.078,6,0,3
+assembly,2017,Manipur,31,Thoubal,थौबल,Thoubal,GEN,Inner Manipur,30002,27279,90.92,27271,INC,18649,BJP,8179,10470,38.39,68.38,143,0.52,1.775,5,1,3
+assembly,2017,Manipur,32,Wangkhem,वांगखेम,Thoubal,GEN,Inner Manipur,31247,28622,91.6,28578,INC,11293,NEINDP,8413,2880,10.08,39.52,177,0.62,3.431,5,0,3
+assembly,2017,Manipur,33,Heirok,हैरोक,Thoubal,GEN,Outer Manipur,30297,28715,94.78,28715,BJP,13389,INC,11742,1647,5.74,46.63,94,0.33,2.496,5,0,3
+assembly,2017,Manipur,34,Wangjing Tentha,वांगजिंग तेंथा,Thoubal,GEN,Outer Manipur,32097,29585,92.17,29585,INC,12830,BJP,10967,1863,6.3,43.37,105,0.35,2.752,4,0,1
+assembly,2017,Manipur,35,Khangabo,खंगाबोक,Thoubal,GEN,Outer Manipur,34887,32433,92.97,32359,INC,20781,BJP,11329,9452,29.21,64.22,133,0.41,1.854,3,0,1
+assembly,2017,Manipur,36,Wabgai,वाबगाई,Kakching,GEN,Outer Manipur,29634,27624,93.22,27622,INC,12474,BJP,7713,4761,17.24,45.16,117,0.42,3.078,6,1,3
+assembly,2017,Manipur,37,Kakching,काकचिंग,Kakching,GEN,Outer Manipur,27879,24100,86.44,24100,INC,11133,BJP,10503,630,2.61,46.2,249,1.03,2.379,3,0,1
+assembly,2017,Manipur,38,Hiyanglam,हियांगलाम,Kakching,GEN,Outer Manipur,26450,25192,95.24,25190,BJP,13394,INC,11669,1725,6.85,53.17,127,0.5,1.991,2,0,0
+assembly,2017,Manipur,39,Sugnoo,सुगनू,Kakching,GEN,Outer Manipur,26775,23728,88.62,23725,INC,13331,BJP,10198,3133,13.21,56.19,196,0.83,1.965,2,0,0
+assembly,2017,Manipur,40,Jiribam,जिरीबाम,Jiribam,GEN,Outer Manipur,28232,22940,81.26,22940,IND,8189,INC,6539,1650,7.19,35.7,389,1.7,3.92,6,0,4
+assembly,2017,Manipur,41,Chandel,चंदेल,Chandel,ST,Outer Manipur,47545,42338,89.05,42336,NPEP,14216,IND,12091,2125,5.02,33.58,163,0.39,3.88,7,1,4
+assembly,2017,Manipur,42,Tengnoupal,तेंगनौपाल,Tengnoupal,ST,Outer Manipur,46242,41697,90.17,41689,INC,16940,BJP,12284,4656,11.17,40.63,150,0.36,3.076,4,0,1
+assembly,2017,Manipur,43,Phungyar,फुंग्यार,Kamjong,ST,Outer Manipur,30167,24958,82.73,24956,NPF,11900,BJP,7122,4778,19.15,47.68,72,0.29,2.805,5,0,2
+assembly,2017,Manipur,44,Ukhrul,उखरुल,Ukhrul,ST,Outer Manipur,41673,32079,76.98,32078,INC,11510,BJP,11214,296,0.92,35.88,46,0.14,3.042,5,0,2
+assembly,2017,Manipur,45,Chingai,चिंगाई,Ukhrul,ST,Outer Manipur,41200,32072,77.84,32071,NPF,16582,BJP,8932,7650,23.85,51.7,30,0.09,2.597,4,0,1
+assembly,2017,Manipur,46,Saikul,सैकुल,Kangpokpi,ST,Outer Manipur,36301,29322,80.77,29322,INC,8677,NCP,5416,3261,11.12,29.59,45,0.15,5.441,11,0,9
+assembly,2017,Manipur,47,Karong,करोंग,Senapati,ST,Outer Manipur,52295,44096,84.32,44096,INC,14038,BJP,9745,4293,9.74,31.84,145,0.33,4.621,6,1,4
+assembly,2017,Manipur,48,Mao,माओ,Senapati,ST,Outer Manipur,53841,49216,91.41,49216,NPF,25933,BJP,10519,15414,31.32,52.69,59,0.12,2.787,4,0,2
+assembly,2017,Manipur,49,Tadubi,तादुबी,Senapati,ST,Outer Manipur,46584,40758,87.49,40757,NPEP,17115,BJP,15816,1299,3.19,41.99,223,0.55,2.798,6,0,4
+assembly,2017,Manipur,50,Kangpokpi,कांगपोकपी,Kangpokpi,GEN,Outer Manipur,30088,26066,86.63,26065,BJP,13485,IND,11188,2297,8.81,51.74,289,1.11,2.158,4,1,2
+assembly,2017,Manipur,51,Saitu,सैतू,Kangpokpi,ST,Outer Manipur,42141,36394,86.36,36393,INC,19467,BJP,15650,3817,10.49,53.49,110,0.3,2.106,3,0,1
+assembly,2017,Manipur,52,Tamei,तामेई,Tamenglong,ST,Outer Manipur,36427,32315,88.71,32295,NPF,15933,BJP,15186,747,2.31,49.34,40,0.12,2.142,3,0,1
+assembly,2017,Manipur,53,Tamenglong,तामेंगलोंग,Tamenglong,ST,Outer Manipur,31970,24446,76.47,24371,BJP,13023,NPF,11019,2004,8.22,53.44,114,0.47,2.022,3,0,1
+assembly,2017,Manipur,54,Nungba,नुंगबा,Noney,ST,Outer Manipur,25392,19713,77.63,19659,INC,10255,BJP,5108,5147,26.18,52.16,75,0.38,2.588,4,0,1
+assembly,2017,Manipur,55,Tipaimukh,तिपाईमुख,Pherzawl,ST,Outer Manipur,17862,11804,66.08,11798,INC,4997,BJP,4371,626,5.31,42.35,25,0.21,2.84,5,1,2
+assembly,2017,Manipur,56,Thanlon,थानलोन,Churachandpur,ST,Outer Manipur,18076,13713,75.86,13687,BJP,9752,INC,2583,7169,52.38,71.25,37,0.27,1.816,5,0,3
+assembly,2017,Manipur,57,Henglep,हेंगलेप,Churachandpur,ST,Outer Manipur,29449,23782,80.76,23782,BJP,8438,INC,8170,268,1.13,35.48,71,0.3,3.378,6,0,3
+assembly,2017,Manipur,58,Churachandpur,चुराचांदपुर,Churachandpur,ST,Outer Manipur,54113,33854,62.56,33840,BJP,10246,NPEP,9632,614,1.81,30.28,108,0.32,4.34,7,0,4
+assembly,2017,Manipur,59,Saikot,सैकोट,Churachandpur,ST,Outer Manipur,50889,33894,66.6,33892,INC,16354,BJP,11253,5101,15.05,48.25,189,0.56,2.634,3,0,0
+assembly,2017,Manipur,60,Singhat,सिंघाट,Churachandpur,ST,Outer Manipur,26684,18335,68.71,18335,INC,8131,BJP,6969,1162,6.34,44.35,111,0.61,2.669,3,0,0
+assembly,2022,Manipur,1,Khundrakpam,खुंद्राकपम,Imphal East,GEN,Inner Manipur,27777,24977,89.92,24911,INC,12211,BJP,11996,215,0.86,49.02,167,0.67,2.088,4,0,2
+assembly,2022,Manipur,2,Heingang,हैंगांग,Imphal East,GEN,Inner Manipur,34177,31685,92.71,31596,BJP,24814,INC,6543,18271,57.83,78.54,239,0.76,1.493,2,0,0
+assembly,2022,Manipur,3,Khurai,खुरई,Imphal East,GEN,Inner Manipur,35747,33156,92.75,33110,BJP,11131,NPEP,8894,2237,6.76,33.62,169,0.51,4.11,7,0,4
+assembly,2022,Manipur,4,Khetrigao,खेत्रीगाओ,Imphal East,GEN,Inner Manipur,36835,34601,93.94,34100,NPEP,13118,BJP,12376,742,2.18,38.47,238,0.7,3.16,5,1,3
+assembly,2022,Manipur,5,Thongju,थोंगजू,Imphal East,GEN,Inner Manipur,32132,29573,92.04,29510,BJP,15338,INC,8649,6689,22.67,51.98,674,2.28,2.493,3,0,0
+assembly,2022,Manipur,6,Keirao,कैराओ,Imphal East,GEN,Inner Manipur,30224,28148,93.13,28103,BJP,17335,NPEP,9126,8209,29.21,61.68,97,0.35,2.038,6,0,4
+assembly,2022,Manipur,7,Andro,अंद्रो,Imphal East,GEN,Inner Manipur,35930,33502,93.24,33423,BJP,16739,NPEP,15282,1457,4.36,50.08,120,0.36,2.155,4,0,2
+assembly,2022,Manipur,8,Lamlai,लामलाई,Imphal East,GEN,Inner Manipur,30376,28711,94.52,28665,BJP,10105,JD(U),9984,121,0.42,35.25,112,0.39,3.227,5,0,2
+assembly,2022,Manipur,9,Thangmeiband,थांगमैबंद,Imphal West,GEN,Inner Manipur,28212,24320,86.2,24302,JD(U),13629,BJP,9856,3773,15.53,56.08,360,1.48,2.025,3,0,1
+assembly,2022,Manipur,10,Uripok,उरीपोक,Imphal West,GEN,Inner Manipur,25727,23086,89.73,23041,BJP,8335,NPEP,7426,909,3.95,36.17,268,1.16,3.305,4,0,1
+assembly,2022,Manipur,11,Sagolband,सगोलबंद,Imphal West,GEN,Inner Manipur,24019,21322,88.77,20244,BJP,11054,JD(U),8398,2656,13.12,54.6,228,1.13,2.075,3,0,1
+assembly,2022,Manipur,12,Keisamthong,कैशामथोंग,Imphal West,GEN,Inner Manipur,27536,25381,92.17,25352,IND,8874,RPPRINAT,8687,187,0.74,35,142,0.56,3.333,5,1,2
+assembly,2022,Manipur,13,Singjamei,सिंगजमै,Imphal West,GEN,Inner Manipur,20734,19029,91.78,19015,BJP,8709,NPEP,6414,2295,12.07,45.8,128,0.67,2.871,4,0,2
+assembly,2022,Manipur,14,Yaiskul,याइस्कुल,Imphal East,GEN,Inner Manipur,26794,24181,90.25,24157,BJP,9724,NPEP,9092,632,2.62,40.25,119,0.49,2.912,5,1,2
+assembly,2022,Manipur,15,Wangkhei,वांगखै,Imphal East,GEN,Inner Manipur,37235,32547,87.41,32461,JD(U),11593,BJP,10840,753,2.32,35.71,337,1.04,3.052,4,0,1
+assembly,2022,Manipur,16,Sekmai,सेकमाई,Imphal West,SC,Inner Manipur,30487,27296,89.53,27201,BJP,10010,NPEP,6677,3333,12.25,36.8,190,0.7,3.897,8,1,5
+assembly,2022,Manipur,17,Lamsang,लामसांग,Imphal West,GEN,Inner Manipur,33787,31839,94.23,31770,BJP,15185,NPEP,14785,400,1.26,47.8,210,0.66,2.213,5,1,3
+assembly,2022,Manipur,18,Konthoujam,कोंथौजम,Imphal West,GEN,Inner Manipur,30018,28415,94.66,28403,BJP,13432,NPEP,13038,394,1.39,47.29,152,0.54,2.268,5,1,3
+assembly,2022,Manipur,19,Patsoi,पटसोई,Imphal West,GEN,Inner Manipur,37604,34865,92.72,34836,BJP,12186,INC,11499,687,1.97,34.98,285,0.82,3.014,4,1,1
+assembly,2022,Manipur,20,Langthabal,लांगथबाल,Imphal West,GEN,Inner Manipur,28413,26576,93.53,26267,BJP,10815,INC,8762,2053,7.82,41.17,237,0.9,2.954,4,0,1
+assembly,2022,Manipur,21,Naoriya Pakhanglakpa,नाओरिया पखांगलकपा,Imphal West,GEN,Inner Manipur,35053,33127,94.51,32964,BJP,11058,NPEP,10527,531,1.61,33.55,214,0.65,3.298,4,1,1
+assembly,2022,Manipur,22,Wangoi,वांगोई,Imphal West,GEN,Inner Manipur,30031,29020,96.63,28224,NPEP,15606,BJP,12340,3266,11.57,55.29,122,0.43,1.995,3,0,1
+assembly,2022,Manipur,23,Mayang Imphal,मयांग इंफाल,Imphal West,GEN,Inner Manipur,32053,30686,95.74,30679,BJP,14642,INC,8513,6129,19.98,47.73,150,0.49,2.731,3,0,0
+assembly,2022,Manipur,24,Nambol,नंबोल,Bishnupur,GEN,Inner Manipur,33399,31638,94.73,30834,BJP,16885,INC,13825,3060,9.92,54.76,124,0.4,1.98,2,0,0
+assembly,2022,Manipur,25,Oinam,ओइनाम,Bishnupur,GEN,Inner Manipur,28688,26737,93.2,26641,NPEP,10808,BJP,10366,442,1.66,40.57,128,0.48,2.972,7,2,5
+assembly,2022,Manipur,26,Bishenpur,बिशनपुर,Bishnupur,GEN,Inner Manipur,32115,29661,92.36,29558,BJP,13611,JD(U),12202,1409,4.77,46.05,350,1.18,2.468,3,0,1
+assembly,2022,Manipur,27,Moirang,मोइरांग,Bishnupur,GEN,Inner Manipur,39876,36535,91.62,36309,NPEP,14428,BJP,12206,2222,6.12,39.74,271,0.75,2.915,3,0,0
+assembly,2022,Manipur,28,Thanga,थांगा,Bishnupur,GEN,Inner Manipur,22984,21205,92.26,21135,BJP,13095,INC,7844,5251,24.85,61.96,196,0.93,1.882,2,0,0
+assembly,2022,Manipur,29,Kumbi,कुंबी,Bishnupur,GEN,Inner Manipur,28161,26273,93.3,26087,BJP,8513,JD(U),8141,372,1.43,32.63,147,0.56,3.35,5,1,2
+assembly,2022,Manipur,30,Lilong,लिलोंग,Thoubal,GEN,Inner Manipur,36006,34042,94.55,33969,JD(U),16886,BJP,16316,570,1.68,49.71,140,0.41,2.075,5,0,3
+assembly,2022,Manipur,31,Thoubal,थौबल,Thoubal,GEN,Inner Manipur,32132,29657,92.3,29581,INC,15085,BJP,12542,2543,8.6,51,187,0.63,2.23,4,0,2
+assembly,2022,Manipur,32,Wangkhem,वांगखेम,Thoubal,GEN,Inner Manipur,33866,31288,92.39,30277,INC,8889,BJP,7597,1292,4.27,29.36,136,0.45,4.377,8,0,5
+assembly,2022,Manipur,33,Heirok,हैरोक,Thoubal,GEN,Outer Manipur,33098,31800,96.08,31748,BJP,13589,INC,13186,403,1.27,42.8,121,0.38,2.624,4,0,2
+assembly,2022,Manipur,34,Wangjing Tentha,वांगजिंग तेंथा,Thoubal,GEN,Outer Manipur,33398,30585,91.58,30498,BJP,15765,INC,13852,1913,6.27,51.69,158,0.52,2.088,3,0,1
+assembly,2022,Manipur,35,Khangabo,खंगाबोक,Thoubal,GEN,Outer Manipur,37687,35138,93.24,35035,INC,17435,BJP,9632,7803,22.27,49.76,413,1.18,2.641,3,0,0
+assembly,2022,Manipur,36,Wabgai,वाबगाई,Kakching,GEN,Outer Manipur,31681,29377,92.73,29353,BJP,9138,INC,9088,50,0.17,31.13,152,0.52,3.951,5,0,2
+assembly,2022,Manipur,37,Kakching,काकचिंग,Kakching,GEN,Outer Manipur,30499,27231,89.28,27135,NPEP,8546,BJP,7341,1205,4.44,31.49,239,0.88,4.208,6,1,3
+assembly,2022,Manipur,38,Hiyanglam,हियांगलाम,Kakching,GEN,Outer Manipur,27926,26476,94.81,26363,BJP,8713,INC,6584,2129,8.08,33.05,150,0.57,3.814,5,0,2
+assembly,2022,Manipur,39,Sugnoo,सुगनू,Kakching,GEN,Outer Manipur,28268,25690,90.88,25031,INC,12673,BJP,11657,1016,4.06,50.63,146,0.58,2.086,3,0,1
+assembly,2022,Manipur,40,Jiribam,जिरीबाम,Jiribam,GEN,Outer Manipur,29426,26663,90.61,26648,JD(U),12313,BJP,11897,416,1.56,46.21,579,2.17,2.304,4,0,2
+assembly,2022,Manipur,41,Chandel,चंदेल,Chandel,ST,Outer Manipur,50378,47023,93.34,46882,BJP,37066,NPF,9725,27341,58.32,79.06,91,0.19,1.491,2,1,0
+assembly,2022,Manipur,42,Tengnoupal,तेंगनौपाल,Tengnoupal,ST,Outer Manipur,44914,41952,93.41,41902,BJP,21663,NPF,15252,6411,15.3,51.7,32,0.08,2.437,6,0,4
+assembly,2022,Manipur,43,Phungyar,फुंग्यार,Kamjong,ST,Outer Manipur,34789,31190,89.65,30838,NPF,11642,BJP,10863,779,2.53,37.75,33,0.11,3.065,5,0,2
+assembly,2022,Manipur,44,Ukhrul,उखरुल,Ukhrul,ST,Outer Manipur,48307,40181,83.18,40073,NPF,15503,INC,14561,942,2.35,38.69,48,0.12,2.904,3,0,0
+assembly,2022,Manipur,45,Chingai,चिंगाई,Ukhrul,ST,Outer Manipur,47449,41512,87.49,40898,NPF,12837,NPEP,10501,2336,5.71,31.39,61,0.15,3.888,4,0,0
+assembly,2022,Manipur,46,Saikul,सैकुल,Kangpokpi,ST,Outer Manipur,29417,26737,90.89,26436,KPA,6710,IND,5461,1249,4.72,25.38,103,0.39,5.352,8,2,4
+assembly,2022,Manipur,47,Karong,करोंग,Senapati,ST,Outer Manipur,54916,49403,89.96,49360,IND,17191,BJP,13649,3542,7.18,34.83,44,0.09,3.855,5,0,2
+assembly,2022,Manipur,48,Mao,माओ,Senapati,ST,Outer Manipur,55735,51032,91.56,50974,NPF,29591,IND,21078,8513,16.7,58.05,26,0.05,1.966,3,0,1
+assembly,2022,Manipur,49,Tadubi,तादुबी,Senapati,ST,Outer Manipur,49410,45218,91.52,45179,NPEP,21601,NPF,21052,549,1.22,47.81,58,0.13,2.225,4,0,2
+assembly,2022,Manipur,50,Kangpokpi,कांगपोकपी,Kangpokpi,GEN,Outer Manipur,28124,25235,89.73,25119,BJP,14412,JD(U),9016,5396,21.48,57.37,315,1.25,2.115,3,1,1
+assembly,2022,Manipur,51,Saitu,सैतू,Kangpokpi,ST,Outer Manipur,44686,39641,88.71,39512,IND,12456,BJP,9762,2694,6.82,31.52,95,0.24,4.333,6,0,2
+assembly,2022,Manipur,52,Tamei,तामेई,Tamenglong,ST,Outer Manipur,42117,38883,92.32,38644,NPF,19643,NPEP,17945,1698,4.39,50.83,32,0.08,2.105,4,0,2
+assembly,2022,Manipur,53,Tamenglong,तामेंगलोंग,Tamenglong,ST,Outer Manipur,35888,30760,85.71,30653,NPEP,10456,BJP,9147,1309,4.27,34.11,122,0.4,3.661,4,0,1
+assembly,2022,Manipur,54,Nungba,नुंगबा,Noney,ST,Outer Manipur,29510,25264,85.61,25201,BJP,14464,INC,10678,3786,15.02,57.39,59,0.23,1.956,2,0,0
+assembly,2022,Manipur,55,Tipaimukh,तिपाईमुख,Pherzawl,ST,Outer Manipur,18606,12910,69.39,12728,JD(U),6267,BJP,5018,1249,9.81,49.24,128,1.01,2.399,3,1,1
+assembly,2022,Manipur,56,Thanlon,थानलोन,Churachandpur,ST,Outer Manipur,18042,13862,76.83,13340,BJP,4863,NPEP,4112,751,5.63,36.45,50,0.37,3.575,6,0,3
+assembly,2022,Manipur,57,Henglep,हेंगलेप,Churachandpur,ST,Outer Manipur,31944,27697,86.7,27596,BJP,13897,INC,6049,7848,28.44,50.36,40,0.14,3.009,6,0,4
+assembly,2022,Manipur,58,Churachandpur,चुराचांदपुर,Churachandpur,ST,Outer Manipur,65325,47935,73.38,47671,JD(U),18231,BJP,17607,624,1.31,38.24,174,0.37,3.135,7,0,4
+assembly,2022,Manipur,59,Saikot,सैकोट,Churachandpur,ST,Outer Manipur,62613,52809,84.34,52590,BJP,18457,NPEP,12586,5871,11.16,35.1,186,0.35,4.195,8,0,5
+assembly,2022,Manipur,60,Singhat,सिंघाट,Churachandpur,ST,Outer Manipur,27832,23598,84.79,23532,KPA,12098,BJP,10079,2019,8.58,51.41,57,0.24,2.212,4,0,2
+lok_sabha_segment,2024,Manipur,1,Khundrakpam,खुंद्राकपम,Imphal East,GEN,Inner Manipur,,,,20646,INC,8480,BJP,6318,2162,10.47,41.07,126,0.61,,,,
+lok_sabha_segment,2024,Manipur,2,Heingang,हैंगांग,Imphal East,GEN,Inner Manipur,,,,29801,BJP,21263,INC,5429,15834,53.13,71.35,127,0.43,,,,
+lok_sabha_segment,2024,Manipur,3,Khurai,खुरई,Imphal East,GEN,Inner Manipur,,,,27653,INC,12466,BJP,7844,4622,16.71,45.08,150,0.54,,,,
+lok_sabha_segment,2024,Manipur,4,Khetrigao,खेत्रीगाओ,Imphal East,GEN,Inner Manipur,,,,29048,INC,17188,BJP,6369,10819,37.25,59.17,100,0.34,,,,
+lok_sabha_segment,2024,Manipur,5,Thongju,थोंगजू,Imphal East,GEN,Inner Manipur,,,,26864,INC,11216,BJP,9482,1734,6.45,41.75,196,0.73,,,,
+lok_sabha_segment,2024,Manipur,6,Keirao,कैराओ,Imphal East,GEN,Inner Manipur,,,,25156,BJP,17772,INC,6251,11521,45.8,70.65,34,0.14,,,,
+lok_sabha_segment,2024,Manipur,7,Andro,अंद्रो,Imphal East,GEN,Inner Manipur,,,,30429,BJP,13744,INC,11780,1964,6.45,45.17,106,0.35,,,,
+lok_sabha_segment,2024,Manipur,8,Lamlai,लामलाई,Imphal East,GEN,Inner Manipur,,,,23957,INC,10370,BJP,8353,2017,8.42,43.29,104,0.43,,,,
+lok_sabha_segment,2024,Manipur,9,Thangmeiband,थांगमैबंद,Imphal West,GEN,Inner Manipur,,,,19736,INC,11260,BJP,4966,6294,31.89,57.05,134,0.68,,,,
+lok_sabha_segment,2024,Manipur,10,Uripok,उरीपोक,Imphal West,GEN,Inner Manipur,,,,18293,INC,10471,RPPRINAT,3853,6618,36.18,57.24,100,0.55,,,,
+lok_sabha_segment,2024,Manipur,11,Sagolband,सगोलबंद,Imphal West,GEN,Inner Manipur,,,,17458,INC,8901,BJP,5404,3497,20.03,50.99,113,0.65,,,,
+lok_sabha_segment,2024,Manipur,12,Keisamthong,कैशामथोंग,Imphal West,GEN,Inner Manipur,,,,21153,INC,10064,RPPRINAT,7894,2170,10.26,47.58,100,0.47,,,,
+lok_sabha_segment,2024,Manipur,13,Singjamei,सिंगजमै,Imphal West,GEN,Inner Manipur,,,,16562,INC,9386,BJP,3937,5449,32.9,56.67,83,0.5,,,,
+lok_sabha_segment,2024,Manipur,14,Yaiskul,याइस्कुल,Imphal East,GEN,Inner Manipur,,,,20575,INC,11537,BJP,5402,6135,29.82,56.07,119,0.58,,,,
+lok_sabha_segment,2024,Manipur,15,Wangkhei,वांगखै,Imphal East,GEN,Inner Manipur,,,,25323,INC,14314,BJP,6711,7603,30.02,56.53,140,0.55,,,,
+lok_sabha_segment,2024,Manipur,16,Sekmai,सेकमाई,Imphal West,SC,Inner Manipur,,,,23057,BJP,8820,INC,7669,1151,4.99,38.25,193,0.84,,,,
+lok_sabha_segment,2024,Manipur,17,Lamsang,लामसांग,Imphal West,GEN,Inner Manipur,,,,26479,INC,10076,RPPRINAT,7537,2539,9.59,38.05,134,0.51,,,,
+lok_sabha_segment,2024,Manipur,18,Konthoujam,कोंथौजम,Imphal West,GEN,Inner Manipur,,,,25090,BJP,11241,INC,8521,2720,10.84,44.8,103,0.41,,,,
+lok_sabha_segment,2024,Manipur,19,Patsoi,पटसोई,Imphal West,GEN,Inner Manipur,,,,30140,INC,14169,BJP,8532,5637,18.7,47.01,168,0.56,,,,
+lok_sabha_segment,2024,Manipur,20,Langthabal,लांगथबाल,Imphal West,GEN,Inner Manipur,,,,22320,INC,11944,BJP,5310,6634,29.72,53.51,124,0.56,,,,
+lok_sabha_segment,2024,Manipur,21,Naoriya Pakhanglakpa,नाओरिया पखांगलकपा,Imphal West,GEN,Inner Manipur,,,,28641,INC,15282,BJP,6369,8913,31.12,53.36,128,0.45,,,,
+lok_sabha_segment,2024,Manipur,22,Wangoi,वांगोई,Imphal West,GEN,Inner Manipur,,,,24310,INC,11918,BJP,6474,5444,22.39,49.03,96,0.39,,,,
+lok_sabha_segment,2024,Manipur,23,Mayang Imphal,मयांग इंफाल,Imphal West,GEN,Inner Manipur,,,,25012,INC,12707,BJP,7613,5094,20.37,50.8,86,0.34,,,,
+lok_sabha_segment,2024,Manipur,24,Nambol,नंबोल,Bishnupur,GEN,Inner Manipur,,,,29605,BJP,16673,INC,10634,6039,20.4,56.32,76,0.26,,,,
+lok_sabha_segment,2024,Manipur,25,Oinam,ओइनाम,Bishnupur,GEN,Inner Manipur,,,,22171,BJP,7802,INC,7617,185,0.83,35.19,109,0.49,,,,
+lok_sabha_segment,2024,Manipur,26,Bishenpur,बिशनपुर,Bishnupur,GEN,Inner Manipur,,,,25970,BJP,12164,INC,7433,4731,18.22,46.84,142,0.55,,,,
+lok_sabha_segment,2024,Manipur,27,Moirang,मोइरांग,Bishnupur,GEN,Inner Manipur,,,,30164,INC,18343,BJP,7955,10388,34.44,60.81,115,0.38,,,,
+lok_sabha_segment,2024,Manipur,28,Thanga,थांगा,Bishnupur,GEN,Inner Manipur,,,,16587,BJP,7104,INC,5920,1184,7.14,42.83,67,0.4,,,,
+lok_sabha_segment,2024,Manipur,29,Kumbi,कुंबी,Bishnupur,GEN,Inner Manipur,,,,19766,INC,7746,BJP,7741,5,0.03,39.19,73,0.37,,,,
+lok_sabha_segment,2024,Manipur,30,Lilong,लिलोंग,Thoubal,GEN,Inner Manipur,,,,30041,INC,21788,BJP,6285,15503,51.61,72.53,92,0.31,,,,
+lok_sabha_segment,2024,Manipur,31,Thoubal,थौबल,Thoubal,GEN,Inner Manipur,,,,26202,INC,19835,BJP,4923,14912,56.91,75.7,97,0.37,,,,
+lok_sabha_segment,2024,Manipur,32,Wangkhem,वांगखेम,Thoubal,GEN,Inner Manipur,,,,27993,INC,18608,BJP,4406,14202,50.73,66.47,129,0.46,,,,
+lok_sabha_segment,2024,Manipur,33,Heirok,हैरोक,Thoubal,GEN,Outer Manipur,,,,21125,INC,11550,NPF,7882,3668,17.36,54.67,818,3.87,,,,
+lok_sabha_segment,2024,Manipur,34,Wangjing Tentha,वांगजिंग तेंथा,Thoubal,GEN,Outer Manipur,,,,24204,INC,14817,NPF,7941,6876,28.41,61.22,797,3.29,,,,
+lok_sabha_segment,2024,Manipur,35,Khangabo,खंगाबोक,Thoubal,GEN,Outer Manipur,,,,28285,INC,20198,NPF,7065,13133,46.43,71.41,661,2.34,,,,
+lok_sabha_segment,2024,Manipur,36,Wabgai,वाबगाई,Kakching,GEN,Outer Manipur,,,,26034,INC,13601,NPF,11578,2023,7.77,52.24,485,1.86,,,,
+lok_sabha_segment,2024,Manipur,37,Kakching,काकचिंग,Kakching,GEN,Outer Manipur,,,,19242,INC,11869,NPF,6061,5808,30.18,61.68,662,3.44,,,,
+lok_sabha_segment,2024,Manipur,38,Hiyanglam,हियांगलाम,Kakching,GEN,Outer Manipur,,,,18399,NPF,9769,INC,7685,2084,11.33,53.1,539,2.93,,,,
+lok_sabha_segment,2024,Manipur,39,Sugnoo,सुगनू,Kakching,GEN,Outer Manipur,,,,17736,NPF,10338,INC,6553,3785,21.34,58.29,393,2.22,,,,
+lok_sabha_segment,2024,Manipur,40,Jiribam,जिरीबाम,Jiribam,GEN,Outer Manipur,,,,19295,INC,9471,NPF,8524,947,4.91,49.09,526,2.73,,,,
+lok_sabha_segment,2024,Manipur,41,Chandel,चंदेल,Chandel,ST,Outer Manipur,,,,40380,NPF,23599,INC,15520,8079,20.01,58.44,40,0.1,,,,
+lok_sabha_segment,2024,Manipur,42,Tengnoupal,तेंगनौपाल,Tengnoupal,ST,Outer Manipur,,,,39106,NPF,22264,INC,16181,6083,15.56,56.93,67,0.17,,,,
+lok_sabha_segment,2024,Manipur,43,Phungyar,फुंग्यार,Kamjong,ST,Outer Manipur,,,,30419,NPF,15171,INC,14843,328,1.08,49.87,25,0.08,,,,
+lok_sabha_segment,2024,Manipur,44,Ukhrul,उखरुल,Ukhrul,ST,Outer Manipur,,,,38249,NPF,21404,INC,16524,4880,12.76,55.96,29,0.08,,,,
+lok_sabha_segment,2024,Manipur,45,Chingai,चिंगाई,Ukhrul,ST,Outer Manipur,,,,40329,NPF,20187,INC,19772,415,1.03,50.06,16,0.04,,,,
+lok_sabha_segment,2024,Manipur,46,Saikul,सैकुल,Kangpokpi,ST,Outer Manipur,,,,7941,INC,3901,NPF,3585,316,3.98,49.12,11,0.14,,,,
+lok_sabha_segment,2024,Manipur,47,Karong,करोंग,Senapati,ST,Outer Manipur,,,,42431,IND,35831,NPF,5731,30100,70.94,84.45,45,0.11,,,,
+lok_sabha_segment,2024,Manipur,48,Mao,माओ,Senapati,ST,Outer Manipur,,,,44786,IND,25178,NPF,17466,7712,17.22,56.22,87,0.19,,,,
+lok_sabha_segment,2024,Manipur,49,Tadubi,तादुबी,Senapati,ST,Outer Manipur,,,,36317,NPF,15032,IND,11850,3182,8.76,41.39,186,0.51,,,,
+lok_sabha_segment,2024,Manipur,50,Kangpokpi,कांगपोकपी,Kangpokpi,GEN,Outer Manipur,,,,12620,NPF,8896,IND,2443,6453,51.13,70.49,141,1.12,,,,
+lok_sabha_segment,2024,Manipur,51,Saitu,सैतू,Kangpokpi,ST,Outer Manipur,,,,19538,NPF,9199,INC,4529,4670,23.9,47.08,87,0.45,,,,
+lok_sabha_segment,2024,Manipur,52,Tamei,तामेई,Tamenglong,ST,Outer Manipur,,,,37451,NPF,26326,INC,5691,20635,55.1,70.29,35,0.09,,,,
+lok_sabha_segment,2024,Manipur,53,Tamenglong,तामेंगलोंग,Tamenglong,ST,Outer Manipur,,,,29593,NPF,17809,INC,10224,7585,25.63,60.18,20,0.07,,,,
+lok_sabha_segment,2024,Manipur,54,Nungba,नुंगबा,Noney,ST,Outer Manipur,,,,25091,NPF,16018,INC,8431,7587,30.24,63.84,21,0.08,,,,
+lok_sabha_segment,2024,Manipur,55,Tipaimukh,तिपाईमुख,Pherzawl,ST,Outer Manipur,,,,14920,INC,13315,NPF,1275,12040,80.7,89.24,26,0.17,,,,
+lok_sabha_segment,2024,Manipur,56,Thanlon,थानलोन,Churachandpur,ST,Outer Manipur,,,,13282,INC,12389,IND,437,11952,89.99,93.28,29,0.22,,,,
+lok_sabha_segment,2024,Manipur,57,Henglep,हेंगलेप,Churachandpur,ST,Outer Manipur,,,,24835,INC,21106,NPF,2740,18366,73.95,84.98,95,0.38,,,,
+lok_sabha_segment,2024,Manipur,58,Churachandpur,चुराचांदपुर,Churachandpur,ST,Outer Manipur,,,,41289,INC,39537,IND,1033,38504,93.25,95.76,173,0.42,,,,
+lok_sabha_segment,2024,Manipur,59,Saikot,सैकोट,Churachandpur,ST,Outer Manipur,,,,50472,INC,48600,IND,908,47692,94.49,96.29,175,0.35,,,,
+lok_sabha_segment,2024,Manipur,60,Singhat,सिंघाट,Churachandpur,ST,Outer Manipur,,,,20920,INC,19499,IND,705,18794,89.84,93.21,68,0.33,,,,

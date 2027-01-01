@@ -1,0 +1,281 @@
+﻿election,election_year,state,ac,constituency,constituency_hi,zila,seat_category,lok_sabha_constituency,electors,voters,turnout_pct,votes_counted,winner_party,winner_votes,runner_up_party,runner_up_votes,margin_votes,margin_pct,winner_share_pct,nota_votes,nota_share_pct,effective_candidates,candidates,women_candidates,deposits_lost
+assembly,2012,Uttarakhand,1,Purola,पुरोला,Uttarkashi,SC,Tehri Garhwal,58640,45536,77.65,45533,BJP,18098,IND,14266,3832,8.42,39.75,,,3.185,5,0,2
+assembly,2012,Uttarakhand,2,Yamunotri,यमुनोत्री,Uttarkashi,GEN,Tehri Garhwal,61863,44004,71.13,43936,UKDP,15909,INC,13313,2596,5.91,36.21,,,3.354,7,0,4
+assembly,2012,Uttarakhand,3,Gangotri,गंगोत्री,Uttarkashi,GEN,Tehri Garhwal,71433,50560,70.78,50446,INC,20246,BJP,13223,7023,13.92,40.13,,,3.839,10,1,8
+assembly,2012,Uttarakhand,4,Badrinath,बद्रीनाथ,Chamoli,GEN,Garhwal,85758,55225,64.4,54994,INC,21492,BJP,11291,10201,18.55,39.08,,,4.28,9,0,7
+assembly,2012,Uttarakhand,5,Tharali,थराली,Chamoli,SC,Garhwal,90407,53380,59.04,52960,INC,17404,BJP,16731,673,1.27,32.86,,,4.432,14,0,12
+assembly,2012,Uttarakhand,6,Karnprayag,कर्णप्रयाग,Chamoli,GEN,Garhwal,83807,49411,58.96,48941,INC,11147,IND,10920,227,0.46,22.78,,,6.201,11,0,8
+assembly,2012,Uttarakhand,7,Kedarnath,केदारनाथ,Rudraprayag,GEN,Garhwal,75489,49329,65.35,47481,INC,19960,BJP,17632,2328,4.9,42.04,,,3.101,9,3,7
+assembly,2012,Uttarakhand,8,Rudraprayag,रुद्रप्रयाग,Rudraprayag,GEN,Garhwal,85984,53326,62.02,52180,INC,15469,BJP,14143,1326,2.54,29.65,,,4.872,11,0,9
+assembly,2012,Uttarakhand,9,Ghanshali,घनसाली (अ.जा.),Tehri Garhwal,SC,Tehri Garhwal,77119,41438,53.73,41356,BJP,24254,INC,10560,13694,33.11,58.65,,,2.41,8,1,6
+assembly,2012,Uttarakhand,10,Deoprayag,देवप्रयाग,Tehri Garhwal,GEN,Garhwal,71105,40276,56.64,40166,IND,12294,BJP,10753,1541,3.84,30.61,,,4.55,12,0,9
+assembly,2012,Uttarakhand,11,Narendranagar,नरेन्‍द्रनगर,Tehri Garhwal,GEN,Garhwal,75506,49005,64.9,48816,INC,21220,BJP,20819,401,0.82,43.47,,,2.65,7,0,5
+assembly,2012,Uttarakhand,12,Pratapnagar,प्रतापनगर,Tehri Garhwal,GEN,Tehri Garhwal,73031,38766,53.08,38673,INC,12135,BJP,11593,542,1.4,31.38,,,4.099,6,0,3
+assembly,2012,Uttarakhand,13,Tehri,टिहरी,Tehri Garhwal,GEN,Tehri Garhwal,71981,40586,56.38,40399,IND,12026,INC,11649,377,0.93,29.77,,,4.212,10,1,7
+assembly,2012,Uttarakhand,14,Dhanolti,धनोल्‍टी,Tehri Garhwal,GEN,Tehri Garhwal,67079,45814,68.3,45769,BJP,12081,INC,10933,1148,2.51,26.4,,,5.043,13,1,10
+assembly,2012,Uttarakhand,15,Chakrata,चकराता,Dehradun,ST,Tehri Garhwal,86876,65673,75.59,64873,INC,33187,UJP,26533,6654,10.26,51.16,,,2.323,8,2,6
+assembly,2012,Uttarakhand,16,Vikasnagar,विकासनगर,Dehradun,GEN,Tehri Garhwal,93524,67806,72.5,67730,INC,32742,BJP,22885,9857,14.55,48.34,,,2.839,18,1,16
+assembly,2012,Uttarakhand,17,Sahaspur,सहसपुर,Dehradun,GEN,Tehri Garhwal,111900,83437,74.56,83335,BJP,26064,INC,20574,5490,6.59,31.28,,,5.364,23,2,21
+assembly,2012,Uttarakhand,18,Dharampur,धर्मपुर,Dehradun,GEN,Haridwar,120998,75255,62.2,75191,INC,37884,BJP,28464,9420,12.53,50.38,,,2.499,18,1,16
+assembly,2012,Uttarakhand,19,Raipur,रायपुर,Dehradun,GEN,Tehri Garhwal,120008,76613,63.84,76577,INC,29900,BJP,29426,474,0.62,39.05,,,3.23,22,2,20
+assembly,2012,Uttarakhand,20,Rajpur Road,राजपुर रोड़,Dehradun,SC,Tehri Garhwal,98988,60246,60.86,60222,INC,28291,BJP,25221,3070,5.1,46.98,,,2.48,9,1,7
+assembly,2012,Uttarakhand,21,Dehradun Cantt.,देहरादून कैन्‍टोनमेन्‍ट,Dehradun,GEN,Tehri Garhwal,102402,63025,61.55,62659,BJP,29719,INC,24624,5095,8.13,47.43,,,2.608,14,2,12
+assembly,2012,Uttarakhand,22,Mussoorie,मसूरी,Dehradun,GEN,Tehri Garhwal,102702,63402,61.73,63093,BJP,28097,INC,18321,9776,15.49,44.53,,,3.257,15,2,13
+assembly,2012,Uttarakhand,23,Doiwala,डोईवाला,Dehradun,GEN,Haridwar,107015,76541,71.52,76430,BJP,23448,INC,22176,1272,1.66,30.68,,,4.57,20,2,18
+assembly,2012,Uttarakhand,24,Rishikesh,ऋषिकेश,Dehradun,GEN,Haridwar,119646,81166,67.84,81076,BJP,29090,INC,21819,7271,8.97,35.88,,,3.944,19,1,16
+assembly,2012,Uttarakhand,25,Hardwar,हरिद्वार,Haridwar,GEN,Haridwar,121669,82519,67.82,82441,BJP,42297,INC,33677,8620,10.46,51.31,,,2.316,17,1,15
+assembly,2012,Uttarakhand,26,B.H.E.L. Ranipur,बीएचईएल रानीपुर,Haridwar,GEN,Haridwar,113343,78098,68.9,77622,BJP,26402,IND,19791,6611,8.52,34.01,,,4.303,23,3,20
+assembly,2012,Uttarakhand,27,Jwalapur,ज्‍वालापुर,Haridwar,SC,Haridwar,90228,70440,78.07,70408,BJP,21303,BSP,20745,558,0.79,30.26,,,3.734,12,4,9
+assembly,2012,Uttarakhand,28,Bhagwanpur,भगवानपुर,Haridwar,SC,Haridwar,98545,78559,79.72,78542,BSP,36828,INC,30047,6781,8.63,46.89,,,2.6,5,0,3
+assembly,2012,Uttarakhand,29,Jhabrera,झबरेड़ा,Haridwar,SC,Haridwar,95231,69346,72.82,69312,BSP,22781,INC,18972,3809,5.5,32.87,,,4.109,12,2,9
+assembly,2012,Uttarakhand,30,Pirankaliyar,पिरान कलियर,Haridwar,GEN,Haridwar,91933,73867,80.35,73813,INC,25870,BSP,23926,1944,2.63,35.05,,,3.184,16,1,13
+assembly,2012,Uttarakhand,31,Roorkee,रुड़की,Haridwar,GEN,Haridwar,96239,61372,63.77,61326,INC,23164,BJP,22363,801,1.31,37.77,,,3.285,13,2,11
+assembly,2012,Uttarakhand,32,Khanpur,खानपुर,Haridwar,GEN,Haridwar,111521,87891,78.81,87874,INC,23072,BSP,20241,2831,3.22,26.26,,,4.575,13,0,9
+assembly,2012,Uttarakhand,33,Manglaur,मंगलौर,Haridwar,GEN,Haridwar,91769,72602,79.11,72597,BSP,24706,INC,24008,698,0.96,34.03,,,3.364,11,0,8
+assembly,2012,Uttarakhand,34,Laksar,लक्‍सर,Haridwar,GEN,Haridwar,80150,65900,82.22,65836,BJP,25945,BSP,15551,10394,15.79,39.41,,,3.765,15,1,12
+assembly,2012,Uttarakhand,35,Hardwar Rural,हरिद्वार ग्रामीण,Haridwar,GEN,Haridwar,96902,77672,80.16,77656,BJP,25159,INC,21284,3875,4.99,32.4,,,4.023,18,0,15
+assembly,2012,Uttarakhand,36,Yamkeshwar,यमकेश्‍वर,Pauri Garhwal,GEN,Garhwal,78147,43326,55.44,42994,BJP,13842,INC,10301,3541,8.24,32.2,,,4.721,12,3,9
+assembly,2012,Uttarakhand,37,Pauri,पौड़ी,Pauri Garhwal,SC,Garhwal,85182,45549,53.47,45283,INC,19389,BJP,16483,2906,6.42,42.82,,,2.952,7,0,5
+assembly,2012,Uttarakhand,38,Srinagar,श्रीनगर,Pauri Garhwal,GEN,Garhwal,92823,54927,59.17,54603,INC,27993,BJP,22930,5063,9.27,51.27,,,2.273,8,0,6
+assembly,2012,Uttarakhand,39,Chaubattakhal,चौबट्टाखाल,Pauri Garhwal,GEN,Garhwal,86551,44078,50.93,43640,BJP,14741,INC,12777,1964,4.5,33.78,,,4.215,9,0,7
+assembly,2012,Uttarakhand,40,Lansdowne,लैन्‍सडौन,Pauri Garhwal,GEN,Garhwal,76445,40012,52.34,39599,BJP,15324,UtRM,9886,5438,13.73,38.7,,,3.734,9,2,6
+assembly,2012,Uttarakhand,41,Kotdwar,कोटद्वार,Pauri Garhwal,GEN,Garhwal,87222,62315,71.44,62113,INC,31797,BJP,27174,4623,7.44,51.19,,,2.202,8,0,6
+assembly,2012,Uttarakhand,42,Dharchula,धारचूला,Pithoragarh,GEN,Almora,72755,47757,65.64,47419,INC,15739,BJP,10433,5306,11.19,33.19,,,5.103,12,0,10
+assembly,2012,Uttarakhand,43,Didihat,डीडीहाट,Pithoragarh,GEN,Almora,75458,45410,60.18,45081,BJP,21089,INC,10472,10617,23.55,46.78,,,3.073,7,1,4
+assembly,2012,Uttarakhand,44,Pithoragarh,पिथौरागढ़,Pithoragarh,GEN,Almora,87580,57138,65.24,56901,INC,33976,BJP,20779,13197,23.19,59.71,,,2.039,5,0,3
+assembly,2012,Uttarakhand,45,Gangolihat,गंगोलीहाट,Pithoragarh,SC,Almora,88073,48849,55.46,48579,INC,24648,BJP,16768,7880,16.22,50.74,,,2.613,7,2,5
+assembly,2012,Uttarakhand,46,Kapkot,कपकोट,Bageshwar,GEN,Almora,85489,51637,60.4,51346,INC,22335,BJP,20966,1369,2.67,43.5,,,2.778,10,0,8
+assembly,2012,Uttarakhand,47,Bageshwar,बागेश्‍वर,Bageshwar,SC,Almora,99035,60150,60.74,60131,BJP,23396,INC,21485,1911,3.18,38.91,,,3.248,8,0,6
+assembly,2012,Uttarakhand,48,Dwarahat,द्वाराहाट,Almora,GEN,Almora,84170,43666,51.88,43576,INC,14798,UKDP,11472,3326,7.63,33.96,,,3.946,10,0,7
+assembly,2012,Uttarakhand,49,Salt,सल्‍ट,Almora,GEN,Almora,90303,46942,51.98,46901,BJP,23956,INC,18512,5444,11.61,51.08,,,2.392,9,0,7
+assembly,2012,Uttarakhand,50,Ranikhet,रानीखेत,Almora,GEN,Almora,74031,39512,53.37,39271,BJP,14089,INC,14011,78,0.2,35.88,,,3.192,7,1,4
+assembly,2012,Uttarakhand,51,Someshwar,सोमेश्‍वर,Almora,SC,Almora,75643,43842,57.96,43609,BJP,17288,IND,14597,2691,6.17,39.64,,,3.126,5,2,2
+assembly,2012,Uttarakhand,52,Almora,अल्‍मोड़ा,Almora,GEN,Almora,78503,47589,60.62,47577,INC,16211,BJP,15030,1181,2.48,34.07,,,3.904,10,2,8
+assembly,2012,Uttarakhand,53,Jageshwar,जागेश्‍वर,Almora,GEN,Almora,81998,46674,56.92,46593,INC,18175,BJP,14310,3865,8.3,39.01,,,3.439,6,1,3
+assembly,2012,Uttarakhand,54,Lohaghat,लोहाघाट,Champawat,GEN,Almora,93567,51559,55.1,51510,BJP,30429,INC,18894,11535,22.39,59.07,,,2.06,3,0,1
+assembly,2012,Uttarakhand,55,Champawat,चम्‍पावत,Champawat,GEN,Almora,76311,50187,65.77,50184,INC,20330,BSP,13377,6953,13.86,40.51,,,3.706,12,2,9
+assembly,2012,Uttarakhand,56,Lalkuwa,लालकुंआ,Nainital,GEN,Nainital-Udhamsingh Nagar,90260,67494,74.78,67403,IND,25189,BJP,16341,8848,13.13,37.37,,,4.064,14,0,11
+assembly,2012,Uttarakhand,57,Bhimtal,भीमताल,Nainital,GEN,Nainital-Udhamsingh Nagar,86901,56892,65.47,56787,BJP,21494,BSP,15051,6443,11.35,37.85,,,3.571,12,1,9
+assembly,2012,Uttarakhand,58,Nainital,नैनीताल,Nainital,SC,Nainital-Udhamsingh Nagar,94360,51444,54.52,51422,INC,25563,BJP,19255,6308,12.27,49.71,,,2.529,6,2,4
+assembly,2012,Uttarakhand,59,Haldwani,हल्‍द्वानी,Nainital,GEN,Nainital-Udhamsingh Nagar,114739,80664,70.3,80596,INC,42627,BJP,19044,23583,29.26,52.89,,,2.74,14,2,11
+assembly,2012,Uttarakhand,60,Kaladhungi,कालाढूंगी,Nainital,GEN,Nainital-Udhamsingh Nagar,113325,78730,69.47,78729,BJP,22744,INC,20374,2370,3.01,28.89,,,4.944,11,0,9
+assembly,2012,Uttarakhand,61,Ramnagar,रामनगर,Nainital,GEN,Garhwal,90668,64472,71.11,64468,INC,23851,BJP,20122,3729,5.78,37,,,3.687,14,1,11
+assembly,2012,Uttarakhand,62,Jaspur,जसपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,98839,76584,77.48,76582,INC,25533,BSP,22753,2780,3.63,33.34,,,3.547,12,0,9
+assembly,2012,Uttarakhand,63,Kashipur,काशीपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,117999,81965,69.46,81952,BJP,31734,INC,29352,2382,2.91,38.72,,,3.261,14,0,12
+assembly,2012,Uttarakhand,64,Bajpur,बाजपुर,Udham Singh Nagar,SC,Nainital-Udhamsingh Nagar,109343,83901,76.73,83861,INC,38524,BJP,23393,15131,18.04,45.94,,,3.117,7,1,5
+assembly,2012,Uttarakhand,65,Gadarpur,गदरपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,103062,84797,82.28,84768,BJP,27976,IND,22843,5133,6.06,33,,,4.3,8,0,5
+assembly,2012,Uttarakhand,66,Rudrapur,रुद्रपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,119500,93836,78.52,93747,BJP,37291,INC,33337,3954,4.22,39.78,,,3.078,13,1,10
+assembly,2012,Uttarakhand,67,Kichha,किच्‍छा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,95287,72960,76.57,72865,BJP,33388,INC,25162,8226,11.29,45.82,,,2.908,10,0,8
+assembly,2012,Uttarakhand,68,Sitarganj,सितारगंज,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,91480,73813,80.69,73768,BJP,29280,BSP,16668,12612,17.1,39.69,,,3.802,11,1,8
+assembly,2012,Uttarakhand,69,Nanak Matta,नानकमत्‍ता,Udham Singh Nagar,ST,Nainital-Udhamsingh Nagar,90386,67398,74.57,67363,BJP,26652,INC,21021,5631,8.36,39.56,,,3.578,9,1,7
+assembly,2012,Uttarakhand,70,Khatima,खटीमा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,91104,68835,75.56,68830,BJP,20586,INC,15192,5394,7.84,29.91,,,4.948,16,0,13
+assembly,2017,Uttarakhand,1,Purola,पुरोला,Uttarkashi,SC,Tehri Garhwal,67496,49532,73.39,49532,INC,17798,BJP,16785,1013,2.05,35.93,762,1.54,3.044,4,0,1
+assembly,2017,Uttarakhand,2,Yamunotri,यमुनोत्री,Uttarkashi,GEN,Tehri Garhwal,70393,47276,67.16,47104,BJP,19800,INC,13840,5960,12.65,42.03,424,0.9,3.326,8,0,6
+assembly,2017,Uttarakhand,3,Gangotri,गंगोत्री,Uttarkashi,GEN,Tehri Garhwal,82415,56028,67.98,55656,BJP,25683,INC,16073,9610,17.27,46.15,937,1.68,2.961,9,0,6
+assembly,2017,Uttarakhand,4,Badrinath,बद्रीनाथ,Chamoli,GEN,Garhwal,101740,63933,62.84,63408,BJP,29676,INC,24042,5634,8.89,46.8,691,1.09,2.667,9,1,7
+assembly,2017,Uttarakhand,5,Tharali,थराली,Chamoli,SC,Garhwal,103033,59748,57.99,58911,BJP,25931,INC,21073,4858,8.25,44.02,1761,2.99,2.795,9,0,7
+assembly,2017,Uttarakhand,6,Karnprayag,कर्णप्रयाग,Chamoli,GEN,Garhwal,96579,54475,56.4,54442,BJP,28159,INC,20610,7549,13.87,51.72,810,1.49,2.353,9,1,7
+assembly,2017,Uttarakhand,7,Kedarnath,केदारनाथ,Rudraprayag,GEN,Garhwal,86135,56653,65.77,56204,INC,13906,IND,13037,869,1.55,24.74,715,1.27,4.787,9,2,5
+assembly,2017,Uttarakhand,8,Rudraprayag,रुद्रप्रयाग,Rudraprayag,GEN,Garhwal,98657,58488,59.28,58176,BJP,29333,INC,14701,14632,25.15,50.42,1266,2.18,2.882,11,1,9
+assembly,2017,Uttarakhand,9,Ghanshali,घनसाली (अ.जा.),Tehri Garhwal,SC,Tehri Garhwal,91369,44945,49.19,44794,BJP,22103,IND,10450,11653,26.01,49.34,995,2.22,3.021,8,0,6
+assembly,2017,Uttarakhand,10,Deoprayag,देवप्रयाग,Tehri Garhwal,GEN,Garhwal,82105,43756,53.29,43541,BJP,13824,IND,10325,3499,8.04,31.75,294,0.68,4.447,14,1,11
+assembly,2017,Uttarakhand,11,Narendranagar,नरेन्‍द्रनगर,Tehri Garhwal,GEN,Garhwal,84441,52562,62.25,52545,BJP,24104,IND,19132,4972,9.46,45.87,563,1.07,2.765,7,1,5
+assembly,2017,Uttarakhand,12,Pratapnagar,प्रतापनगर,Tehri Garhwal,GEN,Tehri Garhwal,80678,41341,51.24,41330,BJP,15058,INC,13119,1939,4.69,36.43,556,1.35,3.719,9,0,7
+assembly,2017,Uttarakhand,13,Tehri,टिहरी,Tehri Garhwal,GEN,Tehri Garhwal,81167,44386,54.68,44357,BJP,20896,IND,14056,6840,15.42,47.11,476,1.07,2.929,11,0,9
+assembly,2017,Uttarakhand,14,Dhanolti,धनोल्‍टी,Tehri Garhwal,GEN,Tehri Garhwal,76858,49524,64.44,49509,IND,17811,BJP,16196,1615,3.26,35.98,640,1.29,3.273,8,0,5
+assembly,2017,Uttarakhand,15,Chakrata,चकराता,Dehradun,ST,Tehri Garhwal,99563,72386,72.7,71882,INC,34968,BJP,33425,1543,2.15,48.65,391,0.54,2.178,4,1,2
+assembly,2017,Uttarakhand,16,Vikasnagar,विकासनगर,Dehradun,GEN,Tehri Garhwal,109208,77211,70.7,77083,BJP,38895,INC,32477,6418,8.33,50.46,466,0.6,2.28,12,0,10
+assembly,2017,Uttarakhand,17,Sahaspur,सहसपुर,Dehradun,GEN,Tehri Garhwal,149413,109006,72.96,108777,BJP,44055,INC,25192,18863,17.34,40.5,673,0.62,3.719,14,2,11
+assembly,2017,Uttarakhand,18,Dharampur,धर्मपुर,Dehradun,GEN,Haridwar,184569,106239,57.56,106003,BJP,53828,INC,42875,10953,10.33,50.78,377,0.36,2.346,19,1,17
+assembly,2017,Uttarakhand,19,Raipur,रायपुर,Dehradun,GEN,Tehri Garhwal,164986,98620,59.77,98398,BJP,59764,INC,22993,36771,37.37,60.74,548,0.56,2.296,19,4,17
+assembly,2017,Uttarakhand,20,Rajpur Road,राजपुर रोड़,Dehradun,SC,Tehri Garhwal,119801,69495,58.01,69459,BJP,36601,INC,27969,8632,12.43,52.69,697,1,2.222,8,0,6
+assembly,2017,Uttarakhand,21,Dehradun Cantt.,देहरादून कैन्‍टोनमेन्‍ट,Dehradun,GEN,Tehri Garhwal,127622,72928,57.14,72838,BJP,41142,INC,24472,16670,22.89,56.48,641,0.88,2.261,12,0,10
+assembly,2017,Uttarakhand,22,Mussoorie,मसूरी,Dehradun,GEN,Tehri Garhwal,130488,75756,58.06,75572,BJP,41322,INC,29245,12077,15.98,54.68,634,0.84,2.188,12,2,10
+assembly,2017,Uttarakhand,23,Doiwala,डोईवाला,Dehradun,GEN,Haridwar,142660,96779,67.84,96769,BJP,58502,INC,33633,24869,25.7,60.46,994,1.03,2.013,11,2,9
+assembly,2017,Uttarakhand,24,Rishikesh,ऋषिकेश,Dehradun,GEN,Haridwar,151997,98486,64.79,98348,BJP,45082,INC,30281,14801,15.05,45.84,775,0.79,2.927,11,2,8
+assembly,2017,Uttarakhand,25,Hardwar,हरिद्वार,Haridwar,GEN,Haridwar,143519,93681,65.27,93549,BJP,61742,INC,25815,35927,38.4,66,632,0.68,1.924,9,2,7
+assembly,2017,Uttarakhand,26,B.H.E.L. Ranipur,बीएचईएल रानीपुर,Haridwar,GEN,Haridwar,146932,103974,70.76,103812,BJP,56644,INC,34404,22240,21.42,54.56,517,0.5,2.375,15,0,13
+assembly,2017,Uttarakhand,27,Jwalapur,ज्‍वालापुर,Haridwar,SC,Haridwar,108875,86975,79.89,86877,BJP,29513,INC,24725,4788,5.51,33.97,638,0.73,3.808,7,1,4
+assembly,2017,Uttarakhand,28,Bhagwanpur,भगवानपुर,Haridwar,SC,Haridwar,116407,93158,80.03,93151,INC,44882,BJP,42369,2513,2.7,48.18,349,0.37,2.25,8,2,6
+assembly,2017,Uttarakhand,29,Jhabrera,झबरेड़ा,Haridwar,SC,Haridwar,110668,84462,76.32,84415,BJP,32146,INC,29893,2253,2.67,38.08,373,0.44,3.01,10,3,7
+assembly,2017,Uttarakhand,30,Pirankaliyar,पिरान कलियर,Haridwar,GEN,Haridwar,111058,90619,81.6,90529,INC,29243,BJP,27894,1349,1.49,32.3,350,0.39,3.627,11,1,8
+assembly,2017,Uttarakhand,31,Roorkee,रुड़की,Haridwar,GEN,Haridwar,113205,72512,64.05,72267,BJP,40000,INC,27458,12542,17.36,55.35,303,0.42,2.189,8,1,6
+assembly,2017,Uttarakhand,32,Khanpur,खानपुर,Haridwar,GEN,Haridwar,135612,107136,79,107134,BJP,53192,BSP,39457,13735,12.82,49.65,523,0.49,2.549,13,1,11
+assembly,2017,Uttarakhand,33,Manglaur,मंगलौर,Haridwar,GEN,Haridwar,103802,81271,78.29,81191,INC,31352,BSP,28684,2668,3.29,38.62,278,0.34,3.111,7,1,4
+assembly,2017,Uttarakhand,34,Laksar,लक्‍सर,Haridwar,GEN,Haridwar,95274,78075,81.95,78070,BJP,25248,INC,23644,1604,2.05,32.34,287,0.37,3.721,10,1,7
+assembly,2017,Uttarakhand,35,Hardwar Rural,हरिद्वार ग्रामीण,Haridwar,GEN,Haridwar,120195,98273,81.76,98213,BJP,44964,INC,32686,12278,12.5,45.78,645,0.66,2.776,8,1,5
+assembly,2017,Uttarakhand,36,Yamkeshwar,यमकेश्‍वर,Pauri Garhwal,GEN,Garhwal,86774,46155,53.19,45731,BJP,19671,IND,10689,8982,19.64,43.01,988,2.16,3.256,8,2,5
+assembly,2017,Uttarakhand,37,Pauri,पौड़ी,Pauri Garhwal,SC,Garhwal,93874,49062,52.26,48651,BJP,26469,INC,19439,7030,14.45,54.41,693,1.42,2.131,9,0,7
+assembly,2017,Uttarakhand,38,Srinagar,श्रीनगर,Pauri Garhwal,GEN,Garhwal,105290,60656,57.61,60141,BJP,30816,INC,22118,8698,14.46,51.24,697,1.16,2.415,6,0,4
+assembly,2017,Uttarakhand,39,Chaubattakhal,चौबट्टाखाल,Pauri Garhwal,GEN,Garhwal,92610,43442,46.91,42850,BJP,20921,INC,13567,7354,17.16,48.82,210,0.49,2.862,15,2,13
+assembly,2017,Uttarakhand,40,Lansdowne,लैन्‍सडौन,Pauri Garhwal,GEN,Garhwal,84832,40613,47.87,39776,BJP,22246,INC,15771,6475,16.28,55.93,485,1.22,2.075,6,0,4
+assembly,2017,Uttarakhand,41,Kotdwar,कोटद्वार,Pauri Garhwal,GEN,Garhwal,103545,71106,68.67,71086,BJP,39859,INC,28541,11318,15.92,56.07,459,0.65,2.075,11,2,9
+assembly,2017,Uttarakhand,42,Dharchula,धारचूला,Pithoragarh,GEN,Almora,86441,54124,62.61,53825,INC,25597,BJP,22512,3085,5.73,47.56,500,0.93,2.428,7,0,5
+assembly,2017,Uttarakhand,43,Didihat,डीडीहाट,Pithoragarh,GEN,Almora,84662,51738,61.11,51670,BJP,17392,IND,15024,2368,4.58,33.66,737,1.43,3.474,6,0,3
+assembly,2017,Uttarakhand,44,Pithoragarh,पिथौरागढ़,Pithoragarh,GEN,Almora,107371,67007,62.41,66658,BJP,32941,INC,30257,2684,4.03,49.42,1072,1.61,2.149,10,1,8
+assembly,2017,Uttarakhand,45,Gangolihat,गंगोलीहाट,Pithoragarh,SC,Almora,100315,55092,54.92,54676,BJP,20418,INC,19613,805,1.47,37.34,865,1.58,3.148,7,2,4
+assembly,2017,Uttarakhand,46,Kapkot,कपकोट,Bageshwar,GEN,Almora,96741,60252,62.28,59774,BJP,27213,INC,21231,5982,10.01,45.53,1116,1.87,2.769,8,0,6
+assembly,2017,Uttarakhand,47,Bageshwar,बागेश्‍वर,Bageshwar,SC,Almora,112712,67751,60.11,67479,BJP,33792,INC,19225,14567,21.59,50.08,1541,2.28,2.659,5,0,2
+assembly,2017,Uttarakhand,48,Dwarahat,द्वाराहाट,Almora,GEN,Almora,90620,46963,51.82,46800,BJP,20221,INC,13628,6593,14.09,43.21,597,1.28,3.307,9,0,7
+assembly,2017,Uttarakhand,49,Salt,सल्‍ट,Almora,GEN,Almora,95735,44044,46.01,43895,BJP,21581,INC,18677,2904,6.62,49.17,812,1.85,2.275,10,2,8
+assembly,2017,Uttarakhand,50,Ranikhet,रानीखेत,Almora,GEN,Almora,79537,41173,51.77,41010,INC,19035,BJP,14054,4981,12.15,46.42,637,1.55,2.745,5,0,3
+assembly,2017,Uttarakhand,51,Someshwar,सोमेश्‍वर,Almora,SC,Almora,85597,46118,53.88,45883,BJP,21780,INC,21070,710,1.55,47.47,1089,2.37,2.182,6,1,4
+assembly,2017,Uttarakhand,52,Almora,अल्‍मोड़ा,Almora,GEN,Almora,88878,52316,58.86,51966,BJP,26464,INC,21085,5379,10.35,50.93,623,1.2,2.295,11,1,9
+assembly,2017,Uttarakhand,53,Jageshwar,जागेश्‍वर,Almora,GEN,Almora,90388,51066,56.5,50899,INC,24132,BJP,23733,399,0.78,47.41,896,1.76,2.178,4,0,2
+assembly,2017,Uttarakhand,54,Lohaghat,लोहाघाट,Champawat,GEN,Almora,102389,58450,57.09,58338,BJP,27685,INC,26851,834,1.43,47.46,1261,2.16,2.188,6,0,4
+assembly,2017,Uttarakhand,55,Champawat,चम्‍पावत,Champawat,GEN,Almora,88781,58979,66.43,58753,BJP,36601,INC,19241,17360,29.55,62.3,1044,1.78,1.946,4,0,2
+assembly,2017,Uttarakhand,56,Lalkuwa,लालकुंआ,Nainital,GEN,Nainital-Udhamsingh Nagar,111965,81029,72.37,80812,BJP,44293,INC,17185,27108,33.54,54.81,1216,1.5,2.559,10,1,7
+assembly,2017,Uttarakhand,57,Bhimtal,भीमताल,Nainital,GEN,Nainital-Udhamsingh Nagar,96683,61373,63.48,61230,IND,18878,BJP,15432,3446,5.63,30.83,963,1.57,4.111,10,0,7
+assembly,2017,Uttarakhand,58,Nainital,नैनीताल,Nainital,SC,Nainital-Udhamsingh Nagar,108069,61484,56.89,61261,BJP,30036,INC,22789,7247,11.83,49.03,899,1.47,2.506,5,1,3
+assembly,2017,Uttarakhand,59,Haldwani,हल्‍द्वानी,Nainital,GEN,Nainital-Udhamsingh Nagar,140407,94312,67.17,94182,INC,43786,BJP,37229,6557,6.96,46.49,655,0.7,2.564,8,1,6
+assembly,2017,Uttarakhand,60,Kaladhungi,कालाढूंगी,Nainital,GEN,Nainital-Udhamsingh Nagar,148431,102104,68.79,101800,BJP,45704,INC,25107,20597,20.23,44.9,1119,1.1,3.213,9,1,6
+assembly,2017,Uttarakhand,61,Ramnagar,रामनगर,Nainital,GEN,Garhwal,108910,77563,71.22,77397,BJP,35839,INC,27228,8611,11.13,46.31,887,1.15,2.731,9,1,7
+assembly,2017,Uttarakhand,62,Jaspur,जसपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,115764,91869,79.36,91798,INC,42551,BJP,38347,4204,4.58,46.35,644,0.7,2.475,10,1,8
+assembly,2017,Uttarakhand,63,Kashipur,काशीपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,151069,105012,69.51,104918,BJP,50156,INC,30042,20114,19.17,47.8,655,0.62,2.932,11,0,9
+assembly,2017,Uttarakhand,64,Bajpur,बाजपुर,Udham Singh Nagar,SC,Nainital-Udhamsingh Nagar,136192,104237,76.54,104192,BJP,54965,INC,42329,12636,12.13,52.75,908,0.87,2.207,6,2,4
+assembly,2017,Uttarakhand,65,Gadarpur,गदरपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,121329,98147,80.89,98060,BJP,41530,INC,27424,14106,14.39,42.35,758,0.77,2.996,8,1,5
+assembly,2017,Uttarakhand,66,Rudrapur,रुद्रपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,159301,116899,73.38,116753,BJP,68754,INC,43983,24771,21.22,58.89,596,0.51,2.025,11,0,9
+assembly,2017,Uttarakhand,67,Kichha,किच्‍छा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,120274,88260,73.38,88178,BJP,40363,INC,38236,2127,2.41,45.77,558,0.63,2.436,7,0,5
+assembly,2017,Uttarakhand,68,Sitarganj,सितारगंज,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,107570,87520,81.36,87460,BJP,50597,INC,22147,28450,32.53,57.85,580,0.66,2.364,10,2,8
+assembly,2017,Uttarakhand,69,Nanak Matta,नानकमत्‍ता,Udham Singh Nagar,ST,Nainital-Udhamsingh Nagar,108512,82839,76.34,82839,BJP,42785,INC,33254,9531,11.51,51.65,808,0.98,2.282,7,3,5
+assembly,2017,Uttarakhand,70,Khatima,खटीमा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,106200,81223,76.48,80907,BJP,29539,INC,26830,2709,3.35,36.51,890,1.1,3.317,10,0,7
+assembly,2022,Uttarakhand,1,Purola,पुरोला,Uttarkashi,SC,Tehri Garhwal,74551,51950,69.68,51632,BJP,27856,INC,21560,6296,12.19,53.95,330,0.64,2.12,6,1,4
+assembly,2022,Uttarakhand,2,Yamunotri,यमुनोत्री,Uttarkashi,GEN,Tehri Garhwal,76982,52611,68.34,52153,IND,22952,INC,16313,6639,12.73,44.01,565,1.08,2.936,8,0,5
+assembly,2022,Uttarakhand,3,Gangotri,गंगोत्री,Uttarkashi,GEN,Tehri Garhwal,88403,60250,68.15,59649,BJP,29619,INC,21590,8029,13.46,49.66,241,0.4,2.554,9,0,7
+assembly,2022,Uttarakhand,4,Badrinath,बद्रीनाथ,Chamoli,GEN,Garhwal,104795,68818,65.67,68211,INC,32661,BJP,30595,2066,3.03,47.88,853,1.25,2.263,11,0,9
+assembly,2022,Uttarakhand,5,Tharali,थराली,Chamoli,SC,Garhwal,106614,64337,60.35,63592,BJP,32852,INC,24550,8302,13.06,51.66,663,1.04,2.346,9,0,7
+assembly,2022,Uttarakhand,6,Karnprayag,कर्णप्रयाग,Chamoli,GEN,Garhwal,98042,59767,60.96,58988,BJP,28911,INC,22196,6715,11.38,49.01,936,1.59,2.515,11,2,9
+assembly,2022,Uttarakhand,7,Kedarnath,केदारनाथ,Rudraprayag,GEN,Garhwal,93016,61524,66.14,60723,BJP,21886,IND,13423,8463,13.94,36.04,751,1.24,4.228,13,2,10
+assembly,2022,Uttarakhand,8,Rudraprayag,रुद्रप्रयाग,Rudraprayag,GEN,Garhwal,105849,63908,60.38,63397,BJP,29660,INC,19858,9802,15.46,46.78,871,1.37,2.959,12,0,10
+assembly,2022,Uttarakhand,9,Ghanshali,घनसाली (अ.जा.),Tehri Garhwal,SC,Tehri Garhwal,99175,50068,50.48,49768,BJP,20949,INC,10664,10285,20.67,42.09,742,1.49,3.617,7,0,4
+assembly,2022,Uttarakhand,10,Deoprayag,देवप्रयाग,Tehri Garhwal,GEN,Garhwal,87719,48357,55.13,47995,BJP,17330,UKKD,14742,2588,5.39,36.11,487,1.01,3.206,5,0,2
+assembly,2022,Uttarakhand,11,Narendranagar,नरेन्‍द्रनगर,Tehri Garhwal,GEN,Garhwal,92505,57632,62.3,57347,BJP,27430,INC,25632,1798,3.14,47.83,589,1.03,2.277,6,1,4
+assembly,2022,Uttarakhand,12,Pratapnagar,प्रतापनगर,Tehri Garhwal,GEN,Tehri Garhwal,85980,43084,50.11,42823,INC,19131,BJP,16790,2341,5.47,44.67,691,1.61,2.641,6,0,4
+assembly,2022,Uttarakhand,13,Tehri,टिहरी,Tehri Garhwal,GEN,Tehri Garhwal,85206,47039,55.21,46801,BJP,19802,UJPA,18851,951,2.03,42.31,415,0.89,2.727,7,1,5
+assembly,2022,Uttarakhand,14,Dhanolti,धनोल्‍टी,Tehri Garhwal,GEN,Tehri Garhwal,86675,57321,66.13,56754,BJP,22827,INC,18143,4684,8.25,40.22,641,1.13,3.107,7,1,4
+assembly,2022,Uttarakhand,15,Chakrata,चकराता,Dehradun,ST,Tehri Garhwal,106126,73156,68.93,72774,INC,36853,BJP,27417,9436,12.97,50.64,1380,1.9,2.398,10,0,8
+assembly,2022,Uttarakhand,16,Vikasnagar,विकासनगर,Dehradun,GEN,Tehri Garhwal,108113,81807,75.67,81580,BJP,40819,INC,35626,5193,6.37,50.04,388,0.48,2.241,10,1,8
+assembly,2022,Uttarakhand,17,Sahaspur,सहसपुर,Dehradun,GEN,Tehri Garhwal,173115,126107,72.85,125850,BJP,64008,INC,55653,8355,6.64,50.86,1099,0.87,2.161,11,1,9
+assembly,2022,Uttarakhand,18,Dharampur,धर्मपुर,Dehradun,GEN,Haridwar,207718,119249,57.41,118849,BJP,58538,INC,48448,10090,8.49,49.25,528,0.44,2.409,19,1,17
+assembly,2022,Uttarakhand,19,Raipur,रायपुर,Dehradun,GEN,Tehri Garhwal,178153,109327,61.37,109316,BJP,65756,INC,35704,30052,27.49,60.15,956,0.87,2.091,15,3,13
+assembly,2022,Uttarakhand,20,Rajpur Road,राजपुर रोड़,Dehradun,SC,Tehri Garhwal,119615,69140,57.8,69056,BJP,37027,INC,25864,11163,16.17,53.62,617,0.89,2.277,9,1,7
+assembly,2022,Uttarakhand,21,Dehradun Cantt.,देहरादून कैन्‍टोनमेन्‍ट,Dehradun,GEN,Tehri Garhwal,135555,77113,56.89,76892,BJP,45492,INC,24554,20938,27.23,59.16,614,0.8,2.167,12,2,10
+assembly,2022,Uttarakhand,22,Mussoorie,मसूरी,Dehradun,GEN,Tehri Garhwal,133066,79659,59.86,79386,BJP,44847,INC,29522,15325,19.3,56.49,701,0.88,2.141,7,2,5
+assembly,2022,Uttarakhand,23,Doiwala,डोईवाला,Dehradun,GEN,Haridwar,167288,113842,68.05,113500,BJP,64946,INC,35925,29021,25.57,57.22,992,0.87,2.282,12,0,10
+assembly,2022,Uttarakhand,24,Rishikesh,ऋषिकेश,Dehradun,GEN,Haridwar,168852,104855,62.1,104838,BJP,52460,INC,33403,19057,18.18,50.04,819,0.78,2.673,12,2,10
+assembly,2022,Uttarakhand,25,Hardwar,हरिद्वार,Haridwar,GEN,Haridwar,149219,96970,64.99,95840,BJP,53147,INC,37910,15237,15.9,55.45,548,0.57,2.128,9,1,7
+assembly,2022,Uttarakhand,26,B.H.E.L. Ranipur,बीएचईएल रानीपुर,Haridwar,GEN,Haridwar,164022,114038,69.53,113702,BJP,57544,INC,43682,13862,12.19,50.61,629,0.55,2.427,12,0,10
+assembly,2022,Uttarakhand,27,Jwalapur,ज्‍वालापुर,Haridwar,SC,Haridwar,116971,92843,79.37,92757,INC,42372,BJP,29029,13343,14.38,45.68,494,0.53,2.961,8,1,6
+assembly,2022,Uttarakhand,28,Bhagwanpur,भगवानपुर,Haridwar,SC,Haridwar,123611,98904,80.01,98783,INC,44808,BSP,39997,4811,4.87,45.36,353,0.36,2.581,6,1,4
+assembly,2022,Uttarakhand,29,Jhabrera,झबरेड़ा,Haridwar,SC,Haridwar,121725,95582,78.52,95433,INC,39652,BJP,31436,8216,8.61,41.55,385,0.4,3.116,11,3,8
+assembly,2022,Uttarakhand,30,Pirankaliyar,पिरान कलियर,Haridwar,GEN,Haridwar,127274,98688,77.54,98594,INC,43539,BJP,27796,15743,15.97,44.16,470,0.48,3.272,10,2,8
+assembly,2022,Uttarakhand,31,Roorkee,रुड़की,Haridwar,GEN,Haridwar,121681,76901,63.2,76714,BJP,36986,INC,34709,2277,2.97,48.21,302,0.39,2.264,9,1,7
+assembly,2022,Uttarakhand,32,Khanpur,खानपुर,Haridwar,GEN,Haridwar,147998,113692,76.82,113435,IND,38767,BSP,31915,6852,6.04,34.18,544,0.48,3.622,10,3,7
+assembly,2022,Uttarakhand,33,Manglaur,मंगलौर,Haridwar,GEN,Haridwar,116225,88507,76.15,87845,BSP,32660,INC,32062,598,0.68,37.18,265,0.3,3.126,11,0,8
+assembly,2022,Uttarakhand,34,Laksar,लक्‍सर,Haridwar,GEN,Haridwar,102620,81643,79.56,81591,BSP,34899,BJP,24459,10440,12.8,42.77,298,0.37,3.328,11,1,9
+assembly,2022,Uttarakhand,35,Hardwar Rural,हरिद्वार ग्रामीण,Haridwar,GEN,Haridwar,131028,107485,82.03,107381,INC,50028,BJP,45556,4472,4.16,46.59,778,0.72,2.465,13,2,11
+assembly,2022,Uttarakhand,36,Yamkeshwar,यमकेश्‍वर,Pauri Garhwal,GEN,Garhwal,90838,48995,53.94,48138,BJP,28390,INC,17980,10410,21.63,58.98,526,1.09,2.006,5,1,3
+assembly,2022,Uttarakhand,37,Pauri,पौड़ी,Pauri Garhwal,SC,Garhwal,95590,49936,52.24,49174,BJP,25865,INC,20127,5738,11.67,52.6,675,1.37,2.187,8,1,6
+assembly,2022,Uttarakhand,38,Srinagar,श्रीनगर,Pauri Garhwal,GEN,Garhwal,109467,65422,59.76,65024,BJP,29618,INC,29031,587,0.9,45.55,643,0.99,2.383,7,0,5
+assembly,2022,Uttarakhand,39,Chaubattakhal,चौबट्टाखाल,Pauri Garhwal,GEN,Garhwal,94620,43185,45.64,42447,BJP,24927,INC,13497,11430,26.93,58.72,590,1.39,2.169,9,0,7
+assembly,2022,Uttarakhand,40,Lansdowne,लैन्‍सडौन,Pauri Garhwal,GEN,Garhwal,87400,42135,48.21,41407,BJP,24504,INC,14636,9868,23.83,59.18,447,1.08,2.057,7,2,5
+assembly,2022,Uttarakhand,41,Kotdwar,कोटद्वार,Pauri Garhwal,GEN,Garhwal,117941,77618,65.81,77200,BJP,32103,INC,28416,3687,4.78,41.58,506,0.66,2.943,11,2,9
+assembly,2022,Uttarakhand,42,Dharchula,धारचूला,Pithoragarh,GEN,Almora,90798,56884,62.65,56325,INC,27007,BJP,25889,1118,1.98,47.95,406,0.72,2.231,8,1,6
+assembly,2022,Uttarakhand,43,Didihat,डीडीहाट,Pithoragarh,GEN,Almora,87311,54890,62.87,54641,BJP,20594,IND,17368,3226,5.9,37.69,831,1.52,3.11,7,0,4
+assembly,2022,Uttarakhand,44,Pithoragarh,पिथौरागढ़,Pithoragarh,GEN,Almora,113947,70823,62.15,70070,INC,33269,BJP,27215,6054,8.64,47.48,558,0.8,2.553,7,1,5
+assembly,2022,Uttarakhand,45,Gangolihat,गंगोलीहाट,Pithoragarh,SC,Almora,105736,58571,55.39,58032,BJP,32296,INC,22243,10053,17.32,55.65,1117,1.92,2.104,6,2,4
+assembly,2022,Uttarakhand,46,Kapkot,कपकोट,Bageshwar,GEN,Almora,101772,64484,63.36,64052,BJP,31275,INC,27229,4046,6.32,48.83,785,1.23,2.31,6,0,4
+assembly,2022,Uttarakhand,47,Bageshwar,बागेश्‍वर,Bageshwar,SC,Almora,120524,75028,62.25,74671,BJP,32211,INC,20070,12141,16.26,43.14,864,1.16,3.191,8,1,5
+assembly,2022,Uttarakhand,48,Dwarahat,द्वाराहाट,Almora,GEN,Almora,94056,50081,53.25,49096,INC,17766,BJP,17584,182,0.37,36.19,791,1.61,3.227,10,0,7
+assembly,2022,Uttarakhand,49,Salt,सल्‍ट,Almora,GEN,Almora,97946,45528,46.48,45101,BJP,22393,INC,18705,3688,8.18,49.65,331,0.73,2.347,9,0,7
+assembly,2022,Uttarakhand,50,Ranikhet,रानीखेत,Almora,GEN,Almora,81029,42396,52.32,42054,BJP,21047,INC,18463,2584,6.14,50.05,562,1.34,2.194,7,1,5
+assembly,2022,Uttarakhand,51,Someshwar,सोमेश्‍वर,Almora,SC,Almora,88690,50640,57.1,50225,BJP,26161,INC,20868,5293,10.54,52.09,1007,2,2.161,8,3,6
+assembly,2022,Uttarakhand,52,Almora,अल्‍मोड़ा,Almora,GEN,Almora,91603,54956,59.99,54428,INC,24439,BJP,24312,127,0.23,44.9,401,0.74,2.441,9,0,7
+assembly,2022,Uttarakhand,53,Jageshwar,जागेश्‍वर,Almora,GEN,Almora,94604,53299,56.34,52897,BJP,27530,INC,21647,5883,11.12,52.04,823,1.56,2.207,7,0,5
+assembly,2022,Uttarakhand,54,Lohaghat,लोहाघाट,Champawat,GEN,Almora,108949,64242,58.97,63800,INC,32950,BJP,26912,6038,9.46,51.65,1104,1.73,2.169,7,0,5
+assembly,2022,Uttarakhand,55,Champawat,चम्‍पावत,Champawat,GEN,Almora,97430,65187,66.91,64755,BJP,32547,INC,27243,5304,8.19,50.26,946,1.46,2.251,7,0,5
+assembly,2022,Uttarakhand,56,Lalkuwa,लालकुंआ,Nainital,GEN,Nainital-Udhamsingh Nagar,121488,87887,72.34,86996,BJP,46307,INC,28780,17527,20.15,53.23,689,0.79,2.485,13,1,11
+assembly,2022,Uttarakhand,57,Bhimtal,भीमताल,Nainital,GEN,Nainital-Udhamsingh Nagar,101482,66442,65.47,66255,BJP,25632,INC,15788,9844,14.86,38.69,799,1.21,3.9,10,0,7
+assembly,2022,Uttarakhand,58,Nainital,नैनीताल,Nainital,SC,Nainital-Udhamsingh Nagar,110734,61506,55.54,60877,BJP,31770,INC,23889,7881,12.95,52.19,695,1.14,2.279,5,1,3
+assembly,2022,Uttarakhand,59,Haldwani,हल्‍द्वानी,Nainital,GEN,Nainital-Udhamsingh Nagar,151985,99887,65.72,99869,INC,50116,BJP,42302,7814,7.82,50.18,567,0.57,2.288,13,0,11
+assembly,2022,Uttarakhand,60,Kaladhungi,कालाढूंगी,Nainital,GEN,Nainital-Udhamsingh Nagar,173201,118700,68.53,118316,BJP,67847,INC,43916,23931,20.23,57.34,1436,1.21,2.09,11,2,9
+assembly,2022,Uttarakhand,61,Ramnagar,रामनगर,Nainital,GEN,Garhwal,122510,84884,69.29,83057,BJP,31094,INC,26349,4745,5.71,37.44,915,1.1,3.443,11,1,8
+assembly,2022,Uttarakhand,62,Jaspur,जसपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,133136,99215,74.52,97893,INC,42886,BJP,38714,4172,4.26,43.81,476,0.49,2.748,10,1,8
+assembly,2022,Uttarakhand,63,Kashipur,काशीपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,177270,114044,64.33,113360,BJP,48508,INC,32173,16335,14.41,42.79,726,0.64,3.293,8,1,6
+assembly,2022,Uttarakhand,64,Bajpur,बाजपुर,Udham Singh Nagar,SC,Nainital-Udhamsingh Nagar,152175,109666,72.07,109508,INC,40252,BJP,38641,1611,1.47,36.76,706,0.64,3.292,6,2,3
+assembly,2022,Uttarakhand,65,Gadarpur,गदरपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,144150,109082,75.67,108968,BJP,52841,INC,51721,1120,1.03,48.49,701,0.64,2.142,6,0,4
+assembly,2022,Uttarakhand,66,Rudrapur,रुद्रपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,192723,132914,68.97,132651,BJP,60602,INC,40852,19750,14.89,45.69,554,0.42,2.873,9,2,6
+assembly,2022,Uttarakhand,67,Kichha,किच्‍छा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,139845,100250,71.69,100088,INC,49552,BJP,39475,10077,10.07,49.51,554,0.55,2.442,12,0,10
+assembly,2022,Uttarakhand,68,Sitarganj,सितारगंज,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,123168,96869,78.65,96758,BJP,43354,INC,32416,10938,11.3,44.81,534,0.55,2.968,7,0,5
+assembly,2022,Uttarakhand,69,Nanak Matta,नानकमत्‍ता,Udham Singh Nagar,ST,Nainital-Udhamsingh Nagar,124169,92227,74.28,92075,INC,48746,BJP,35726,13020,14.14,52.94,962,1.04,2.264,6,1,4
+assembly,2022,Uttarakhand,70,Khatima,खटीमा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,122870,93498,76.1,92850,INC,48177,BJP,41598,6579,7.09,51.89,656,0.71,2.097,8,0,6
+lok_sabha_segment,2024,Uttarakhand,1,Purola,पुरोला,Uttarkashi,SC,Tehri Garhwal,,,,46621,IND,25647,BJP,13536,12111,25.98,55.01,352,0.76,,,,
+lok_sabha_segment,2024,Uttarakhand,2,Yamunotri,यमुनोत्री,Uttarkashi,GEN,Tehri Garhwal,,,,42868,IND,21602,BJP,14804,6798,15.86,50.39,335,0.78,,,,
+lok_sabha_segment,2024,Uttarakhand,3,Gangotri,गंगोत्री,Uttarkashi,GEN,Tehri Garhwal,,,,47708,BJP,20513,IND,19131,1382,2.9,43,387,0.81,,,,
+lok_sabha_segment,2024,Uttarakhand,4,Badrinath,बद्रीनाथ,Chamoli,GEN,Garhwal,,,,58056,BJP,31854,INC,23600,8254,14.22,54.87,892,1.54,,,,
+lok_sabha_segment,2024,Uttarakhand,5,Tharali,थराली,Chamoli,SC,Garhwal,,,,55061,BJP,31398,INC,20192,11206,20.35,57.02,1076,1.95,,,,
+lok_sabha_segment,2024,Uttarakhand,6,Karnprayag,कर्णप्रयाग,Chamoli,GEN,Garhwal,,,,51976,BJP,32215,INC,17019,15196,29.24,61.98,904,1.74,,,,
+lok_sabha_segment,2024,Uttarakhand,7,Kedarnath,केदारनाथ,Rudraprayag,GEN,Garhwal,,,,53377,BJP,30536,INC,20164,10372,19.43,57.21,932,1.75,,,,
+lok_sabha_segment,2024,Uttarakhand,8,Rudraprayag,रुद्रप्रयाग,Rudraprayag,GEN,Garhwal,,,,56304,BJP,34688,INC,18041,16647,29.57,61.61,991,1.76,,,,
+lok_sabha_segment,2024,Uttarakhand,9,Ghanshali,घनसाली (अ.जा.),Tehri Garhwal,SC,Tehri Garhwal,,,,39896,BJP,21727,IND,8173,13554,33.97,54.46,540,1.35,,,,
+lok_sabha_segment,2024,Uttarakhand,10,Deoprayag,देवप्रयाग,Tehri Garhwal,GEN,Garhwal,,,,36952,BJP,21920,INC,12735,9185,24.86,59.32,737,1.99,,,,
+lok_sabha_segment,2024,Uttarakhand,11,Narendranagar,नरेन्‍द्रनगर,Tehri Garhwal,GEN,Garhwal,,,,45000,BJP,31147,INC,11570,19577,43.5,69.22,679,1.51,,,,
+lok_sabha_segment,2024,Uttarakhand,12,Pratapnagar,प्रतापनगर,Tehri Garhwal,GEN,Tehri Garhwal,,,,33299,BJP,17043,INC,7538,9505,28.54,51.18,431,1.29,,,,
+lok_sabha_segment,2024,Uttarakhand,13,Tehri,टिहरी,Tehri Garhwal,GEN,Tehri Garhwal,,,,35997,BJP,18050,IND,10838,7212,20.04,50.14,336,0.93,,,,
+lok_sabha_segment,2024,Uttarakhand,14,Dhanolti,धनोल्‍टी,Tehri Garhwal,GEN,Tehri Garhwal,,,,43523,BJP,18366,IND,17879,487,1.12,42.2,442,1.02,,,,
+lok_sabha_segment,2024,Uttarakhand,15,Chakrata,चकराता,Dehradun,ST,Tehri Garhwal,,,,56424,IND,26983,BJP,14640,12343,21.88,47.82,403,0.71,,,,
+lok_sabha_segment,2024,Uttarakhand,16,Vikasnagar,विकासनगर,Dehradun,GEN,Tehri Garhwal,,,,76064,BJP,44541,INC,25342,19199,25.24,58.56,439,0.58,,,,
+lok_sabha_segment,2024,Uttarakhand,17,Sahaspur,सहसपुर,Dehradun,GEN,Tehri Garhwal,,,,119161,BJP,72125,INC,38215,33910,28.46,60.53,854,0.72,,,,
+lok_sabha_segment,2024,Uttarakhand,18,Dharampur,धर्मपुर,Dehradun,GEN,Haridwar,,,,111957,BJP,69803,INC,38292,31511,28.15,62.35,1025,0.92,,,,
+lok_sabha_segment,2024,Uttarakhand,19,Raipur,रायपुर,Dehradun,GEN,Tehri Garhwal,,,,101027,BJP,65407,INC,24710,40697,40.28,64.74,955,0.95,,,,
+lok_sabha_segment,2024,Uttarakhand,20,Rajpur Road,राजपुर रोड़,Dehradun,SC,Tehri Garhwal,,,,60917,BJP,40178,INC,17237,22941,37.66,65.96,588,0.97,,,,
+lok_sabha_segment,2024,Uttarakhand,21,Dehradun Cantt.,देहरादून कैन्‍टोनमेन्‍ट,Dehradun,GEN,Tehri Garhwal,,,,70363,BJP,49270,INC,17078,32192,45.75,70.02,615,0.87,,,,
+lok_sabha_segment,2024,Uttarakhand,22,Mussoorie,मसूरी,Dehradun,GEN,Tehri Garhwal,,,,72935,BJP,45749,INC,20592,25157,34.49,62.73,627,0.86,,,,
+lok_sabha_segment,2024,Uttarakhand,23,Doiwala,डोईवाला,Dehradun,GEN,Haridwar,,,,106277,BJP,74693,INC,25132,49561,46.63,70.28,1150,1.08,,,,
+lok_sabha_segment,2024,Uttarakhand,24,Rishikesh,ऋषिकेश,Dehradun,GEN,Haridwar,,,,91913,BJP,67383,INC,15133,52250,56.85,73.31,931,1.01,,,,
+lok_sabha_segment,2024,Uttarakhand,25,Hardwar,हरिद्वार,Haridwar,GEN,Haridwar,,,,85866,BJP,60936,INC,18988,41948,48.85,70.97,487,0.57,,,,
+lok_sabha_segment,2024,Uttarakhand,26,B.H.E.L. Ranipur,बीएचईएल रानीपुर,Haridwar,GEN,Haridwar,,,,107128,BJP,62739,INC,34019,28720,26.81,58.56,514,0.48,,,,
+lok_sabha_segment,2024,Uttarakhand,27,Jwalapur,ज्‍वालापुर,Haridwar,SC,Haridwar,,,,88909,INC,42979,BJP,33369,9610,10.81,48.34,306,0.34,,,,
+lok_sabha_segment,2024,Uttarakhand,28,Bhagwanpur,भगवानपुर,Haridwar,SC,Haridwar,,,,92158,INC,44209,BJP,34646,9563,10.38,47.97,274,0.3,,,,
+lok_sabha_segment,2024,Uttarakhand,29,Jhabrera,झबरेड़ा,Haridwar,SC,Haridwar,,,,86776,INC,35896,BJP,31632,4264,4.91,41.37,232,0.27,,,,
+lok_sabha_segment,2024,Uttarakhand,30,Pirankaliyar,पिरान कलियर,Haridwar,GEN,Haridwar,,,,93502,INC,49179,BJP,30989,18190,19.45,52.6,256,0.27,,,,
+lok_sabha_segment,2024,Uttarakhand,31,Roorkee,रुड़की,Haridwar,GEN,Haridwar,,,,70503,BJP,37035,INC,26841,10194,14.46,52.53,285,0.4,,,,
+lok_sabha_segment,2024,Uttarakhand,32,Khanpur,खानपुर,Haridwar,GEN,Haridwar,,,,105182,BJP,46252,INC,36755,9497,9.03,43.97,311,0.3,,,,
+lok_sabha_segment,2024,Uttarakhand,33,Manglaur,मंगलौर,Haridwar,GEN,Haridwar,,,,76868,INC,44101,BJP,21100,23001,29.92,57.37,223,0.29,,,,
+lok_sabha_segment,2024,Uttarakhand,34,Laksar,लक्‍सर,Haridwar,GEN,Haridwar,,,,75438,INC,33407,BJP,30595,2812,3.73,44.28,230,0.3,,,,
+lok_sabha_segment,2024,Uttarakhand,35,Hardwar Rural,हरिद्वार ग्रामीण,Haridwar,GEN,Haridwar,,,,100756,BJP,47326,INC,42475,4851,4.81,46.97,441,0.44,,,,
+lok_sabha_segment,2024,Uttarakhand,36,Yamkeshwar,यमकेश्‍वर,Pauri Garhwal,GEN,Garhwal,,,,40085,BJP,25654,INC,12276,13378,33.37,64,674,1.68,,,,
+lok_sabha_segment,2024,Uttarakhand,37,Pauri,पौड़ी,Pauri Garhwal,SC,Garhwal,,,,44430,BJP,22707,INC,19499,3208,7.22,51.11,671,1.51,,,,
+lok_sabha_segment,2024,Uttarakhand,38,Srinagar,श्रीनगर,Pauri Garhwal,GEN,Garhwal,,,,58825,BJP,28484,INC,27786,698,1.19,48.42,905,1.54,,,,
+lok_sabha_segment,2024,Uttarakhand,39,Chaubattakhal,चौबट्टाखाल,Pauri Garhwal,GEN,Garhwal,,,,36371,BJP,20688,INC,13621,7067,19.43,56.88,766,2.11,,,,
+lok_sabha_segment,2024,Uttarakhand,40,Lansdowne,लैन्‍सडौन,Pauri Garhwal,GEN,Garhwal,,,,33428,BJP,21237,INC,10301,10936,32.72,63.53,606,1.81,,,,
+lok_sabha_segment,2024,Uttarakhand,41,Kotdwar,कोटद्वार,Pauri Garhwal,GEN,Garhwal,,,,69709,BJP,43190,INC,24344,18846,27.04,61.96,620,0.89,,,,
+lok_sabha_segment,2024,Uttarakhand,42,Dharchula,धारचूला,Pithoragarh,GEN,Almora,,,,42367,BJP,26512,INC,13415,13097,30.91,62.58,899,2.12,,,,
+lok_sabha_segment,2024,Uttarakhand,43,Didihat,डीडीहाट,Pithoragarh,GEN,Almora,,,,39258,BJP,25910,INC,11170,14740,37.55,66,899,2.29,,,,
+lok_sabha_segment,2024,Uttarakhand,44,Pithoragarh,पिथौरागढ़,Pithoragarh,GEN,Almora,,,,54157,BJP,34336,INC,16862,17474,32.27,63.4,1279,2.36,,,,
+lok_sabha_segment,2024,Uttarakhand,45,Gangolihat,गंगोलीहाट,Pithoragarh,SC,Almora,,,,47803,BJP,28521,INC,15840,12681,26.53,59.66,1249,2.61,,,,
+lok_sabha_segment,2024,Uttarakhand,46,Kapkot,कपकोट,Bageshwar,GEN,Almora,,,,53423,BJP,34642,INC,15080,19562,36.62,64.84,1258,2.35,,,,
+lok_sabha_segment,2024,Uttarakhand,47,Bageshwar,बागेश्‍वर,Bageshwar,SC,Almora,,,,64873,BJP,41056,INC,19777,21279,32.8,63.29,1570,2.42,,,,
+lok_sabha_segment,2024,Uttarakhand,48,Dwarahat,द्वाराहाट,Almora,GEN,Almora,,,,42345,BJP,28463,INC,10312,18151,42.86,67.22,1413,3.34,,,,
+lok_sabha_segment,2024,Uttarakhand,49,Salt,सल्‍ट,Almora,GEN,Almora,,,,33476,BJP,23549,INC,7450,16099,48.09,70.35,954,2.85,,,,
+lok_sabha_segment,2024,Uttarakhand,50,Ranikhet,रानीखेत,Almora,GEN,Almora,,,,34706,BJP,20612,INC,11596,9016,25.98,59.39,1028,2.96,,,,
+lok_sabha_segment,2024,Uttarakhand,51,Someshwar,सोमेश्‍वर,Almora,SC,Almora,,,,43601,BJP,24664,INC,15413,9251,21.22,56.57,1278,2.93,,,,
+lok_sabha_segment,2024,Uttarakhand,52,Almora,अल्‍मोड़ा,Almora,GEN,Almora,,,,47006,BJP,27099,INC,17148,9951,21.17,57.65,1103,2.35,,,,
+lok_sabha_segment,2024,Uttarakhand,53,Jageshwar,जागेश्‍वर,Almora,GEN,Almora,,,,43478,BJP,26431,INC,13417,13014,29.93,60.79,1214,2.79,,,,
+lok_sabha_segment,2024,Uttarakhand,54,Lohaghat,लोहाघाट,Champawat,GEN,Almora,,,,50449,BJP,36206,INC,10892,25314,50.18,71.77,1349,2.67,,,,
+lok_sabha_segment,2024,Uttarakhand,55,Champawat,चम्‍पावत,Champawat,GEN,Almora,,,,55470,BJP,39534,INC,13270,26264,47.35,71.27,1204,2.17,,,,
+lok_sabha_segment,2024,Uttarakhand,56,Lalkuwa,लालकुंआ,Nainital,GEN,Nainital-Udhamsingh Nagar,,,,77406,BJP,54351,INC,20128,34223,44.21,70.22,876,1.13,,,,
+lok_sabha_segment,2024,Uttarakhand,57,Bhimtal,भीमताल,Nainital,GEN,Nainital-Udhamsingh Nagar,,,,58322,BJP,40541,INC,13636,26905,46.13,69.51,848,1.45,,,,
+lok_sabha_segment,2024,Uttarakhand,58,Nainital,नैनीताल,Nainital,SC,Nainital-Udhamsingh Nagar,,,,57201,BJP,34589,INC,19424,15165,26.51,60.47,749,1.31,,,,
+lok_sabha_segment,2024,Uttarakhand,59,Haldwani,हल्‍द्वानी,Nainital,GEN,Nainital-Udhamsingh Nagar,,,,92483,BJP,45273,INC,44761,512,0.55,48.95,839,0.91,,,,
+lok_sabha_segment,2024,Uttarakhand,60,Kaladhungi,कालाढूंगी,Nainital,GEN,Nainital-Udhamsingh Nagar,,,,109905,BJP,81241,INC,24830,56411,51.33,73.92,1399,1.27,,,,
+lok_sabha_segment,2024,Uttarakhand,61,Ramnagar,रामनगर,Nainital,GEN,Garhwal,,,,76987,BJP,42813,INC,31544,11269,14.64,55.61,771,1,,,,
+lok_sabha_segment,2024,Uttarakhand,62,Jaspur,जसपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,,,,87863,INC,42931,BJP,39663,3268,3.72,48.86,467,0.53,,,,
+lok_sabha_segment,2024,Uttarakhand,63,Kashipur,काशीपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,,,,100350,BJP,60312,INC,34802,25510,25.42,60.1,673,0.67,,,,
+lok_sabha_segment,2024,Uttarakhand,64,Bajpur,बाजपुर,Udham Singh Nagar,SC,Nainital-Udhamsingh Nagar,,,,99883,BJP,50115,INC,44171,5944,5.95,50.17,637,0.64,,,,
+lok_sabha_segment,2024,Uttarakhand,65,Gadarpur,गदरपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,,,,102688,BJP,63563,INC,35537,28026,27.29,61.9,646,0.63,,,,
+lok_sabha_segment,2024,Uttarakhand,66,Rudrapur,रुद्रपुर,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,,,,124382,BJP,92106,INC,28242,63864,51.35,74.05,801,0.64,,,,
+lok_sabha_segment,2024,Uttarakhand,67,Kichha,किच्‍छा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,,,,92284,BJP,48781,INC,40405,8376,9.08,52.86,505,0.55,,,,
+lok_sabha_segment,2024,Uttarakhand,68,Sitarganj,सितारगंज,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,,,,91532,BJP,59612,INC,28316,31296,34.19,65.13,555,0.61,,,,
+lok_sabha_segment,2024,Uttarakhand,69,Nanak Matta,नानकमत्‍ता,Udham Singh Nagar,ST,Nainital-Udhamsingh Nagar,,,,81998,BJP,45697,INC,32087,13610,16.6,55.73,673,0.82,,,,
+lok_sabha_segment,2024,Uttarakhand,70,Khatima,खटीमा,Udham Singh Nagar,GEN,Nainital-Udhamsingh Nagar,,,,79667,BJP,50553,INC,25646,24907,31.26,63.46,565,0.71,,,,

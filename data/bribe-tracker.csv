@@ -1,10 +1,22 @@
 ﻿month,state,department,cases,trap_cases,cases_with_amount,total_amount_rs
+2026-12,Rajasthan,Education,1,1,1,
+2026-12,Rajasthan,Electricity,3,3,3,96000
+2026-12,Rajasthan,Municipal and Urban Development,2,2,2,
+2026-12,Rajasthan,Panchayati Raj and Rural Development,2,2,2,
+2026-12,Rajasthan,Police,1,1,1,
+2026-12,Rajasthan,Revenue,1,1,1,
+2026-12,Telangana,Mines and Geology,1,1,1,
+2026-12,Telangana,Municipal and Urban Development,2,1,2,
+2026-12,Telangana,Other,1,1,1,
+2026-12,Telangana,Revenue,1,1,1,
 2026-11,Rajasthan,Cooperatives,1,1,1,
 2026-11,Rajasthan,Health,1,1,1,
 2026-11,Rajasthan,Industries,1,0,1,
+2026-11,Rajasthan,Municipal and Urban Development,1,1,1,
 2026-11,Rajasthan,Panchayati Raj and Rural Development,1,0,1,
 2026-11,Rajasthan,Police,1,1,1,
 2026-11,Telangana,Electricity,2,2,2,
+2026-11,Telangana,Health,1,1,1,
 2026-11,Telangana,Municipal and Urban Development,4,2,4,115251909
 2026-11,Telangana,Other,1,1,1,
 2026-11,Telangana,Panchayati Raj and Rural Development,1,1,1,

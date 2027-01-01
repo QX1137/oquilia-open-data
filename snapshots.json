@@ -1,6 +1,26 @@
 {
   "snapshots": [
     {
+      "date": "2027-01-01",
+      "versionDoi": null,
+      "conceptDoi": "10.5281/zenodo.24686235",
+      "releaseUrl": "https://github.com/QX1137/oquilia-open-data/releases/tag/v2027.01.01",
+      "datasets": 58,
+      "rows": 33599,
+      "heldOut": [
+        {
+          "slug": "medicines-watch",
+          "label": "Medicines Watch",
+          "reason": "the drug regulator's permission to reproduce its lists has been requested and not yet given"
+        },
+        {
+          "slug": "india-at-global-bodies-decisions",
+          "label": "India at the global bodies: decisions",
+          "reason": "it names individuals on the UN Security Council sanctions list, and a listing can later be removed, while an archive copy cannot"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "versionDoi": "10.5281/zenodo.24686236",
       "conceptDoi": "10.5281/zenodo.24686235",

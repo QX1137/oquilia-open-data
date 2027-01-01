@@ -1,0 +1,807 @@
+﻿base,ac_no,seat,zila,first_party,second_party,votes_counted,margin_votes,margin_pct,swing_points,seat_url
+assembly-2022,1,Behat,Saharanpur,SP,BJP,281373,37880,13.463,6.731,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/behat
+assembly-2022,2,Nakur,Saharanpur,BJP,SP,270652,315,0.116,0.058,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nakur
+assembly-2022,3,Saharanpur Nagar,Saharanpur,BJP,SP,293112,7434,2.536,1.268,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saharanpur-nagar
+assembly-2022,4,Saharanpur,Saharanpur,SP,BJP,259855,30745,11.832,5.916,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saharanpur
+assembly-2022,5,Deoband,Saharanpur,BJP,SP,242193,7104,2.933,1.467,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/deoband
+assembly-2022,6,Rampur Maniharan,Saharanpur,BJP,BSP,232233,20593,8.867,4.434,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur-maniharan
+assembly-2022,7,Gangoh,Saharanpur,BJP,SP,270590,23449,8.666,4.333,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gangoh
+assembly-2022,8,Kairana,Shamli,SP,BJP,241947,25887,10.699,5.35,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kairana
+assembly-2022,9,Thana Bhawan,Shamli,RLD,BJP,218541,10806,4.945,2.472,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/thana-bhawan
+assembly-2022,10,Shamli,Shamli,RLD,BJP,210952,7107,3.369,1.685,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shamli
+assembly-2022,11,Budhana,Muzaffarnagar,RLD,BJP,255624,28310,11.075,5.537,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/budhana
+assembly-2022,12,Charthawal,Muzaffarnagar,SP,BJP,222190,5334,2.401,1.2,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/charthawal
+assembly-2022,13,Purqazi,Muzaffarnagar,RLD,BJP,215085,6532,3.037,1.518,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/purqazi
+assembly-2022,14,Muzaffar Nagar,Muzaffarnagar,BJP,RLD,225543,18694,8.288,4.144,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/muzaffar-nagar
+assembly-2022,15,Khatauli,Muzaffarnagar,BJP,RLD,221969,16345,7.364,3.682,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khatauli
+assembly-2022,16,Meerapur,Muzaffarnagar,RLD,BJP,216692,27380,12.635,6.318,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerapur
+assembly-2022,17,Najibabad,Bijnor,SP,BJP,232615,23770,10.219,5.109,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/najibabad
+assembly-2022,18,Nagina,Bijnor,SP,BJP,223282,26451,11.846,5.923,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nagina
+assembly-2022,19,Barhapur,Bijnor,BJP,SP,240760,14345,5.958,2.979,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barhapur
+assembly-2022,20,Dhampur,Bijnor,BJP,SP,205067,203,0.099,0.049,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhampur
+assembly-2022,21,Nehtaur,Bijnor,BJP,RLD,199914,258,0.129,0.065,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nehtaur
+assembly-2022,22,Bijnor,Bijnor,BJP,RLD,252142,1445,0.573,0.287,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bijnor
+assembly-2022,23,Chandpur,Bijnor,SP,BJP,224374,234,0.104,0.052,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chandpur
+assembly-2022,24,Noorpur,Bijnor,SP,BJP,213969,6065,2.835,1.417,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/noorpur
+assembly-2022,25,Kanth,Moradabad,SP,BJP,273839,43178,15.768,7.884,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kanth
+assembly-2022,26,Thakurdwara,Moradabad,SP,BJP,275608,19684,7.142,3.571,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/thakurdwara
+assembly-2022,27,Moradabad Rural,Moradabad,SP,BJP,251978,56820,22.55,11.275,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/moradabad-rural
+assembly-2022,28,Moradabad Nagar,Moradabad,BJP,SP,321704,782,0.243,0.122,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/moradabad-nagar
+assembly-2022,29,Kundarki,Moradabad,SP,BJP,271785,43162,15.881,7.94,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kundarki
+assembly-2022,30,Bilari,Moradabad,SP,BJP,238844,7610,3.186,1.593,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilari
+assembly-2022,31,Chandausi,Sambhal,BJP,SP,227934,35367,15.516,7.758,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chandausi
+assembly-2022,32,Asmoli,Sambhal,SP,BJP,260152,25206,9.689,4.844,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/asmoli
+assembly-2022,33,Sambhal,Sambhal,SP,BJP,244853,41697,17.029,8.515,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sambhal
+assembly-2022,34,Suar,Rampur,SP,ADAL,213160,61103,28.665,14.333,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/suar
+assembly-2022,35,Chamraua,Rampur,SP,BJP,200601,34290,17.094,8.547,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chamraua
+assembly-2022,36,Bilaspur,Rampur,BJP,SP,236259,307,0.13,0.065,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilaspur
+assembly-2022,37,Rampur,Rampur,SP,BJP,219757,55141,25.092,12.546,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur
+assembly-2022,38,Milak,Rampur,BJP,SP,227230,5912,2.602,1.301,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/milak
+assembly-2022,39,Dhanaura,Amroha,BJP,SP,243697,11425,4.688,2.344,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhanaura
+assembly-2022,40,Naugawan Sadat,Amroha,SP,BJP,244837,6540,2.671,1.336,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/naugawan-sadat
+assembly-2022,41,Amroha,Amroha,SP,BJP,224150,71036,31.691,15.846,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amroha
+assembly-2022,42,Hasanpur,Amroha,BJP,SP,268924,22382,8.323,4.161,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hasanpur
+assembly-2022,43,Siwalkhas,Meerut,RLD,BJP,233667,9182,3.93,1.965,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/siwalkhas
+assembly-2022,44,Sardhana,Meerut,SP,BJP,243206,18200,7.483,3.742,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sardhana
+assembly-2022,45,Hastinapur,Meerut,BJP,SP,230276,7312,3.175,1.588,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hastinapur
+assembly-2022,46,Kithore,Meerut,SP,BJP,253869,2180,0.859,0.429,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kithore
+assembly-2022,47,Meerut Cantt.,Meerut,BJP,RLD,244493,118072,48.293,24.146,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerut-cantt
+assembly-2022,48,Meerut,Meerut,SP,BJP,201638,26065,12.927,6.463,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerut
+assembly-2022,49,Meerut South,Meerut,BJP,SP,298393,7942,2.662,1.331,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerut-south
+assembly-2022,50,Chhaprauli,Baghpat,RLD,BJP,209904,29508,14.058,7.029,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhaprauli
+assembly-2022,51,Baraut,Baghpat,BJP,RLD,196226,315,0.161,0.08,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baraut
+assembly-2022,52,Baghpat,Baghpat,BJP,RLD,214112,6733,3.145,1.572,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baghpat
+assembly-2022,53,Loni,Ghaziabad,BJP,RLD,315095,8676,2.753,1.377,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/loni
+assembly-2022,54,Muradnagar,Ghaziabad,BJP,RLD,274689,97095,35.347,17.674,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/muradnagar
+assembly-2022,55,Sahibabad,Ghaziabad,BJP,SP,481686,214835,44.601,22.3,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sahibabad
+assembly-2022,56,Ghaziabad,Ghaziabad,BJP,SP,244766,105537,43.118,21.559,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghaziabad
+assembly-2022,57,Modi Nagar,Ghaziabad,BJP,RLD,223867,34619,15.464,7.732,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/modi-nagar
+assembly-2022,58,Dhaulana,Hapur,BJP,SP,280013,12628,4.51,2.255,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhaulana
+assembly-2022,59,Hapur,Hapur,BJP,RLD,246567,7034,2.853,1.426,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hapur
+assembly-2022,60,Garhmukteshwar,Hapur,BJP,SP,236220,26306,11.136,5.568,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/garhmukteshwar
+assembly-2022,61,Noida,Gautam Buddha Nagar,BJP,SP,348228,181513,52.125,26.062,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/noida
+assembly-2022,62,Dadri,Gautam Buddha Nagar,BJP,SP,353777,138218,39.069,19.535,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dadri
+assembly-2022,63,Jewar,Gautam Buddha Nagar,BJP,RLD,231959,56315,24.278,12.139,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jewar
+assembly-2022,64,Sikandrabad,Bulandshahr,BJP,SP,273133,29343,10.743,5.372,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikandrabad
+assembly-2022,65,Bulandshahr,Bulandshahr,BJP,RLD,259670,25830,9.947,4.974,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bulandshahr
+assembly-2022,66,Syana,Bulandshahr,BJP,RLD,253197,89657,35.41,17.705,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/syana
+assembly-2022,67,Anupshahr,Bulandshahr,BJP,BSP,238600,77623,32.533,16.266,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/anupshahr
+assembly-2022,68,Debai,Bulandshahr,BJP,SP,219519,68025,30.988,15.494,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/debai
+assembly-2022,69,Shikarpur,Bulandshahr,BJP,RLD,214653,55683,25.941,12.97,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shikarpur
+assembly-2022,70,Khurja,Bulandshahr,BJP,SP,259387,67084,25.863,12.931,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khurja
+assembly-2022,71,Khair,Aligarh,BJP,BSP,251380,74341,29.573,14.787,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khair
+assembly-2022,72,Barauli,Aligarh,BJP,BSP,244299,90645,37.104,18.552,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barauli
+assembly-2022,73,Atrauli,Aligarh,BJP,SP,241581,39324,16.278,8.139,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/atrauli
+assembly-2022,74,Chharra,Aligarh,BJP,SP,243058,24327,10.009,5.004,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chharra
+assembly-2022,75,Koil,Aligarh,BJP,SP,252406,5028,1.992,0.996,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/koil
+assembly-2022,76,Aligarh,Aligarh,BJP,SP,252587,12786,5.062,2.531,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aligarh
+assembly-2022,77,Iglas,Aligarh,BJP,RLD,243015,59163,24.345,12.173,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/iglas
+assembly-2022,78,Hathras,Hathras,BJP,BSP,263054,100856,38.34,19.17,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hathras
+assembly-2022,79,Sadabad,Hathras,RLD,BJP,242482,6437,2.655,1.327,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sadabad
+assembly-2022,80,Sikandra Rao,Hathras,BJP,SP,235619,8104,3.439,1.72,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikandra-rao
+assembly-2022,81,Chhata,Mathura,BJP,RLD,238419,48948,20.53,10.265,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhata
+assembly-2022,82,Mant,Mathura,BJP,BSP,224786,9580,4.262,2.131,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mant
+assembly-2022,83,Goverdhan,Mathura,BJP,BSP,221637,42507,19.179,9.589,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/goverdhan
+assembly-2022,84,Mathura,Mathura,BJP,INC,263621,109803,41.652,20.826,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mathura
+assembly-2022,85,Baldev,Mathura,BJP,RLD,245601,25255,10.283,5.141,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baldev
+assembly-2022,86,Etmadpur,Agra,BJP,BSP,300588,47924,15.943,7.972,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/etmadpur
+assembly-2022,87,Agra Cantt.,Agra,BJP,SP,251816,48697,19.338,9.669,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-cantt
+assembly-2022,88,Agra South,Agra,BJP,SP,208569,56640,27.156,13.578,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-south
+assembly-2022,89,Agra North,Agra,BJP,BSP,240752,112370,46.675,23.337,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-north
+assembly-2022,90,Agra Rural,Agra,BJP,BSP,260921,76608,29.361,14.68,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-rural
+assembly-2022,91,Fatehpur Sikri,Agra,BJP,RLD,242922,47269,19.459,9.729,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fatehpur-sikri
+assembly-2022,92,Kheragarh,Agra,BJP,INC,205257,36497,17.781,8.891,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kheragarh
+assembly-2022,93,Fatehabad,Agra,BJP,SP,215626,53235,24.689,12.344,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fatehabad
+assembly-2022,94,Bah,Agra,BJP,SP,190382,24235,12.73,6.365,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bah
+assembly-2022,95,Tundla,Firozabad,BJP,SP,248451,47691,19.195,9.598,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tundla
+assembly-2022,96,Jasrana,Firozabad,SP,BJP,247762,836,0.337,0.169,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jasrana
+assembly-2022,97,Firozabad,Firozabad,BJP,SP,259033,32955,12.722,6.361,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/firozabad
+assembly-2022,98,Shikohabad,Firozabad,SP,BJP,235438,9328,3.962,1.981,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shikohabad
+assembly-2022,99,Sirsaganj,Firozabad,SP,BJP,208192,8805,4.229,2.115,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sirsaganj
+assembly-2022,100,Kasganj,Kasganj,BJP,SP,234326,46265,19.744,9.872,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kasganj
+assembly-2022,101,Amanpur,Kasganj,BJP,SP,191228,43329,22.658,11.329,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amanpur
+assembly-2022,102,Patiyali,Kasganj,SP,BJP,219549,4001,1.822,0.911,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/patiyali
+assembly-2022,103,Aliganj,Etah,BJP,SP,226375,3810,1.683,0.842,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aliganj
+assembly-2022,104,Etah,Etah,BJP,SP,210489,17247,8.194,4.097,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/etah
+assembly-2022,105,Marhara,Etah,BJP,SP,206870,17609,8.512,4.256,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/marhara
+assembly-2022,106,Jalesar,Etah,BJP,SP,202531,4441,2.193,1.096,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jalesar
+assembly-2022,107,Mainpuri,Mainpuri,BJP,SP,213589,6766,3.168,1.584,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mainpuri
+assembly-2022,108,Bhongaon,Mainpuri,BJP,SP,215153,4767,2.216,1.108,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhongaon
+assembly-2022,109,Kishni,Mainpuri,SP,BJP,195795,19151,9.781,4.891,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kishni
+assembly-2022,110,Karhal,Mainpuri,SP,BJP,246498,67504,27.385,13.693,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/karhal
+assembly-2022,111,Gunnaur,Sambhal,SP,BJP,241292,29529,12.238,6.119,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gunnaur
+assembly-2022,112,Bisauli,Budaun,SP,BJP,249964,1834,0.734,0.367,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bisauli
+assembly-2022,113,Sahaswan,Budaun,SP,BSP,250872,13945,5.559,2.779,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sahaswan
+assembly-2022,114,Bilsi,Budaun,BJP,SP,205319,25115,12.232,6.116,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilsi
+assembly-2022,115,Badaun,Budaun,BJP,SP,219183,11179,5.1,2.55,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/badaun
+assembly-2022,116,Shekhupur,Budaun,SP,BJP,246366,6100,2.476,1.238,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shekhupur
+assembly-2022,117,Dataganj,Budaun,BJP,SP,237304,9476,3.993,1.997,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dataganj
+assembly-2022,118,Baheri,Bareilly,SP,BJP,266003,3355,1.261,0.631,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baheri
+assembly-2022,119,Meerganj,Bareilly,BJP,SP,228387,32480,14.221,7.111,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerganj
+assembly-2022,120,Bhojipura,Bareilly,SP,BJP,260250,9409,3.615,1.808,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhojipura
+assembly-2022,121,Nawabganj,Bareilly,BJP,SP,230503,9237,4.007,2.004,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nawabganj
+assembly-2022,122,Faridpur,Bareilly,BJP,SP,203607,2921,1.435,0.717,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/faridpur
+assembly-2022,123,Bithari Chainpur,Bareilly,BJP,SP,248030,15841,6.387,3.193,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bithari-chainpur
+assembly-2022,124,Bareilly,Bareilly,BJP,SP,239946,32320,13.47,6.735,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bareilly
+assembly-2022,125,Bareilly Cantt.,Bareilly,BJP,SP,196168,10768,5.489,2.745,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bareilly-cantt
+assembly-2022,126,Aonla,Bareilly,BJP,SP,191509,18424,9.62,4.81,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aonla
+assembly-2022,127,Pilibhit,Pilibhit,BJP,SP,261009,6970,2.67,1.335,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pilibhit
+assembly-2022,128,Barkhera,Pilibhit,BJP,SP,237878,81472,34.249,17.125,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barkhera
+assembly-2022,129,Puranpur,Pilibhit,BJP,SP,268177,26576,9.91,4.955,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/puranpur
+assembly-2022,130,Bisalpur,Pilibhit,BJP,SP,239625,50409,21.037,10.518,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bisalpur
+assembly-2022,131,Katra,Shahjahanpur,BJP,SP,194967,357,0.183,0.092,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/katra
+assembly-2022,132,Jalalabad,Shahjahanpur,BJP,SP,216688,4572,2.11,1.055,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jalalabad
+assembly-2022,133,Tilhar,Shahjahanpur,BJP,SP,213455,13277,6.22,3.11,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tilhar
+assembly-2022,134,Powayan,Shahjahanpur,BJP,SP,233325,51578,22.106,11.053,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/powayan
+assembly-2022,135,Shahjahanpur,Shahjahanpur,BJP,SP,224447,9313,4.149,2.075,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shahjahanpur
+assembly-2022,136,Dadraul,Shahjahanpur,BJP,SP,224055,9701,4.33,2.165,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dadraul
+assembly-2022,137,Palia,Kheri,BJP,SP,236794,38129,16.102,8.051,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/palia
+assembly-2022,138,Nighasan,Kheri,BJP,SP,236815,41009,17.317,8.658,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nighasan
+assembly-2022,139,Gola Gokrannath,Kheri,BJP,SP,259993,29294,11.267,5.634,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gola-gokrannath
+assembly-2022,140,Sri Nagar,Kheri,BJP,SP,229293,17608,7.679,3.84,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sri-nagar
+assembly-2022,141,Dhaurahra,Kheri,BJP,SP,229315,24610,10.732,5.366,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhaurahra
+assembly-2022,142,Lakhimpur,Kheri,BJP,SP,269472,20578,7.636,3.818,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lakhimpur
+assembly-2022,143,Kasta,Kheri,BJP,SP,215550,13817,6.41,3.205,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kasta
+assembly-2022,144,Mohammdi,Kheri,BJP,SP,232436,4871,2.096,1.048,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohammdi
+assembly-2022,145,Maholi,Sitapur,BJP,SP,250504,12172,4.859,2.43,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/maholi
+assembly-2022,146,Sitapur,Sitapur,BJP,SP,232552,1253,0.539,0.269,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sitapur
+assembly-2022,147,Hargaon,Sitapur,BJP,SP,222425,38160,17.156,8.578,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hargaon
+assembly-2022,148,Laharpur,Sitapur,SP,BJP,240151,13155,5.478,2.739,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/laharpur
+assembly-2022,149,Biswan,Sitapur,BJP,SP,236786,10478,4.425,2.213,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/biswan
+assembly-2022,150,Sevata,Sitapur,BJP,SP,223131,20281,9.089,4.545,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sevata
+assembly-2022,151,Mahmoodabad,Sitapur,BJP,SP,219853,5222,2.375,1.188,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahmoodabad
+assembly-2022,152,Sidhauli,Sitapur,BJP,SP,243719,9716,3.987,1.993,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sidhauli
+assembly-2022,153,Misrikh,Sitapur,BJP,SBSP,221341,11465,5.18,2.59,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/misrikh
+assembly-2022,154,Sawayazpur,Hardoi,BJP,SP,248222,25687,10.348,5.174,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sawayazpur
+assembly-2022,155,Shahabad,Hardoi,BJP,SP,233517,6479,2.775,1.387,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shahabad
+assembly-2022,156,Hardoi,Hardoi,BJP,SP,238295,42411,17.798,8.899,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hardoi
+assembly-2022,157,Gopamau,Hardoi,BJP,SP,213048,7998,3.754,1.877,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gopamau
+assembly-2022,158,Sandi,Hardoi,BJP,SP,195511,9233,4.722,2.361,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sandi
+assembly-2022,159,Bilgram-Mallanwan,Hardoi,BJP,SP,234764,24890,10.602,5.301,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilgram-mallanwan
+assembly-2022,160,Balamau,Hardoi,BJP,SP,191387,26244,13.713,6.856,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/balamau
+assembly-2022,161,Sandila,Hardoi,BJP,BSP,204445,37103,18.148,9.074,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sandila
+assembly-2022,162,Bangermau,Unnao,BJP,SP,203527,15793,7.76,3.88,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bangermau
+assembly-2022,163,Safipur,Unnao,BJP,SP,197535,34132,17.279,8.639,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/safipur
+assembly-2022,164,Mohan,Unnao,BJP,SP,211963,43179,20.371,10.186,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohan
+assembly-2022,165,Unnao,Unnao,BJP,SP,245372,31128,12.686,6.343,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/unnao
+assembly-2022,166,Bhagwantnagar,Unnao,BJP,SP,247886,43010,17.351,8.675,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhagwantnagar
+assembly-2022,167,Purwa,Unnao,BJP,SP,256018,31061,12.132,6.066,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/purwa
+assembly-2022,168,Malihabad,Lucknow,BJP,SP,240941,7745,3.214,1.607,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/malihabad
+assembly-2022,169,Bakshi Kaa Talab,Lucknow,BJP,SP,319052,27788,8.71,4.355,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bakshi-kaa-talab
+assembly-2022,170,Sarojini Nagar,Lucknow,BJP,SP,327373,56186,17.163,8.581,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sarojini-nagar
+assembly-2022,171,Lucknow West,Lucknow,SP,BJP,258320,8184,3.168,1.584,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-west
+assembly-2022,172,Lucknow North,Lucknow,BJP,SP,261099,33953,13.004,6.502,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-north
+assembly-2022,173,Lucknow East,Lucknow,BJP,SP,257468,68731,26.695,13.347,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-east
+assembly-2022,174,Lucknow Central,Lucknow,SP,BJP,210567,10935,5.193,2.597,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-central
+assembly-2022,175,Lucknow Cantt.,Lucknow,BJP,SP,197716,39512,19.984,9.992,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-cantt
+assembly-2022,176,Mohanlalganj,Lucknow,BJP,SP,245742,16548,6.734,3.367,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohanlalganj
+assembly-2022,177,Bachhrawan,Raebareli,SP,ADAL,209512,2812,1.342,0.671,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bachhrawan
+assembly-2022,178,Tiloi,Amethi,BJP,SP,204940,27829,13.579,6.79,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tiloi
+assembly-2022,179,Harchandpur,Raebareli,SP,BJP,201651,14489,7.185,3.593,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/harchandpur
+assembly-2022,180,Rae Bareli,Raebareli,BJP,SP,230100,7175,3.118,1.559,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rae-bareli
+assembly-2022,181,Salon,Raebareli,BJP,SP,200323,2111,1.054,0.527,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/salon
+assembly-2022,182,Sareni,Raebareli,SP,BJP,216700,3807,1.757,0.878,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sareni
+assembly-2022,183,Unchahar,Raebareli,SP,BJP,212030,6621,3.123,1.561,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/unchahar
+assembly-2022,184,Jagdishpur,Amethi,BJP,INC,203268,22824,11.229,5.614,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jagdishpur
+assembly-2022,185,Gauriganj,Amethi,SP,BJP,202856,6963,3.432,1.716,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gauriganj
+assembly-2022,186,Amethi,Amethi,SP,BJP,189864,18096,9.531,4.766,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amethi
+assembly-2022,187,Isauli,Sultanpur,SP,BJP,202743,269,0.133,0.066,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/isauli
+assembly-2022,188,Sultanpur,Sultanpur,BJP,SP,219508,1009,0.46,0.23,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sultanpur
+assembly-2022,189,Sadar,Sultanpur,BJP,SP,203496,15754,7.742,3.871,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sadar
+assembly-2022,190,Lambhua,Sultanpur,BJP,SP,210835,9533,4.522,2.261,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lambhua
+assembly-2022,191,Kadipur,Sultanpur,BJP,SP,221945,25723,11.59,5.795,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kadipur
+assembly-2022,192,Kaimganj,Farrukhabad,ADAL,SP,241231,18543,7.687,3.843,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kaimganj
+assembly-2022,193,Amritpur,Farrukhabad,BJP,SP,186149,44686,24.006,12.003,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amritpur
+assembly-2022,194,Farrukhabad,Farrukhabad,BJP,SP,208634,39316,18.844,9.422,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/farrukhabad
+assembly-2022,195,Bhojpur,Farrukhabad,BJP,SP,197269,27458,13.919,6.96,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhojpur
+assembly-2022,196,Chhibramau,Kannauj,BJP,SP,281597,1111,0.395,0.197,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhibramau
+assembly-2022,197,Tirwa,Kannauj,BJP,SP,238364,4608,1.933,0.967,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tirwa
+assembly-2022,198,Kannauj,Kannauj,BJP,SP,271435,6090,2.244,1.122,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kannauj
+assembly-2022,199,Jaswantnagar,Etawah,SP,BJP,253630,90979,35.871,17.935,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jaswantnagar
+assembly-2022,200,Etawah,Etawah,BJP,SP,245542,3984,1.623,0.811,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/etawah
+assembly-2022,201,Bharthana,Etawah,SP,BJP,246734,7559,3.064,1.532,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bharthana
+assembly-2022,202,Bidhuna,Auraiya,SP,BJP,228340,7765,3.401,1.7,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bidhuna
+assembly-2022,203,Dibiyapur,Auraiya,SP,BJP,200455,473,0.236,0.118,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dibiyapur
+assembly-2022,204,Auraiya,Auraiya,BJP,SP,195746,22447,11.467,5.734,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/auraiya
+assembly-2022,205,Rasulabad,Kanpur Dehat,BJP,SP,196261,21512,10.961,5.48,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rasulabad
+assembly-2022,206,Akbarpur - Raniya,Kanpur Dehat,BJP,SP,211830,13417,6.334,3.167,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/akbarpur-raniya
+assembly-2022,207,Sikandra,Kanpur Dehat,BJP,SP,199307,31567,15.838,7.919,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikandra
+assembly-2022,208,Bhognipur,Kanpur Dehat,BJP,SP,218144,11893,5.452,2.726,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhognipur
+assembly-2022,209,Bilhaur,Kanpur Nagar,BJP,SP,244540,42351,17.319,8.659,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilhaur
+assembly-2022,210,Bithoor,Kanpur Nagar,BJP,SP,241399,21073,8.73,4.365,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bithoor
+assembly-2022,211,Kalyanpur,Kanpur Nagar,BJP,SP,187814,21535,11.466,5.733,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kalyanpur
+assembly-2022,212,Govindnagar,Kanpur Nagar,BJP,SP,192202,80896,42.089,21.045,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/govindnagar
+assembly-2022,213,Sishamau,Kanpur Nagar,SP,BJP,156209,12266,7.852,3.926,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sishamau
+assembly-2022,214,Arya Nagar,Kanpur Nagar,SP,BJP,152099,7924,5.21,2.605,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/arya-nagar
+assembly-2022,215,Kidwai Nagar,Kanpur Nagar,BJP,INC,206018,37760,18.328,9.164,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kidwai-nagar
+assembly-2022,216,Kanpur Cantt.,Kanpur Nagar,SP,BJP,189492,19987,10.548,5.274,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kanpur-cantt
+assembly-2022,217,Maharajpur,Kanpur Nagar,BJP,SP,252262,82261,32.609,16.305,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/maharajpur
+assembly-2022,218,Ghatampur,Kanpur Nagar,ADAL,SP,196466,14474,7.367,3.684,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghatampur
+assembly-2022,219,Madhaugarh,Jalaun,BJP,BSP,254828,34974,13.725,6.862,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/madhaugarh
+assembly-2022,220,Kalpi,Jalaun,SP,NINSHAD,236741,2816,1.189,0.595,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kalpi
+assembly-2022,221,Orai,Jalaun,BJP,SP,271107,37648,13.887,6.943,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/orai
+assembly-2022,222,Babina,Jhansi,BJP,SP,234631,44529,18.978,9.489,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/babina
+assembly-2022,223,Jhansi Nagar,Jhansi,BJP,SP,252793,76353,30.204,15.102,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jhansi-nagar
+assembly-2022,224,Mauranipur,Jhansi,ADAL,SP,276999,58595,21.154,10.577,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mauranipur
+assembly-2022,225,Garautha,Jhansi,BJP,SP,235972,33662,14.265,7.133,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/garautha
+assembly-2022,226,Lalitpur,Lalitpur,BJP,BSP,333155,107215,32.182,16.091,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lalitpur
+assembly-2022,227,Mehroni,Lalitpur,BJP,BSP,336798,110451,32.794,16.397,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mehroni
+assembly-2022,228,Hamirpur,Hamirpur,BJP,SP,262674,25485,9.702,4.851,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hamirpur
+assembly-2022,229,Rath,Hamirpur,BJP,SP,259108,61979,23.92,11.96,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rath
+assembly-2022,230,Mahoba,Mahoba,BJP,SP,207179,43447,20.971,10.485,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahoba
+assembly-2022,231,Charkhari,Mahoba,BJP,SP,223078,41881,18.774,9.387,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/charkhari
+assembly-2022,232,Tindwari,Banda,BJP,SP,196221,28425,14.486,7.243,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tindwari
+assembly-2022,233,Baberu,Banda,SP,BJP,205453,7393,3.598,1.799,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baberu
+assembly-2022,234,Naraini,Banda,BJP,SP,213967,6719,3.14,1.57,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/naraini
+assembly-2022,235,Banda,Banda,BJP,SP,197300,15214,7.711,3.856,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/banda
+assembly-2022,236,Chitrakoot,Chitrakoot,SP,BJP,242357,20876,8.614,4.307,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chitrakoot
+assembly-2022,237,Manikpur,Chitrakoot,ADAL,SP,207930,1048,0.504,0.252,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/manikpur
+assembly-2022,238,Jahanabad,Fatehpur,BJP,SP,190500,18192,9.55,4.775,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jahanabad
+assembly-2022,239,Bindki,Fatehpur,ADAL,SP,190821,3797,1.99,0.995,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bindki
+assembly-2022,240,Fatehpur,Fatehpur,SP,BJP,214050,8601,4.018,2.009,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fatehpur
+assembly-2022,241,Ayah Shah,Fatehpur,BJP,SP,160419,13006,8.108,4.054,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ayah-shah
+assembly-2022,242,Husainganj,Fatehpur,SP,BJP,188359,25181,13.369,6.684,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/husainganj
+assembly-2022,243,Khaga,Fatehpur,BJP,SP,199986,5509,2.755,1.377,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khaga
+assembly-2022,244,Rampur Khas,Pratapgarh,INC,BJP,167754,14741,8.787,4.394,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur-khas
+assembly-2022,245,Babaganj,Pratapgarh,JDL,SP,166804,15767,9.452,4.726,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/babaganj
+assembly-2022,246,Kunda,Pratapgarh,JDL,SP,196940,30315,15.393,7.697,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kunda
+assembly-2022,247,Vishwanath Ganj,Pratapgarh,ADAL,SP,200930,48052,23.915,11.957,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/vishwanath-ganj
+assembly-2022,248,Pratapgarh,Pratapgarh,BJP,APNDLK,195981,25063,12.788,6.394,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pratapgarh
+assembly-2022,249,Patti,Pratapgarh,SP,BJP,221762,22051,9.944,4.972,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/patti
+assembly-2022,250,Raniganj,Pratapgarh,SP,BJP,188715,2649,1.404,0.702,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/raniganj
+assembly-2022,251,Sirathu,Kaushambi,SP,BJP,228626,7337,3.209,1.605,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sirathu
+assembly-2022,252,Manjhanpur,Kaushambi,SP,BJP,257411,23878,9.276,4.638,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/manjhanpur
+assembly-2022,253,Chail,Kaushambi,SP,ADAL,223984,13209,5.897,2.949,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chail
+assembly-2022,254,Phaphamau,Prayagraj,BJP,SP,210773,14324,6.796,3.398,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phaphamau
+assembly-2022,255,Soraon,Prayagraj,SP,ADAL,223169,5590,2.505,1.252,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/soraon
+assembly-2022,256,Phulpur,Prayagraj,BJP,SP,246588,2732,1.108,0.554,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phulpur
+assembly-2022,257,Pratappur,Prayagraj,SP,ADAL,227363,10956,4.819,2.409,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pratappur
+assembly-2022,258,Handia,Prayagraj,SP,NINSHAD,214451,3543,1.652,0.826,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/handia
+assembly-2022,259,Meja,Prayagraj,SP,BJP,186497,3439,1.844,0.922,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meja
+assembly-2022,260,Karachhana,Prayagraj,BJP,SP,203189,9328,4.591,2.295,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/karachhana
+assembly-2022,261,Allahabad West,Prayagraj,BJP,SP,222861,29933,13.431,6.716,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/allahabad-west
+assembly-2022,262,Allahabad North,Prayagraj,BJP,SP,175941,54883,31.194,15.597,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/allahabad-north
+assembly-2022,263,Allahabad South,Prayagraj,BJP,SP,180745,26182,14.486,7.243,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/allahabad-south
+assembly-2022,264,Bara,Prayagraj,ADAL,SP,205129,12524,6.105,3.053,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bara
+assembly-2022,265,Koraon,Prayagraj,BJP,SP,207611,24487,11.795,5.897,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/koraon
+assembly-2022,266,Kursi,Barabanki,BJP,SP,288519,217,0.075,0.038,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kursi
+assembly-2022,267,Ram Nagar,Barabanki,SP,BJP,235461,261,0.111,0.055,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ram-nagar
+assembly-2022,268,Barabanki,Barabanki,SP,BJP,266396,35050,13.157,6.579,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barabanki
+assembly-2022,269,Zaidpur,Barabanki,SP,BJP,277908,2982,1.073,0.537,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zaidpur
+assembly-2022,270,Dariyabad,Barabanki,BJP,SP,273557,32402,11.845,5.922,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dariyabad
+assembly-2022,271,Rudauli,Ayodhya,BJP,SP,218920,40616,18.553,9.276,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rudauli
+assembly-2022,272,Haidergarh,Barabanki,BJP,SP,230094,25691,11.165,5.583,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/haidergarh
+assembly-2022,273,Milkipur,Ayodhya,SP,BJP,216515,13338,6.16,3.08,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/milkipur
+assembly-2022,274,Bikapur,Ayodhya,BJP,SP,241937,5560,2.298,1.149,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bikapur
+assembly-2022,275,Ayodhya,Ayodhya,BJP,SP,231258,19990,8.644,4.322,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ayodhya
+assembly-2022,276,Goshainganj,Ayodhya,SP,BJP,241298,13079,5.42,2.71,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/goshainganj
+assembly-2022,277,Katehari,Ambedkar Nagar,SP,NINSHAD,247560,7696,3.109,1.554,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/katehari
+assembly-2022,278,Tanda,Ambedkar Nagar,SP,BJP,219050,32097,14.653,7.326,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tanda
+assembly-2022,279,Alapur,Ambedkar Nagar,SP,BJP,208647,9383,4.497,2.249,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/alapur
+assembly-2022,280,Jalalpur,Ambedkar Nagar,SP,BSP,258897,13630,5.265,2.632,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jalalpur
+assembly-2022,281,Akbarpur,Ambedkar Nagar,SP,BJP,214843,12336,5.742,2.871,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/akbarpur
+assembly-2022,282,Balha,Bahraich,BJP,SP,214812,16573,7.715,3.858,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/balha
+assembly-2022,283,Nanpara,Bahraich,ADAL,SP,199694,12184,6.101,3.051,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nanpara
+assembly-2022,284,Matera,Bahraich,SP,BJP,212372,10428,4.91,2.455,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/matera
+assembly-2022,285,Mahasi,Bahraich,BJP,SP,215978,42684,19.763,9.882,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahasi
+assembly-2022,286,Bahraich,Bahraich,BJP,SP,231708,4078,1.76,0.88,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bahraich
+assembly-2022,287,Payagpur,Bahraich,BJP,SP,230613,12056,5.228,2.614,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/payagpur
+assembly-2022,288,Kaiserganj,Bahraich,SP,BJP,226617,7711,3.403,1.701,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kaiserganj
+assembly-2022,289,Bhinga,Shrawasti,SP,BJP,231104,13574,5.874,2.937,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhinga
+assembly-2022,290,Shrawasti,Shrawasti,BJP,SP,253077,1457,0.576,0.288,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shrawasti
+assembly-2022,291,Tulsipur,Balrampur,BJP,IND,202787,35781,17.645,8.822,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tulsipur
+assembly-2022,292,Gainsari,Balrampur,SP,BJP,189885,5837,3.074,1.537,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gainsari
+assembly-2022,293,Utraula,Balrampur,BJP,SP,196180,21769,11.096,5.548,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/utraula
+assembly-2022,294,Balrampur,Balrampur,BJP,SP,206720,10971,5.307,2.654,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/balrampur
+assembly-2022,295,Mehnaun,Gonda,BJP,SP,214439,23218,10.827,5.414,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mehnaun
+assembly-2022,296,Gonda,Gonda,BJP,SP,200215,6699,3.346,1.673,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gonda
+assembly-2022,297,Katra Bazar,Gonda,BJP,SP,234642,18457,7.866,3.933,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/katra-bazar
+assembly-2022,298,Colonelganj,Gonda,BJP,SP,193761,35472,18.307,9.154,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/colonelganj
+assembly-2022,299,Tarabganj,Gonda,BJP,SP,211012,53690,25.444,12.722,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tarabganj
+assembly-2022,300,Mankapur,Gonda,BJP,SP,183192,42349,23.117,11.559,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mankapur
+assembly-2022,301,Gaura,Gonda,BJP,SP,172557,22974,13.314,6.657,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gaura
+assembly-2022,302,Shohratgarh,Siddharthnagar,ADAL,SBSP,189713,24463,12.895,6.447,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shohratgarh
+assembly-2022,303,Kapilvastu,Siddharthnagar,BJP,SP,252356,30939,12.26,6.13,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kapilvastu
+assembly-2022,304,Bansi,Siddharthnagar,BJP,SP,188754,20340,10.776,5.388,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bansi
+assembly-2022,305,Itwa,Siddharthnagar,SP,BJP,166700,1662,0.997,0.499,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/itwa
+assembly-2022,306,Domariyaganj,Siddharthnagar,SP,BJP,206586,771,0.373,0.187,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/domariyaganj
+assembly-2022,307,Harraiya,Basti,BJP,SP,221334,18329,8.281,4.141,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/harraiya
+assembly-2022,308,Kaptanganj,Basti,SP,BJP,215925,24179,11.198,5.599,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kaptanganj
+assembly-2022,309,Rudhauli,Basti,SP,BJP,234531,15226,6.492,3.246,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rudhauli
+assembly-2022,310,Basti Sadar,Basti,SP,BJP,216093,1779,0.823,0.412,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/basti-sadar
+assembly-2022,311,Mahadewa,Basti,SBSP,BJP,211187,5495,2.602,1.301,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahadewa
+assembly-2022,312,Menhdawal,Sant Kabir Nagar,NINSHAD,SP,242230,5223,2.156,1.078,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/menhdawal
+assembly-2022,313,Khalilabad,Sant Kabir Nagar,BJP,SP,250627,12622,5.036,2.518,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khalilabad
+assembly-2022,314,Dhanghata,Sant Kabir Nagar,BJP,SBSP,216222,10553,4.881,2.44,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhanghata
+assembly-2022,315,Pharenda,Maharajganj,INC,BJP,211490,1246,0.589,0.295,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pharenda
+assembly-2022,316,Nautanwa,Maharajganj,NINSHAD,SP,225463,15331,6.8,3.4,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nautanwa
+assembly-2022,317,Siswa,Maharajganj,BJP,SP,255079,62731,24.593,12.296,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/siswa
+assembly-2022,318,Maharajganj,Maharajganj,BJP,IND,262672,76903,29.277,14.639,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/maharajganj
+assembly-2022,319,Paniyra,Maharajganj,BJP,SP,259931,61428,23.632,11.816,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/paniyra
+assembly-2022,320,Caimpiyarganj,Gorakhpur,BJP,SP,224393,42656,19.01,9.505,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/caimpiyarganj
+assembly-2022,321,Pipraich,Gorakhpur,BJP,SP,258442,65357,25.289,12.644,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pipraich
+assembly-2022,322,Gorakhpur Urban,Gorakhpur,BJP,SP,250067,103390,41.345,20.672,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gorakhpur-urban
+assembly-2022,323,Gorakhpur Rural,Gorakhpur,BJP,SP,254865,24070,9.444,4.722,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gorakhpur-rural
+assembly-2022,324,Sahajanwa,Gorakhpur,BJP,SP,224489,43406,19.335,9.668,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sahajanwa
+assembly-2022,325,Khajani,Gorakhpur,BJP,SP,198828,37101,18.66,9.33,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khajani
+assembly-2022,326,Chauri-Chaura,Gorakhpur,BJP,SP,205952,41127,19.969,9.985,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chauri-chaura
+assembly-2022,327,Bansgaon,Gorakhpur,BJP,SP,188542,32309,17.136,8.568,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bansgaon
+assembly-2022,328,Chillupar,Gorakhpur,BJP,SP,227784,21645,9.502,4.751,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chillupar
+assembly-2022,329,Khadda,Kushinagar,NINSHAD,IND,204959,41451,20.224,10.112,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khadda
+assembly-2022,330,Padrauna,Kushinagar,BJP,SP,229907,42008,18.272,9.136,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/padrauna
+assembly-2022,331,Tamkuhi Raj,Kushinagar,BJP,SP,226581,66472,29.337,14.668,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tamkuhi-raj
+assembly-2022,332,Fazilnagar,Kushinagar,BJP,SP,224836,45014,20.021,10.01,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fazilnagar
+assembly-2022,333,Kushinagar,Kushinagar,BJP,SP,221074,34790,15.737,7.868,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kushinagar
+assembly-2022,334,Hata,Kushinagar,BJP,SP,216619,59365,27.405,13.703,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hata
+assembly-2022,335,Ramkola,Kushinagar,BJP,SBSP,214152,72543,33.875,16.937,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ramkola
+assembly-2022,336,Rudrapur,Deoria,BJP,SP,181863,41936,23.059,11.53,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rudrapur
+assembly-2022,337,Deoria,Deoria,BJP,SP,199352,40655,20.394,10.197,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/deoria
+assembly-2022,338,Pathardeva,Deoria,BJP,SP,201183,28681,14.256,7.128,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pathardeva
+assembly-2022,339,Rampur Karkhana,Deoria,BJP,SP,206915,14670,7.09,3.545,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur-karkhana
+assembly-2022,340,Bhatpar Rani,Deoria,BJP,SP,194282,18082,9.307,4.654,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhatpar-rani
+assembly-2022,341,Salempur,Deoria,BJP,SBSP,177800,16608,9.341,4.67,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/salempur
+assembly-2022,342,Barhaj,Deoria,BJP,SP,185108,16861,9.109,4.554,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barhaj
+assembly-2022,343,Atrauliya,Azamgarh,SP,NINSHAD,231341,17247,7.455,3.728,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/atrauliya
+assembly-2022,344,Gopalpur,Azamgarh,SP,BJP,206518,24307,11.77,5.885,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gopalpur
+assembly-2022,345,Sagri,Azamgarh,SP,BJP,194340,22515,11.585,5.793,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sagri
+assembly-2022,346,Mubarakpur,Azamgarh,SP,BJP,224138,29103,12.984,6.492,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mubarakpur
+assembly-2022,347,Azamgarh,Azamgarh,SP,BJP,236330,16036,6.785,3.393,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/azamgarh
+assembly-2022,348,Nizamabad,Azamgarh,SP,BJP,184712,34187,18.508,9.254,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nizamabad
+assembly-2022,349,Phoolpur-Pawai,Azamgarh,SP,BJP,193244,25306,13.095,6.548,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phoolpur-pawai
+assembly-2022,350,Didarganj,Azamgarh,SP,BJP,200957,13561,6.748,3.374,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/didarganj
+assembly-2022,351,Lalganj,Azamgarh,SP,BJP,218657,14733,6.738,3.369,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lalganj
+assembly-2022,352,Mehnagar,Azamgarh,SP,BJP,221016,14149,6.402,3.201,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mehnagar
+assembly-2022,353,Madhuban,Mau,BJP,SP,224258,4448,1.983,0.992,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/madhuban
+assembly-2022,354,Ghosi,Mau,SP,BJP,256855,22216,8.649,4.325,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghosi
+assembly-2022,355,Muhammadabad-Gohna,Mau,SP,BJP,228291,26649,11.673,5.837,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/muhammadabad-gohna
+assembly-2022,356,Mau,Mau,SBSP,BJP,278996,38116,13.662,6.831,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mau
+assembly-2022,357,Belthara Road,Ballia,SBSP,BJP,199617,5514,2.762,1.381,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/belthara-road
+assembly-2022,358,Rasara,Ballia,BSP,SBSP,200572,6583,3.282,1.641,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rasara
+assembly-2022,359,Sikanderpur,Ballia,SP,BJP,176471,11855,6.718,3.359,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikanderpur
+assembly-2022,360,Phephana,Ballia,SP,BJP,189662,19354,10.204,5.102,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phephana
+assembly-2022,361,Ballia Nagar,Ballia,BJP,SP,202812,26239,12.938,6.469,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ballia-nagar
+assembly-2022,362,Bansdih,Ballia,BJP,SP,216698,21352,9.853,4.927,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bansdih
+assembly-2022,363,Bairia,Ballia,SP,BJP,176654,12951,7.331,3.666,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bairia
+assembly-2022,364,Badlapur,Jaunpur,BJP,SP,207419,1326,0.639,0.32,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/badlapur
+assembly-2022,365,Shahganj,Jaunpur,NINSHAD,SP,240920,719,0.298,0.149,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shahganj
+assembly-2022,366,Jaunpur,Jaunpur,BJP,SP,248447,8052,3.241,1.62,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jaunpur
+assembly-2022,367,Malhani,Jaunpur,SP,JD(U),228695,17527,7.664,3.832,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/malhani
+assembly-2022,368,Mungra Badshahpur,Jaunpur,SP,BJP,219700,5230,2.381,1.19,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mungra-badshahpur
+assembly-2022,369,Machhlishahr,Jaunpur,SP,BJP,218312,8484,3.886,1.943,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/machhlishahr
+assembly-2022,370,Mariyahu,Jaunpur,ADAL,SP,193664,1206,0.623,0.311,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mariyahu
+assembly-2022,371,Zafrabad,Jaunpur,SBSP,BJP,223351,6292,2.817,1.409,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zafrabad
+assembly-2022,372,Kerakat,Jaunpur,SP,BJP,240258,9844,4.097,2.049,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kerakat
+assembly-2022,373,Jakhanian,Ghazipur,SBSP,BJP,254608,36865,14.479,7.24,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jakhanian
+assembly-2022,374,Saidpur,Ghazipur,SP,BJP,236636,36635,15.482,7.741,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saidpur
+assembly-2022,375,Ghazipur,Ghazipur,SP,BJP,226595,1692,0.747,0.373,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghazipur
+assembly-2022,376,Jangipur,Ghazipur,SP,BJP,230465,35063,15.214,7.607,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jangipur
+assembly-2022,377,Zahoorabad,Ghazipur,SBSP,BJP,247266,45632,18.455,9.227,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zahoorabad
+assembly-2022,378,Mohammadabad,Ghazipur,SP,BJP,246214,18759,7.619,3.809,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohammadabad
+assembly-2022,379,Zamania,Ghazipur,SP,BJP,233390,22456,9.622,4.811,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zamania
+assembly-2022,380,Mughalsarai,Chandauli,BJP,SP,241076,14921,6.189,3.095,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mughalsarai
+assembly-2022,381,Sakaldiha,Chandauli,SP,BJP,212118,16661,7.855,3.927,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sakaldiha
+assembly-2022,382,Saiyadraja,Chandauli,BJP,SP,210031,10917,5.198,2.599,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saiyadraja
+assembly-2022,383,Chakia,Chandauli,BJP,SP,246794,9251,3.748,1.874,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chakia
+assembly-2022,384,Pindra,Varanasi,BJP,BSP,220547,35559,16.123,8.062,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pindra
+assembly-2022,385,Ajagara,Varanasi,BJP,SBSP,245074,9160,3.738,1.869,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ajagara
+assembly-2022,386,Shivpur,Varanasi,BJP,SBSP,251791,27687,10.996,5.498,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shivpur
+assembly-2022,387,Rohaniya,Varanasi,ADAL,APNDLK,246793,46472,18.83,9.415,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rohaniya
+assembly-2022,388,Varanasi North,Varanasi,BJP,SP,246225,40776,16.56,8.28,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/varanasi-north
+assembly-2022,389,Varanasi South,Varanasi,BJP,SP,195782,10722,5.476,2.738,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/varanasi-south
+assembly-2022,390,Varanasi Cantt.,Varanasi,BJP,SP,243821,86844,35.618,17.809,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/varanasi-cantt
+assembly-2022,391,Sevapuri,Varanasi,BJP,SP,220910,22531,10.199,5.1,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sevapuri
+assembly-2022,392,Bhadohi,Bhadohi,SP,BJP,250365,4885,1.951,0.976,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhadohi
+assembly-2022,393,Gyanpur,Bhadohi,NINSHAD,SP,215254,6231,2.895,1.447,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gyanpur
+assembly-2022,394,Aurai,Bhadohi,BJP,SP,224745,1647,0.733,0.366,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aurai
+assembly-2022,395,Chhanbey,Mirzapur,ADAL,SP,216739,38113,17.585,8.792,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhanbey
+assembly-2022,396,Mirzapur,Mirzapur,BJP,SP,227751,39876,17.509,8.754,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mirzapur
+assembly-2022,397,Majhawan,Mirzapur,NINSHAD,SP,245391,33587,13.687,6.844,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/majhawan
+assembly-2022,398,Chunar,Mirzapur,BJP,APNDLK,220823,47614,21.562,10.781,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chunar
+assembly-2022,399,Marihan,Mirzapur,BJP,BSP,236733,62911,26.575,13.287,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/marihan
+assembly-2022,400,Ghorawal,Sonbhadra,BJP,SP,250342,23922,9.556,4.778,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghorawal
+assembly-2022,401,Robertsganj,Sonbhadra,BJP,SP,209724,5621,2.68,1.34,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/robertsganj
+assembly-2022,402,Obra,Sonbhadra,BJP,SP,163139,26442,16.208,8.104,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/obra
+assembly-2022,403,Duddhi,Sonbhadra,BJP,SP,204469,6297,3.08,1.54,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/duddhi
+lok-sabha-2024,1,Behat,Saharanpur,INC,BJP,269206,38229,14.201,7.1,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/behat
+lok-sabha-2024,2,Nakur,Saharanpur,SP,BJP,253677,33791,13.32,6.66,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nakur
+lok-sabha-2024,3,Saharanpur Nagar,Saharanpur,INC,BJP,274156,5016,1.83,0.915,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saharanpur-nagar
+lok-sabha-2024,4,Saharanpur,Saharanpur,INC,BJP,248086,44626,17.988,8.994,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saharanpur
+lok-sabha-2024,5,Deoband,Saharanpur,BJP,INC,219295,21051,9.599,4.8,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/deoband
+lok-sabha-2024,6,Rampur Maniharan,Saharanpur,BJP,INC,216432,1557,0.719,0.36,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur-maniharan
+lok-sabha-2024,7,Gangoh,Saharanpur,SP,BJP,245122,16915,6.901,3.45,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gangoh
+lok-sabha-2024,8,Kairana,Shamli,SP,BJP,208633,30649,14.69,7.345,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kairana
+lok-sabha-2024,9,Thana Bhawan,Shamli,SP,BJP,187457,687,0.366,0.183,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/thana-bhawan
+lok-sabha-2024,10,Shamli,Shamli,BJP,SP,180648,11230,6.217,3.108,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shamli
+lok-sabha-2024,11,Budhana,Muzaffarnagar,SP,BJP,241966,16076,6.644,3.322,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/budhana
+lok-sabha-2024,12,Charthawal,Muzaffarnagar,SP,BJP,212056,13681,6.452,3.226,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/charthawal
+lok-sabha-2024,13,Purqazi,Muzaffarnagar,RLD,SP,201152,11969,5.95,2.975,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/purqazi
+lok-sabha-2024,14,Muzaffar Nagar,Muzaffarnagar,BJP,SP,214386,801,0.374,0.187,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/muzaffar-nagar
+lok-sabha-2024,15,Khatauli,Muzaffarnagar,BJP,SP,204411,3012,1.474,0.737,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khatauli
+lok-sabha-2024,16,Meerapur,Muzaffarnagar,RLD,SP,196605,8969,4.562,2.281,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerapur
+lok-sabha-2024,17,Najibabad,Bijnor,ASPKR,BJP,217558,33598,15.443,7.722,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/najibabad
+lok-sabha-2024,18,Nagina,Bijnor,ASPKR,BJP,213638,43638,20.426,10.213,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nagina
+lok-sabha-2024,19,Barhapur,Bijnor,SP,BJP,226709,3976,1.754,0.877,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barhapur
+lok-sabha-2024,20,Dhampur,Bijnor,ASPKR,BJP,183437,16838,9.179,4.59,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhampur
+lok-sabha-2024,21,Nehtaur,Bijnor,ASPKR,BJP,188752,31024,16.436,8.218,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nehtaur
+lok-sabha-2024,22,Bijnor,Bijnor,SP,RLD,226591,991,0.437,0.219,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bijnor
+lok-sabha-2024,23,Chandpur,Bijnor,SP,RLD,201531,10616,5.268,2.634,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chandpur
+lok-sabha-2024,24,Noorpur,Bijnor,ASPKR,BJP,195485,26963,13.793,6.896,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/noorpur
+lok-sabha-2024,25,Kanth,Moradabad,SP,BJP,261075,28239,10.816,5.408,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kanth
+lok-sabha-2024,26,Thakurdwara,Moradabad,SP,BJP,259788,12731,4.901,2.45,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/thakurdwara
+lok-sabha-2024,27,Moradabad Rural,Moradabad,SP,BJP,232629,51470,22.125,11.063,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/moradabad-rural
+lok-sabha-2024,28,Moradabad Nagar,Moradabad,SP,BJP,300618,10141,3.373,1.687,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/moradabad-nagar
+lok-sabha-2024,29,Kundarki,Moradabad,SP,BJP,265491,57044,21.486,10.743,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kundarki
+lok-sabha-2024,30,Bilari,Moradabad,SP,BJP,232121,3322,1.431,0.716,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilari
+lok-sabha-2024,31,Chandausi,Sambhal,BJP,SP,216246,46318,21.419,10.71,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chandausi
+lok-sabha-2024,32,Asmoli,Sambhal,SP,BJP,247114,29223,11.826,5.913,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/asmoli
+lok-sabha-2024,33,Sambhal,Sambhal,SP,BJP,232749,78491,33.723,16.862,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sambhal
+lok-sabha-2024,34,Suar,Rampur,SP,BJP,188432,50750,26.933,13.466,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/suar
+lok-sabha-2024,35,Chamraua,Rampur,SP,BJP,181370,39248,21.64,10.82,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chamraua
+lok-sabha-2024,36,Bilaspur,Rampur,BJP,SP,209723,19867,9.473,4.736,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilaspur
+lok-sabha-2024,37,Rampur,Rampur,SP,BJP,177564,37820,21.299,10.65,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur
+lok-sabha-2024,38,Milak,Rampur,BJP,SP,209655,19853,9.469,4.735,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/milak
+lok-sabha-2024,39,Dhanaura,Amroha,BJP,INC,218737,35021,16.011,8.005,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhanaura
+lok-sabha-2024,40,Naugawan Sadat,Amroha,BJP,INC,225721,4278,1.895,0.948,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/naugawan-sadat
+lok-sabha-2024,41,Amroha,Amroha,INC,BJP,213088,74417,34.923,17.462,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amroha
+lok-sabha-2024,42,Hasanpur,Amroha,BJP,INC,241272,38763,16.066,8.033,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hasanpur
+lok-sabha-2024,43,Siwalkhas,Meerut,RLD,SP,205574,12604,6.131,3.066,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/siwalkhas
+lok-sabha-2024,44,Sardhana,Meerut,SP,BJP,202188,45,0.022,0.011,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sardhana
+lok-sabha-2024,45,Hastinapur,Meerut,RLD,SP,194998,27047,13.87,6.935,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hastinapur
+lok-sabha-2024,46,Kithore,Meerut,SP,BJP,228238,16737,7.333,3.667,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kithore
+lok-sabha-2024,47,Meerut Cantt.,Meerut,BJP,SP,245130,96113,39.209,19.604,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerut-cantt
+lok-sabha-2024,48,Meerut,Meerut,SP,BJP,193038,37915,19.641,9.821,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerut
+lok-sabha-2024,49,Meerut South,Meerut,SP,BJP,285695,20473,7.166,3.583,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerut-south
+lok-sabha-2024,50,Chhaprauli,Baghpat,RLD,SP,173256,47225,27.257,13.629,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhaprauli
+lok-sabha-2024,51,Baraut,Baghpat,RLD,SP,164457,38390,23.343,11.672,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baraut
+lok-sabha-2024,52,Baghpat,Baghpat,RLD,SP,189296,9791,5.172,2.586,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baghpat
+lok-sabha-2024,53,Loni,Ghaziabad,BJP,INC,284308,21854,7.687,3.843,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/loni
+lok-sabha-2024,54,Muradnagar,Ghaziabad,BJP,INC,252601,76768,30.391,15.196,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/muradnagar
+lok-sabha-2024,55,Sahibabad,Ghaziabad,BJP,INC,451395,191184,42.354,21.177,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sahibabad
+lok-sabha-2024,56,Ghaziabad,Ghaziabad,BJP,INC,227660,63256,27.785,13.893,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghaziabad
+lok-sabha-2024,57,Modi Nagar,Ghaziabad,RLD,SP,196045,49268,25.131,12.565,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/modi-nagar
+lok-sabha-2024,58,Dhaulana,Hapur,INC,BJP,252644,16725,6.62,3.31,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhaulana
+lok-sabha-2024,59,Hapur,Hapur,SP,BJP,227011,11622,5.12,2.56,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hapur
+lok-sabha-2024,60,Garhmukteshwar,Hapur,BJP,INC,209817,24222,11.544,5.772,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/garhmukteshwar
+lok-sabha-2024,61,Noida,Gautam Buddha Nagar,BJP,SP,367852,214493,58.31,29.155,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/noida
+lok-sabha-2024,62,Dadri,Gautam Buddha Nagar,BJP,SP,384787,163271,42.432,21.216,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dadri
+lok-sabha-2024,63,Jewar,Gautam Buddha Nagar,BJP,BSP,203537,42097,20.683,10.341,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jewar
+lok-sabha-2024,64,Sikandrabad,Bulandshahr,BJP,SP,243272,28171,11.58,5.79,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikandrabad
+lok-sabha-2024,65,Bulandshahr,Bulandshahr,BJP,INC,234726,19060,8.12,4.06,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bulandshahr
+lok-sabha-2024,66,Syana,Bulandshahr,BJP,INC,223446,73008,32.674,16.337,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/syana
+lok-sabha-2024,67,Anupshahr,Bulandshahr,BJP,INC,210163,45425,21.614,10.807,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/anupshahr
+lok-sabha-2024,68,Debai,Bulandshahr,BJP,INC,193340,89823,46.459,23.229,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/debai
+lok-sabha-2024,69,Shikarpur,Bulandshahr,BJP,INC,187650,45681,24.344,12.172,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shikarpur
+lok-sabha-2024,70,Khurja,Bulandshahr,BJP,BSP,233922,38798,16.586,8.293,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khurja
+lok-sabha-2024,71,Khair,Aligarh,SP,BJP,225442,1401,0.621,0.311,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khair
+lok-sabha-2024,72,Barauli,Aligarh,BJP,SP,226024,36114,15.978,7.989,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barauli
+lok-sabha-2024,73,Atrauli,Aligarh,BJP,SP,218265,17025,7.8,3.9,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/atrauli
+lok-sabha-2024,74,Chharra,Aligarh,BJP,SP,221228,41303,18.67,9.335,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chharra
+lok-sabha-2024,75,Koil,Aligarh,SP,BJP,234187,29041,12.401,6.2,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/koil
+lok-sabha-2024,76,Aligarh,Aligarh,SP,BJP,227237,7832,3.447,1.723,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aligarh
+lok-sabha-2024,77,Iglas,Aligarh,BJP,SP,214096,46240,21.598,10.799,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/iglas
+lok-sabha-2024,78,Hathras,Hathras,BJP,SP,234118,81322,34.735,17.368,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hathras
+lok-sabha-2024,79,Sadabad,Hathras,BJP,SP,198695,52855,26.601,13.301,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sadabad
+lok-sabha-2024,80,Sikandra Rao,Hathras,BJP,SP,210873,23977,11.37,5.685,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikandra-rao
+lok-sabha-2024,81,Chhata,Mathura,BJP,INC,184425,74546,40.421,20.21,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhata
+lok-sabha-2024,82,Mant,Mathura,BJP,INC,178425,43530,24.397,12.198,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mant
+lok-sabha-2024,83,Goverdhan,Mathura,BJP,BSP,171330,30309,17.69,8.845,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/goverdhan
+lok-sabha-2024,84,Mathura,Mathura,BJP,INC,218374,81784,37.451,18.726,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mathura
+lok-sabha-2024,85,Baldev,Mathura,BJP,INC,200968,37846,18.832,9.416,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baldev
+lok-sabha-2024,86,Etmadpur,Agra,BJP,SP,274379,78151,28.483,14.241,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/etmadpur
+lok-sabha-2024,87,Agra Cantt.,Agra,BJP,SP,230724,37642,16.315,8.157,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-cantt
+lok-sabha-2024,88,Agra South,Agra,BJP,SP,192313,41345,21.499,10.749,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-south
+lok-sabha-2024,89,Agra North,Agra,BJP,SP,230551,103504,44.894,22.447,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-north
+lok-sabha-2024,90,Agra Rural,Agra,BJP,INC,251201,19362,7.708,3.854,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/agra-rural
+lok-sabha-2024,91,Fatehpur Sikri,Agra,BJP,INC,224240,19884,8.867,4.434,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fatehpur-sikri
+lok-sabha-2024,92,Kheragarh,Agra,INC,BJP,197704,21089,10.667,5.333,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kheragarh
+lok-sabha-2024,93,Fatehabad,Agra,BJP,INC,192219,27487,14.3,7.15,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fatehabad
+lok-sabha-2024,94,Bah,Agra,INC,BJP,163545,3354,2.051,1.025,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bah
+lok-sabha-2024,95,Tundla,Firozabad,BJP,SP,232533,17196,7.395,3.698,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tundla
+lok-sabha-2024,96,Jasrana,Firozabad,SP,BJP,227464,25897,11.385,5.693,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jasrana
+lok-sabha-2024,97,Firozabad,Firozabad,SP,BJP,237464,15929,6.708,3.354,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/firozabad
+lok-sabha-2024,98,Shikohabad,Firozabad,SP,BJP,218963,30861,14.094,7.047,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shikohabad
+lok-sabha-2024,99,Sirsaganj,Firozabad,SP,BJP,188786,33424,17.705,8.852,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sirsaganj
+lok-sabha-2024,100,Kasganj,Kasganj,BJP,SP,225694,23440,10.386,5.193,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kasganj
+lok-sabha-2024,101,Amanpur,Kasganj,BJP,SP,186406,4788,2.569,1.284,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amanpur
+lok-sabha-2024,102,Patiyali,Kasganj,SP,BJP,200028,43098,21.546,10.773,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/patiyali
+lok-sabha-2024,103,Aliganj,Etah,SP,BJP,217040,21396,9.858,4.929,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aliganj
+lok-sabha-2024,104,Etah,Etah,SP,BJP,195176,15480,7.931,3.966,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/etah
+lok-sabha-2024,105,Marhara,Etah,BJP,SP,200305,2835,1.415,0.708,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/marhara
+lok-sabha-2024,106,Jalesar,Etah,BJP,SP,191216,9775,5.112,2.556,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jalesar
+lok-sabha-2024,107,Mainpuri,Mainpuri,SP,BJP,196389,26265,13.374,6.687,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mainpuri
+lok-sabha-2024,108,Bhongaon,Mainpuri,SP,BJP,199548,14053,7.042,3.521,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhongaon
+lok-sabha-2024,109,Kishni,Mainpuri,SP,BJP,190480,34825,18.283,9.141,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kishni
+lok-sabha-2024,110,Karhal,Mainpuri,SP,BJP,226663,57540,25.386,12.693,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/karhal
+lok-sabha-2024,111,Gunnaur,Sambhal,SP,BJP,223363,40032,17.922,8.961,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gunnaur
+lok-sabha-2024,112,Bisauli,Budaun,BJP,SP,237208,11795,4.972,2.486,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bisauli
+lok-sabha-2024,113,Sahaswan,Budaun,SP,BJP,226855,36105,15.915,7.958,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sahaswan
+lok-sabha-2024,114,Bilsi,Budaun,BJP,SP,192102,13709,7.136,3.568,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilsi
+lok-sabha-2024,115,Badaun,Budaun,BJP,SP,211134,15566,7.373,3.686,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/badaun
+lok-sabha-2024,116,Shekhupur,Budaun,SP,BJP,224901,15111,6.719,3.359,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shekhupur
+lok-sabha-2024,117,Dataganj,Budaun,BJP,SP,223815,3144,1.405,0.702,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dataganj
+lok-sabha-2024,118,Baheri,Bareilly,SP,BJP,240515,2367,0.984,0.492,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baheri
+lok-sabha-2024,119,Meerganj,Bareilly,BJP,SP,220067,27034,12.284,6.142,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meerganj
+lok-sabha-2024,120,Bhojipura,Bareilly,SP,BJP,254151,12870,5.064,2.532,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhojipura
+lok-sabha-2024,121,Nawabganj,Bareilly,SP,BJP,218042,904,0.415,0.207,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nawabganj
+lok-sabha-2024,122,Faridpur,Bareilly,SP,BJP,202967,10395,5.122,2.561,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/faridpur
+lok-sabha-2024,123,Bithari Chainpur,Bareilly,SP,BJP,245450,1811,0.738,0.369,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bithari-chainpur
+lok-sabha-2024,124,Bareilly,Bareilly,BJP,SP,233122,18229,7.82,3.91,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bareilly
+lok-sabha-2024,125,Bareilly Cantt.,Bareilly,BJP,SP,191083,3286,1.72,0.86,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bareilly-cantt
+lok-sabha-2024,126,Aonla,Bareilly,BJP,SP,188987,8488,4.491,2.246,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aonla
+lok-sabha-2024,127,Pilibhit,Pilibhit,BJP,SP,236544,18294,7.734,3.867,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pilibhit
+lok-sabha-2024,128,Barkhera,Pilibhit,BJP,SP,219977,77263,35.123,17.562,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barkhera
+lok-sabha-2024,129,Puranpur,Pilibhit,BJP,SP,246951,41664,16.871,8.436,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/puranpur
+lok-sabha-2024,130,Bisalpur,Pilibhit,BJP,SP,211980,30610,14.44,7.22,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bisalpur
+lok-sabha-2024,131,Katra,Shahjahanpur,BJP,SP,185140,6384,3.448,1.724,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/katra
+lok-sabha-2024,132,Jalalabad,Shahjahanpur,SP,BJP,202722,19440,9.589,4.795,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jalalabad
+lok-sabha-2024,133,Tilhar,Shahjahanpur,SP,BJP,205217,7984,3.891,1.945,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tilhar
+lok-sabha-2024,134,Powayan,Shahjahanpur,BJP,SP,228827,56170,24.547,12.273,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/powayan
+lok-sabha-2024,135,Shahjahanpur,Shahjahanpur,BJP,SP,201521,3183,1.579,0.79,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shahjahanpur
+lok-sabha-2024,136,Dadraul,Shahjahanpur,BJP,SP,220158,18467,8.388,4.194,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dadraul
+lok-sabha-2024,137,Palia,Kheri,BJP,SP,231878,6843,2.951,1.476,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/palia
+lok-sabha-2024,138,Nighasan,Kheri,BJP,SP,241552,17306,7.165,3.582,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nighasan
+lok-sabha-2024,139,Gola Gokrannath,Kheri,SP,BJP,248707,26227,10.545,5.273,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gola-gokrannath
+lok-sabha-2024,140,Sri Nagar,Kheri,SP,BJP,228686,24012,10.5,5.25,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sri-nagar
+lok-sabha-2024,141,Dhaurahra,Kheri,BJP,SP,220855,6132,2.776,1.388,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhaurahra
+lok-sabha-2024,142,Lakhimpur,Kheri,SP,BJP,258987,7233,2.793,1.396,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lakhimpur
+lok-sabha-2024,143,Kasta,Kheri,SP,BJP,207230,5719,2.76,1.38,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kasta
+lok-sabha-2024,144,Mohammdi,Kheri,SP,BJP,229880,3255,1.416,0.708,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohammdi
+lok-sabha-2024,145,Maholi,Sitapur,BJP,SP,237048,695,0.293,0.147,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/maholi
+lok-sabha-2024,146,Sitapur,Sitapur,INC,BJP,220552,16326,7.402,3.701,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sitapur
+lok-sabha-2024,147,Hargaon,Sitapur,SP,BJP,214479,1930,0.9,0.45,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hargaon
+lok-sabha-2024,148,Laharpur,Sitapur,INC,BJP,227119,24448,10.764,5.382,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/laharpur
+lok-sabha-2024,149,Biswan,Sitapur,INC,BJP,225089,42531,18.895,9.448,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/biswan
+lok-sabha-2024,150,Sevata,Sitapur,BJP,INC,216524,13825,6.385,3.192,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sevata
+lok-sabha-2024,151,Mahmoodabad,Sitapur,INC,BJP,211542,19921,9.417,4.709,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahmoodabad
+lok-sabha-2024,152,Sidhauli,Sitapur,SP,BJP,241169,55613,23.06,11.53,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sidhauli
+lok-sabha-2024,153,Misrikh,Sitapur,SP,BJP,208773,21165,10.138,5.069,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/misrikh
+lok-sabha-2024,154,Sawayazpur,Hardoi,BJP,SP,233493,19137,8.196,4.098,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sawayazpur
+lok-sabha-2024,155,Shahabad,Hardoi,SP,BJP,222024,6170,2.779,1.389,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shahabad
+lok-sabha-2024,156,Hardoi,Hardoi,BJP,SP,228772,24068,10.521,5.26,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hardoi
+lok-sabha-2024,157,Gopamau,Hardoi,SP,BJP,214818,2684,1.249,0.625,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gopamau
+lok-sabha-2024,158,Sandi,Hardoi,SP,BJP,198215,6159,3.107,1.554,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sandi
+lok-sabha-2024,159,Bilgram-Mallanwan,Hardoi,BJP,SP,219700,5537,2.52,1.26,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilgram-mallanwan
+lok-sabha-2024,160,Balamau,Hardoi,BJP,SP,190455,6979,3.664,1.832,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/balamau
+lok-sabha-2024,161,Sandila,Hardoi,BJP,SP,193572,25604,13.227,6.614,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sandila
+lok-sabha-2024,162,Bangermau,Unnao,SP,BJP,196983,2,0.001,0.001,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bangermau
+lok-sabha-2024,163,Safipur,Unnao,BJP,SP,192082,2051,1.068,0.534,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/safipur
+lok-sabha-2024,164,Mohan,Unnao,BJP,SP,198632,11089,5.583,2.791,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohan
+lok-sabha-2024,165,Unnao,Unnao,BJP,SP,234989,10746,4.573,2.286,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/unnao
+lok-sabha-2024,166,Bhagwantnagar,Unnao,BJP,SP,233870,3793,1.622,0.811,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhagwantnagar
+lok-sabha-2024,167,Purwa,Unnao,BJP,SP,241446,9456,3.916,1.958,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/purwa
+lok-sabha-2024,168,Malihabad,Lucknow,SP,BJP,237684,14196,5.973,2.986,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/malihabad
+lok-sabha-2024,169,Bakshi Kaa Talab,Lucknow,BJP,SP,324453,4223,1.302,0.651,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bakshi-kaa-talab
+lok-sabha-2024,170,Sarojini Nagar,Lucknow,BJP,SP,328124,26952,8.214,4.107,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sarojini-nagar
+lok-sabha-2024,171,Lucknow West,Lucknow,SP,BJP,256653,5670,2.209,1.105,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-west
+lok-sabha-2024,172,Lucknow North,Lucknow,BJP,SP,254197,39190,15.417,7.709,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-north
+lok-sabha-2024,173,Lucknow East,Lucknow,BJP,SP,241196,71114,29.484,14.742,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-east
+lok-sabha-2024,174,Lucknow Central,Lucknow,SP,BJP,197519,7584,3.84,1.92,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-central
+lok-sabha-2024,175,Lucknow Cantt.,Lucknow,BJP,SP,183694,37244,20.275,10.138,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lucknow-cantt
+lok-sabha-2024,176,Mohanlalganj,Lucknow,SP,BJP,243048,31729,13.055,6.527,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohanlalganj
+lok-sabha-2024,177,Bachhrawan,Raebareli,INC,BJP,208829,72650,34.789,17.395,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bachhrawan
+lok-sabha-2024,178,Tiloi,Amethi,INC,BJP,196610,18118,9.215,4.608,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tiloi
+lok-sabha-2024,179,Harchandpur,Raebareli,INC,BJP,197350,56861,28.812,14.406,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/harchandpur
+lok-sabha-2024,180,Rae Bareli,Raebareli,INC,BJP,219914,103017,46.844,23.422,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rae-bareli
+lok-sabha-2024,181,Salon,Raebareli,INC,BJP,198376,52318,26.373,13.187,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/salon
+lok-sabha-2024,182,Sareni,Raebareli,INC,BJP,210425,74918,35.603,17.802,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sareni
+lok-sabha-2024,183,Unchahar,Raebareli,INC,BJP,200126,81895,40.922,20.461,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/unchahar
+lok-sabha-2024,184,Jagdishpur,Amethi,INC,BJP,204016,15423,7.56,3.78,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jagdishpur
+lok-sabha-2024,185,Gauriganj,Amethi,INC,BJP,196453,33378,16.99,8.495,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gauriganj
+lok-sabha-2024,186,Amethi,Amethi,INC,BJP,181224,46689,25.763,12.882,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amethi
+lok-sabha-2024,187,Isauli,Sultanpur,SP,BJP,194169,18931,9.75,4.875,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/isauli
+lok-sabha-2024,188,Sultanpur,Sultanpur,SP,BJP,216465,16067,7.422,3.711,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sultanpur
+lok-sabha-2024,189,Sadar,Sultanpur,SP,BJP,195070,1146,0.587,0.294,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sadar
+lok-sabha-2024,190,Lambhua,Sultanpur,SP,BJP,207556,11324,5.456,2.728,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lambhua
+lok-sabha-2024,191,Kadipur,Sultanpur,BJP,SP,216919,4441,2.047,1.024,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kadipur
+lok-sabha-2024,192,Kaimganj,Farrukhabad,SP,BJP,240868,11296,4.69,2.345,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kaimganj
+lok-sabha-2024,193,Amritpur,Farrukhabad,BJP,SP,181552,14756,8.128,4.064,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/amritpur
+lok-sabha-2024,194,Farrukhabad,Farrukhabad,BJP,SP,199640,11510,5.765,2.883,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/farrukhabad
+lok-sabha-2024,195,Bhojpur,Farrukhabad,BJP,SP,192684,8866,4.601,2.301,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhojpur
+lok-sabha-2024,196,Chhibramau,Kannauj,SP,BJP,286200,51476,17.986,8.993,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhibramau
+lok-sabha-2024,197,Tirwa,Kannauj,SP,BJP,236189,34358,14.547,7.273,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tirwa
+lok-sabha-2024,198,Kannauj,Kannauj,SP,BJP,267770,34244,12.789,6.394,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kannauj
+lok-sabha-2024,199,Jaswantnagar,Etawah,SP,BJP,237943,88132,37.039,18.52,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jaswantnagar
+lok-sabha-2024,200,Etawah,Etawah,SP,BJP,231947,3093,1.333,0.667,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/etawah
+lok-sabha-2024,201,Bharthana,Etawah,SP,BJP,235811,25705,10.901,5.45,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bharthana
+lok-sabha-2024,202,Bidhuna,Auraiya,SP,BJP,225724,40117,17.773,8.886,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bidhuna
+lok-sabha-2024,203,Dibiyapur,Auraiya,SP,BJP,189092,16840,8.906,4.453,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dibiyapur
+lok-sabha-2024,204,Auraiya,Auraiya,SP,BJP,184847,13947,7.545,3.773,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/auraiya
+lok-sabha-2024,205,Rasulabad,Kanpur Dehat,SP,BJP,198402,9881,4.98,2.49,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rasulabad
+lok-sabha-2024,206,Akbarpur - Raniya,Kanpur Dehat,SP,BJP,208706,29443,14.107,7.054,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/akbarpur-raniya
+lok-sabha-2024,207,Sikandra,Kanpur Dehat,BJP,SP,188924,1149,0.608,0.304,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikandra
+lok-sabha-2024,208,Bhognipur,Kanpur Dehat,SP,BJP,205891,31025,15.069,7.534,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhognipur
+lok-sabha-2024,209,Bilhaur,Kanpur Nagar,BJP,SP,236651,16859,7.124,3.562,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bilhaur
+lok-sabha-2024,210,Bithoor,Kanpur Nagar,SP,BJP,238711,10397,4.355,2.178,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bithoor
+lok-sabha-2024,211,Kalyanpur,Kanpur Nagar,BJP,SP,184357,54606,29.62,14.81,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kalyanpur
+lok-sabha-2024,212,Govindnagar,Kanpur Nagar,BJP,INC,191116,40840,21.369,10.685,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/govindnagar
+lok-sabha-2024,213,Sishamau,Kanpur Nagar,INC,BJP,151152,26475,17.515,8.758,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sishamau
+lok-sabha-2024,214,Arya Nagar,Kanpur Nagar,INC,BJP,148681,11339,7.626,3.813,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/arya-nagar
+lok-sabha-2024,215,Kidwai Nagar,Kanpur Nagar,BJP,INC,200820,61622,30.685,15.343,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kidwai-nagar
+lok-sabha-2024,216,Kanpur Cantt.,Kanpur Nagar,INC,BJP,190273,43508,22.866,11.433,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kanpur-cantt
+lok-sabha-2024,217,Maharajpur,Kanpur Nagar,BJP,SP,252701,48670,19.26,9.63,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/maharajpur
+lok-sabha-2024,218,Ghatampur,Kanpur Nagar,SP,BJP,195343,18946,9.699,4.849,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghatampur
+lok-sabha-2024,219,Madhaugarh,Jalaun,SP,BJP,237438,8590,3.618,1.809,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/madhaugarh
+lok-sabha-2024,220,Kalpi,Jalaun,SP,BJP,221327,18170,8.21,4.105,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kalpi
+lok-sabha-2024,221,Orai,Jalaun,SP,BJP,255068,11829,4.638,2.319,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/orai
+lok-sabha-2024,222,Babina,Jhansi,BJP,INC,220061,17959,8.161,4.08,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/babina
+lok-sabha-2024,223,Jhansi Nagar,Jhansi,BJP,INC,246635,31215,12.656,6.328,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jhansi-nagar
+lok-sabha-2024,224,Mauranipur,Jhansi,INC,BJP,261003,15094,5.783,2.892,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mauranipur
+lok-sabha-2024,225,Garautha,Jhansi,BJP,SP,207242,15402,7.432,3.716,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/garautha
+lok-sabha-2024,226,Lalitpur,Lalitpur,BJP,INC,325977,50641,15.535,7.768,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lalitpur
+lok-sabha-2024,227,Mehroni,Lalitpur,BJP,INC,325131,17717,5.449,2.725,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mehroni
+lok-sabha-2024,228,Hamirpur,Hamirpur,SP,BJP,260012,21064,8.101,4.051,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hamirpur
+lok-sabha-2024,229,Rath,Hamirpur,BJP,SP,257867,1252,0.486,0.243,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rath
+lok-sabha-2024,230,Mahoba,Mahoba,BJP,SP,196502,13999,7.124,3.562,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahoba
+lok-sabha-2024,231,Charkhari,Mahoba,SP,BJP,212603,1845,0.868,0.434,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/charkhari
+lok-sabha-2024,232,Tindwari,Banda,BJP,SP,186784,5028,2.692,1.346,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tindwari
+lok-sabha-2024,233,Baberu,Banda,SP,BJP,204892,29740,14.515,7.257,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/baberu
+lok-sabha-2024,234,Naraini,Banda,SP,BJP,212664,17694,8.32,4.16,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/naraini
+lok-sabha-2024,235,Banda,Banda,BJP,SP,189661,3797,2.002,1.001,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/banda
+lok-sabha-2024,236,Chitrakoot,Chitrakoot,SP,BSP,234566,26789,11.421,5.71,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chitrakoot
+lok-sabha-2024,237,Manikpur,Chitrakoot,SP,BSP,201148,83,0.041,0.021,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/manikpur
+lok-sabha-2024,238,Jahanabad,Fatehpur,SP,BJP,184683,8160,4.418,2.209,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jahanabad
+lok-sabha-2024,239,Bindki,Fatehpur,SP,BJP,184587,9161,4.963,2.481,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bindki
+lok-sabha-2024,240,Fatehpur,Fatehpur,SP,BJP,205261,3309,1.612,0.806,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fatehpur
+lok-sabha-2024,241,Ayah Shah,Fatehpur,BJP,SP,154317,4530,2.936,1.468,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ayah-shah
+lok-sabha-2024,242,Husainganj,Fatehpur,SP,BJP,180137,20277,11.256,5.628,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/husainganj
+lok-sabha-2024,243,Khaga,Fatehpur,BJP,SP,196487,2760,1.405,0.702,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khaga
+lok-sabha-2024,244,Rampur Khas,Pratapgarh,SP,BJP,163439,10146,6.208,3.104,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur-khas
+lok-sabha-2024,245,Babaganj,Pratapgarh,SP,BJP,159087,20692,13.007,6.503,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/babaganj
+lok-sabha-2024,246,Kunda,Pratapgarh,SP,BJP,180968,36187,19.996,9.998,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kunda
+lok-sabha-2024,247,Vishwanath Ganj,Pratapgarh,BJP,SP,198956,3434,1.726,0.863,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/vishwanath-ganj
+lok-sabha-2024,248,Pratapgarh,Pratapgarh,SP,BJP,192549,9069,4.71,2.355,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pratapgarh
+lok-sabha-2024,249,Patti,Pratapgarh,SP,BJP,206279,35007,16.971,8.485,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/patti
+lok-sabha-2024,250,Raniganj,Pratapgarh,SP,BJP,182081,14840,8.15,4.075,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/raniganj
+lok-sabha-2024,251,Sirathu,Kaushambi,SP,BJP,208004,16750,8.053,4.026,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sirathu
+lok-sabha-2024,252,Manjhanpur,Kaushambi,SP,BJP,246262,22902,9.3,4.65,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/manjhanpur
+lok-sabha-2024,253,Chail,Kaushambi,SP,BJP,213606,7502,3.512,1.756,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chail
+lok-sabha-2024,254,Phaphamau,Prayagraj,SP,BJP,195776,8833,4.512,2.256,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phaphamau
+lok-sabha-2024,255,Soraon,Prayagraj,SP,BJP,213390,12936,6.062,3.031,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/soraon
+lok-sabha-2024,256,Phulpur,Prayagraj,SP,BJP,233036,17937,7.697,3.849,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phulpur
+lok-sabha-2024,257,Pratappur,Prayagraj,AITC,BJP,215856,7858,3.64,1.82,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pratappur
+lok-sabha-2024,258,Handia,Prayagraj,BJP,AITC,203660,10949,5.376,2.688,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/handia
+lok-sabha-2024,259,Meja,Prayagraj,INC,BJP,175193,17143,9.785,4.893,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/meja
+lok-sabha-2024,260,Karachhana,Prayagraj,INC,BJP,198647,19246,9.689,4.844,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/karachhana
+lok-sabha-2024,261,Allahabad West,Prayagraj,BJP,SP,208660,14785,7.086,3.543,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/allahabad-west
+lok-sabha-2024,262,Allahabad North,Prayagraj,BJP,SP,160765,29705,18.477,9.239,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/allahabad-north
+lok-sabha-2024,263,Allahabad South,Prayagraj,BJP,INC,168626,6931,4.11,2.055,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/allahabad-south
+lok-sabha-2024,264,Bara,Prayagraj,INC,BJP,197393,17024,8.624,4.312,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bara
+lok-sabha-2024,265,Koraon,Prayagraj,INC,BJP,205287,11959,5.826,2.913,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/koraon
+lok-sabha-2024,266,Kursi,Barabanki,INC,BJP,287573,47634,16.564,8.282,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kursi
+lok-sabha-2024,267,Ram Nagar,Barabanki,INC,BJP,232675,30048,12.914,6.457,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ram-nagar
+lok-sabha-2024,268,Barabanki,Barabanki,INC,BJP,266748,63326,23.74,11.87,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barabanki
+lok-sabha-2024,269,Zaidpur,Barabanki,INC,BJP,278196,59133,21.256,10.628,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zaidpur
+lok-sabha-2024,270,Dariyabad,Barabanki,SP,BJP,266143,10094,3.793,1.896,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dariyabad
+lok-sabha-2024,271,Rudauli,Ayodhya,SP,BJP,211105,11703,5.544,2.772,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rudauli
+lok-sabha-2024,272,Haidergarh,Barabanki,INC,BJP,223189,14935,6.692,3.346,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/haidergarh
+lok-sabha-2024,273,Milkipur,Ayodhya,SP,BJP,208339,7733,3.712,1.856,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/milkipur
+lok-sabha-2024,274,Bikapur,Ayodhya,SP,BJP,233615,29684,12.706,6.353,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bikapur
+lok-sabha-2024,275,Ayodhya,Ayodhya,BJP,SP,219892,4667,2.122,1.061,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ayodhya
+lok-sabha-2024,276,Goshainganj,Ayodhya,SP,BJP,231361,17462,7.548,3.774,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/goshainganj
+lok-sabha-2024,277,Katehari,Ambedkar Nagar,SP,BJP,248216,17072,6.878,3.439,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/katehari
+lok-sabha-2024,278,Tanda,Ambedkar Nagar,SP,BJP,220891,53706,24.313,12.157,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tanda
+lok-sabha-2024,279,Alapur,Ambedkar Nagar,SP,BJP,206399,21897,10.609,5.305,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/alapur
+lok-sabha-2024,280,Jalalpur,Ambedkar Nagar,SP,BJP,256708,27357,10.657,5.328,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jalalpur
+lok-sabha-2024,281,Akbarpur,Ambedkar Nagar,SP,BJP,217496,21273,9.781,4.89,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/akbarpur
+lok-sabha-2024,282,Balha,Bahraich,BJP,SP,217370,17337,7.976,3.988,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/balha
+lok-sabha-2024,283,Nanpara,Bahraich,BJP,SP,201347,7383,3.667,1.833,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nanpara
+lok-sabha-2024,284,Matera,Bahraich,SP,BJP,200157,14603,7.296,3.648,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/matera
+lok-sabha-2024,285,Mahasi,Bahraich,BJP,SP,212410,58941,27.749,13.874,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahasi
+lok-sabha-2024,286,Bahraich,Bahraich,SP,BJP,224895,4937,2.195,1.098,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bahraich
+lok-sabha-2024,287,Payagpur,Bahraich,BJP,SP,223693,23779,10.63,5.315,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/payagpur
+lok-sabha-2024,288,Kaiserganj,Bahraich,SP,BJP,222884,6786,3.045,1.522,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kaiserganj
+lok-sabha-2024,289,Bhinga,Shrawasti,SP,BJP,224757,17001,7.564,3.782,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhinga
+lok-sabha-2024,290,Shrawasti,Shrawasti,SP,BJP,248599,22973,9.241,4.62,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shrawasti
+lok-sabha-2024,291,Tulsipur,Balrampur,SP,BJP,188486,15606,8.28,4.14,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tulsipur
+lok-sabha-2024,292,Gainsari,Balrampur,SP,BJP,186107,21541,11.575,5.787,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gainsari
+lok-sabha-2024,293,Utraula,Balrampur,SP,BJP,194661,7185,3.691,1.846,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/utraula
+lok-sabha-2024,294,Balrampur,Balrampur,BJP,SP,198053,559,0.282,0.141,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/balrampur
+lok-sabha-2024,295,Mehnaun,Gonda,BJP,SP,212085,10754,5.071,2.535,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mehnaun
+lok-sabha-2024,296,Gonda,Gonda,BJP,SP,187759,8504,4.529,2.265,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gonda
+lok-sabha-2024,297,Katra Bazar,Gonda,BJP,SP,226193,31395,13.88,6.94,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/katra-bazar
+lok-sabha-2024,298,Colonelganj,Gonda,BJP,SP,180142,19119,10.613,5.307,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/colonelganj
+lok-sabha-2024,299,Tarabganj,Gonda,BJP,SP,207855,80917,38.93,19.465,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tarabganj
+lok-sabha-2024,300,Mankapur,Gonda,BJP,SP,181575,36528,20.117,10.059,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mankapur
+lok-sabha-2024,301,Gaura,Gonda,SP,BJP,175512,2273,1.295,0.648,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gaura
+lok-sabha-2024,302,Shohratgarh,Siddharthnagar,BJP,SP,191913,12317,6.418,3.209,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shohratgarh
+lok-sabha-2024,303,Kapilvastu,Siddharthnagar,BJP,SP,254331,18816,7.398,3.699,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kapilvastu
+lok-sabha-2024,304,Bansi,Siddharthnagar,BJP,SP,194299,15838,8.151,4.076,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bansi
+lok-sabha-2024,305,Itwa,Siddharthnagar,SP,BJP,170050,2456,1.444,0.722,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/itwa
+lok-sabha-2024,306,Domariyaganj,Siddharthnagar,SP,BJP,205590,811,0.394,0.197,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/domariyaganj
+lok-sabha-2024,307,Harraiya,Basti,BJP,SP,216147,2804,1.297,0.649,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/harraiya
+lok-sabha-2024,308,Kaptanganj,Basti,SP,BJP,212232,32439,15.285,7.642,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kaptanganj
+lok-sabha-2024,309,Rudhauli,Basti,SP,BJP,233730,24196,10.352,5.176,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rudhauli
+lok-sabha-2024,310,Basti Sadar,Basti,SP,BJP,207815,19749,9.503,4.752,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/basti-sadar
+lok-sabha-2024,311,Mahadewa,Basti,SP,BJP,207498,25303,12.194,6.097,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mahadewa
+lok-sabha-2024,312,Menhdawal,Sant Kabir Nagar,SP,BJP,240228,13720,5.711,2.856,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/menhdawal
+lok-sabha-2024,313,Khalilabad,Sant Kabir Nagar,SP,BJP,242829,52607,21.664,10.832,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khalilabad
+lok-sabha-2024,314,Dhanghata,Sant Kabir Nagar,SP,BJP,211998,14228,6.711,3.356,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/dhanghata
+lok-sabha-2024,315,Pharenda,Maharajganj,INC,BJP,208700,13157,6.304,3.152,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pharenda
+lok-sabha-2024,316,Nautanwa,Maharajganj,BJP,INC,220739,3265,1.479,0.74,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nautanwa
+lok-sabha-2024,317,Siswa,Maharajganj,BJP,INC,257817,29719,11.527,5.764,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/siswa
+lok-sabha-2024,318,Maharajganj,Maharajganj,BJP,INC,264219,168,0.064,0.032,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/maharajganj
+lok-sabha-2024,319,Paniyra,Maharajganj,BJP,INC,257247,15447,6.005,3.002,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/paniyra
+lok-sabha-2024,320,Caimpiyarganj,Gorakhpur,BJP,SP,217238,18926,8.712,4.356,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/caimpiyarganj
+lok-sabha-2024,321,Pipraich,Gorakhpur,BJP,SP,251141,28783,11.461,5.73,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pipraich
+lok-sabha-2024,322,Gorakhpur Urban,Gorakhpur,BJP,SP,228438,47614,20.843,10.422,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gorakhpur-urban
+lok-sabha-2024,323,Gorakhpur Rural,Gorakhpur,BJP,SP,237328,3092,1.303,0.651,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gorakhpur-rural
+lok-sabha-2024,324,Sahajanwa,Gorakhpur,BJP,SP,217239,5309,2.444,1.222,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sahajanwa
+lok-sabha-2024,325,Khajani,Gorakhpur,BJP,SP,187296,10575,5.646,2.823,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khajani
+lok-sabha-2024,326,Chauri-Chaura,Gorakhpur,BJP,INC,198794,16273,8.186,4.093,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chauri-chaura
+lok-sabha-2024,327,Bansgaon,Gorakhpur,INC,BJP,178325,9245,5.184,2.592,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bansgaon
+lok-sabha-2024,328,Chillupar,Gorakhpur,INC,BJP,212103,10376,4.892,2.446,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chillupar
+lok-sabha-2024,329,Khadda,Kushinagar,SP,BJP,210176,3193,1.519,0.76,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/khadda
+lok-sabha-2024,330,Padrauna,Kushinagar,BJP,SP,228182,10817,4.741,2.37,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/padrauna
+lok-sabha-2024,331,Tamkuhi Raj,Kushinagar,BJP,INC,224341,28852,12.861,6.43,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/tamkuhi-raj
+lok-sabha-2024,332,Fazilnagar,Kushinagar,BJP,INC,222953,14431,6.473,3.236,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/fazilnagar
+lok-sabha-2024,333,Kushinagar,Kushinagar,BJP,SP,215609,13834,6.416,3.208,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kushinagar
+lok-sabha-2024,334,Hata,Kushinagar,BJP,SP,213823,32686,15.286,7.643,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/hata
+lok-sabha-2024,335,Ramkola,Kushinagar,BJP,SP,211920,27652,13.048,6.524,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ramkola
+lok-sabha-2024,336,Rudrapur,Deoria,BJP,INC,178367,14636,8.206,4.103,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rudrapur
+lok-sabha-2024,337,Deoria,Deoria,BJP,INC,193588,8593,4.439,2.219,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/deoria
+lok-sabha-2024,338,Pathardeva,Deoria,INC,BJP,199076,5761,2.894,1.447,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pathardeva
+lok-sabha-2024,339,Rampur Karkhana,Deoria,INC,BJP,200423,10552,5.265,2.632,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rampur-karkhana
+lok-sabha-2024,340,Bhatpar Rani,Deoria,BJP,SP,186860,14059,7.524,3.762,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhatpar-rani
+lok-sabha-2024,341,Salempur,Deoria,SP,BJP,169387,8706,5.14,2.57,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/salempur
+lok-sabha-2024,342,Barhaj,Deoria,INC,BJP,174119,7632,4.383,2.192,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/barhaj
+lok-sabha-2024,343,Atrauliya,Azamgarh,SP,BJP,220609,7520,3.409,1.704,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/atrauliya
+lok-sabha-2024,344,Gopalpur,Azamgarh,SP,BJP,203800,35032,17.189,8.595,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gopalpur
+lok-sabha-2024,345,Sagri,Azamgarh,SP,BJP,191425,23597,12.327,6.164,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sagri
+lok-sabha-2024,346,Mubarakpur,Azamgarh,SP,BJP,210540,53931,25.616,12.808,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mubarakpur
+lok-sabha-2024,347,Azamgarh,Azamgarh,SP,BJP,226396,24794,10.952,5.476,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/azamgarh
+lok-sabha-2024,348,Nizamabad,Azamgarh,SP,BJP,183085,41558,22.699,11.349,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/nizamabad
+lok-sabha-2024,349,Phoolpur-Pawai,Azamgarh,SP,BJP,187115,31400,16.781,8.391,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phoolpur-pawai
+lok-sabha-2024,350,Didarganj,Azamgarh,SP,BJP,194858,16897,8.671,4.336,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/didarganj
+lok-sabha-2024,351,Lalganj,Azamgarh,SP,BJP,213767,16086,7.525,3.763,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/lalganj
+lok-sabha-2024,352,Mehnagar,Azamgarh,SP,BJP,216787,21758,10.037,5.018,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mehnagar
+lok-sabha-2024,353,Madhuban,Mau,SP,SBSP,221696,17781,8.02,4.01,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/madhuban
+lok-sabha-2024,354,Ghosi,Mau,SP,SBSP,249053,35135,14.107,7.054,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghosi
+lok-sabha-2024,355,Muhammadabad-Gohna,Mau,SP,SBSP,222561,40281,18.099,9.049,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/muhammadabad-gohna
+lok-sabha-2024,356,Mau,Mau,SP,SBSP,265064,63677,24.023,12.012,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mau
+lok-sabha-2024,357,Belthara Road,Ballia,SP,BJP,193317,9700,5.018,2.509,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/belthara-road
+lok-sabha-2024,358,Rasara,Ballia,SP,SBSP,189087,5117,2.706,1.353,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rasara
+lok-sabha-2024,359,Sikanderpur,Ballia,SP,BJP,167210,7380,4.414,2.207,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sikanderpur
+lok-sabha-2024,360,Phephana,Ballia,SP,BJP,175552,3398,1.936,0.968,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/phephana
+lok-sabha-2024,361,Ballia Nagar,Ballia,BJP,SP,189246,5682,3.002,1.501,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ballia-nagar
+lok-sabha-2024,362,Bansdih,Ballia,BJP,SP,196927,8600,4.367,2.184,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bansdih
+lok-sabha-2024,363,Bairia,Ballia,SP,BJP,166046,6248,3.763,1.881,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bairia
+lok-sabha-2024,364,Badlapur,Jaunpur,SP,BJP,196747,10671,5.424,2.712,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/badlapur
+lok-sabha-2024,365,Shahganj,Jaunpur,SP,BJP,232773,17770,7.634,3.817,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shahganj
+lok-sabha-2024,366,Jaunpur,Jaunpur,SP,BJP,241788,22204,9.183,4.592,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jaunpur
+lok-sabha-2024,367,Malhani,Jaunpur,SP,BJP,217107,31688,14.596,7.298,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/malhani
+lok-sabha-2024,368,Mungra Badshahpur,Jaunpur,SP,BJP,208542,15231,7.304,3.652,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mungra-badshahpur
+lok-sabha-2024,369,Machhlishahr,Jaunpur,SP,BJP,211728,23734,11.21,5.605,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/machhlishahr
+lok-sabha-2024,370,Mariyahu,Jaunpur,BJP,SP,187828,1086,0.578,0.289,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mariyahu
+lok-sabha-2024,371,Zafrabad,Jaunpur,SP,BJP,214838,7934,3.693,1.847,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zafrabad
+lok-sabha-2024,372,Kerakat,Jaunpur,SP,BJP,232198,13350,5.749,2.875,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/kerakat
+lok-sabha-2024,373,Jakhanian,Ghazipur,SP,BJP,257960,26348,10.214,5.107,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jakhanian
+lok-sabha-2024,374,Saidpur,Ghazipur,SP,BJP,230689,36666,15.894,7.947,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saidpur
+lok-sabha-2024,375,Ghazipur,Ghazipur,SP,BJP,217860,11229,5.154,2.577,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghazipur
+lok-sabha-2024,376,Jangipur,Ghazipur,SP,BJP,221943,27334,12.316,6.158,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/jangipur
+lok-sabha-2024,377,Zahoorabad,Ghazipur,SP,BJP,238897,14187,5.939,2.969,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zahoorabad
+lok-sabha-2024,378,Mohammadabad,Ghazipur,SP,BJP,232227,25045,10.785,5.392,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mohammadabad
+lok-sabha-2024,379,Zamania,Ghazipur,SP,BJP,220500,22689,10.29,5.145,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/zamania
+lok-sabha-2024,380,Mughalsarai,Chandauli,SP,BJP,232452,13341,5.739,2.87,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mughalsarai
+lok-sabha-2024,381,Sakaldiha,Chandauli,SP,BJP,200670,21054,10.492,5.246,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sakaldiha
+lok-sabha-2024,382,Saiyadraja,Chandauli,SP,BJP,198701,1341,0.675,0.337,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/saiyadraja
+lok-sabha-2024,383,Chakia,Chandauli,SP,ADAL,236548,31607,13.362,6.681,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chakia
+lok-sabha-2024,384,Pindra,Varanasi,BJP,SP,210380,8865,4.214,2.107,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/pindra
+lok-sabha-2024,385,Ajagara,Varanasi,SP,BJP,237837,227,0.095,0.048,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ajagara
+lok-sabha-2024,386,Shivpur,Varanasi,BJP,SP,243809,14837,6.086,3.043,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/shivpur
+lok-sabha-2024,387,Rohaniya,Varanasi,BJP,INC,245996,26283,10.684,5.342,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/rohaniya
+lok-sabha-2024,388,Varanasi North,Varanasi,BJP,INC,240550,29510,12.268,6.134,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/varanasi-north
+lok-sabha-2024,389,Varanasi South,Varanasi,BJP,INC,182524,16146,8.846,4.423,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/varanasi-south
+lok-sabha-2024,390,Varanasi Cantt.,Varanasi,BJP,INC,240475,58277,24.234,12.117,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/varanasi-cantt
+lok-sabha-2024,391,Sevapuri,Varanasi,BJP,INC,217536,22139,10.177,5.089,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/sevapuri
+lok-sabha-2024,392,Bhadohi,Bhadohi,BJP,AITC,237526,3520,1.482,0.741,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/bhadohi
+lok-sabha-2024,393,Gyanpur,Bhadohi,BJP,AITC,209452,26663,12.73,6.365,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/gyanpur
+lok-sabha-2024,394,Aurai,Bhadohi,BJP,AITC,215203,11472,5.331,2.665,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/aurai
+lok-sabha-2024,395,Chhanbey,Mirzapur,ADAL,SP,212428,8384,3.947,1.973,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chhanbey
+lok-sabha-2024,396,Mirzapur,Mirzapur,ADAL,SP,211061,16127,7.641,3.82,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/mirzapur
+lok-sabha-2024,397,Majhawan,Mirzapur,ADAL,SP,238240,1762,0.74,0.37,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/majhawan
+lok-sabha-2024,398,Chunar,Mirzapur,ADAL,SP,209827,18366,8.753,4.376,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/chunar
+lok-sabha-2024,399,Marihan,Mirzapur,SP,ADAL,232344,7059,3.038,1.519,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/marihan
+lok-sabha-2024,400,Ghorawal,Sonbhadra,SP,ADAL,236578,28403,12.006,6.003,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/ghorawal
+lok-sabha-2024,401,Robertsganj,Sonbhadra,SP,ADAL,193844,20534,10.593,5.297,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/robertsganj
+lok-sabha-2024,402,Obra,Sonbhadra,SP,ADAL,146078,4660,3.19,1.595,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/obra
+lok-sabha-2024,403,Duddhi,Sonbhadra,SP,ADAL,195411,43692,22.359,11.18,https://www.oquilia.com/elections/uttar-pradesh-2027/seats/duddhi

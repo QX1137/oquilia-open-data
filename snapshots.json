@@ -2,7 +2,7 @@
   "snapshots": [
     {
       "date": "2027-01-01",
-      "versionDoi": null,
+      "versionDoi": "10.5281/zenodo.25855264",
       "conceptDoi": "10.5281/zenodo.24686235",
       "releaseUrl": "https://github.com/QX1137/oquilia-open-data/releases/tag/v2027.01.01",
       "datasets": 58,

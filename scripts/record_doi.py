@@ -23,7 +23,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FIRST_RECORD = 24686236  # the 30 Nov 2026 snapshot; its versions list holds every snapshot
 CONCEPT_DOI = "10.5281/zenodo.24686235"
-VERSIONS = f"https://zenodo.org/api/records/{FIRST_RECORD}/versions?size=100&sort=version"
+# 25 a page: size=100 was refused (HTTP 400) on 1 Jan 2027.
+VERSIONS = f"https://zenodo.org/api/records/{FIRST_RECORD}/versions?size=25&sort=version"
 DOI = re.compile(r"^10\.5281/zenodo\.\d{6,10}$")
 
 
